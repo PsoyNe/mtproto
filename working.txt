@@ -40,11 +40,9 @@ vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=realit
 vless://9c4c44fc-e7d6-4d76-a90e-2142b8cf8485@185.86.147.172:31652?security=reality&flow=xtls-rprx-vision&pbk=8MkfzciBLCNthnZCV2kGxZqXwbWx3xL95XWnHF3fKRs&sid=893c7d482c2d1ac0&sni=mob.trust.rumost.top&fp=firefox#🇩🇪 Germany
 # source:aviamastersgh updated:2026-11-29T07:10:41Z count:1
 vless://bce79198-02ad-498a-82a1-cbf913a70bf3@210.0.244.192:443?type=tcp&security=reality&fp=chrome&pbk=GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw&sid=d9f3337cac6cfb&sni=cloudflare.com#🇭🇰 Hong Kong
-# source:AetrisVPN_white updated:2026-11-29T13:37:51Z count:4
-vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@212.41.7.34:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=finmicro2.digritallol.com&pbk=5iUiQWSu2VACMcC7OcmcEFpMR1-rkXAsVMabGJ9PUU4&sid=6836094a085ede98&fp=edge&encryption=none#🇫🇮 Finland
-vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@150.241.75.79:443?flow=xtls-rprx-vision&security=reality&sni=latvia-1.shared-download.vip&fp=firefox&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&sid=6ba85179e30d4fc2#🇩🇪 Germany
-vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.58.212.76:8443?security=reality&flow=xtls-rprx-vision&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976&fp=firefox&sni=frames.larchstatic.com&type=tcp&headerType=none&host=frames.larchstatic.com&path=%2F#UNKNOWN
-vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@188.124.47.142:443?flow=xtls-rprx-vision&security=reality&sni=nevelo746.lkfnvflknsdn.com&fp=edge&pbk=ycJ_8WiiqmX5ETb6hYcqV1P329m9Qc5Dfu6gPp6RFmE&sid=6d7b09cc29a42605#🇳🇱 Netherlands
+# source:AetrisVPN_white updated:2026-11-29T16:51:00Z count:2
+vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@pl2r-a.hpdata.click:443?flow=xtls-rprx-vision&security=reality&type=raw&sni=wargaming.net&pbk=b6XNvGkwP3WJW5ghzP144NFhilg4YGHEZBc9kXCg1kg&sid=b41a7f2ce963d81a&fp=firefox#UNKNOWN
+vless://018cc321-b683-400c-84df-9f94fc14e44f@45.15.161.5:443?flow=xtls-rprx-vision&fp=firefox&pbk=IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4&security=reality&sid=aaf5efcafe9a1b1e&sni=c3f5cb9e.fi23.h1clayd.shop&type=raw#🇫🇮 Finland
 # source:AetrisVPN_global updated:2026-11-29T13:40:19Z count:17
 vless://9c69546a-e435-4037-bc63-f9e5829a8be3@200.96.108.108:443?flow=xtls-rprx-vision&fp=firefox&pbk=C98lmNMA2tOCRtKoHKIthOpgUQ4iOPHwm60fKo9IChE&security=reality&sid=6db791ad6c8fda8e&sni=static.amberlo.pro&type=raw#🇩🇪 Germany
 vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@213.156.159.89:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=vHJX7H9hE6KLCsy66F66z-PD7D-pRp5VgllwKMXifVc&sid=d5edb85fa182f3c1&sni=wargaming.net#UNKNOWN
