@@ -81,11 +81,10 @@ vless://c10f1664-7c10-4da9-b4bd-93709829fc52@45.86.158.162:443?encryption=none&f
 vless://c10f1664-7c10-4da9-b4bd-93709829fc52@b005aet.us13.h1clayd.click:443?type=raw&security=reality&fp=firefox&pbk=pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU&sid=b362b8261b8be88f&sni=b005aet.us13.h1clayd.click#🇺🇸 United States
 vless://32161ae2-1a2d-4016-b765-0057247b366c@b2f3fet.tr2.h1clayd.click:443?type=raw&security=reality&fp=firefox&sni=b2f3fet.tr2.h1clayd.click&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&sid=246659a22149b0bf&spx=%2F#🇹🇷 Turkey
 vless://85a2710a-2436-4233-a4f4-164c77cb8fc9@171.22.130.69:443?flow=xtls-rprx-vision&security=reality&sni=7.festroku.online&fp=firefox&pbk=QI_uuIxv9ihWJW_etAKVwGF6h8qK15W4RTr21tILhHo&sid=3081aaff8f8800c1#🇸🇬 Singapore
-# source:FLAT447_white updated:2026-11-29T20:08:07Z count:4
-vless://9c69546a-e435-4037-bc63-f9e5829a8be3@static.lormit.digital:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=k_DjUz2cP6QGuDVwyvTrk3QTuJVntXCPjxJmO-UZchI&security=reality&sid=9f07e56cfce2b9a3&sni=static.lormit.digital&type=tcp#🇳🇱 Netherlands
+# source:FLAT447_white updated:2026-11-29T23:21:08Z count:3
+vless://32161ae2-1a2d-4016-b765-0057247b366c@45.92.143.5:443?encryption=none&fp=firefox&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&security=reality&sid=246659a22149b0bf&sni=b2f3fet.tr2.h1clayd.click&type=tcp#🇹🇷 Turkey
+vless://b432a23a-acff-425c-bf69-70480cd6ed09@188.225.76.103:443?flow=xtls-rprx-vision&security=reality&sni=noda2.worldfly.io&fp=firefox&pbk=EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8&sid=24bdc58c105351b9#🇩🇪 Germany
 vless://c10f1664-7c10-4da9-b4bd-93709829fc52@b005aet.us13.h1clayd.click:443?type=tcp&security=reality&fp=firefox&sni=b005aet.us13.h1clayd.click&pbk=pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU&sid=b362b8261b8be88f&spx=%2F#🇺🇸 United States
-vless://32161ae2-1a2d-4016-b765-0057247b366c@45.92.143.5:443?encryption=none&fp=firefox&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&security=reality&sid=246659a22149b0bf&sni=b2f3fet.tr2.h1clayd.click&type=tcp#UNKNOWN
-vless://32161ae2-1a2d-4016-b765-0057247b366c@b2f3fet.tr2.h1clayd.click:443?type=raw&security=reality&fp=firefox&sni=b2f3fet.tr2.h1clayd.click&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&sid=246659a22149b0bf&spx=%2F#UNKNOWN
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
 # source:ebrasha updated:2026-11-29T23:13:03Z count:12
