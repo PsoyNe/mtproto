@@ -39,7 +39,11 @@ vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@e293c7t.us3.h1clayd.click:443?type=
 vless://a23ac1b5-6644-4140-901f-bb5b2d509578@94.156.122.124:8443?flow=xtls-rprx-vision&sni=www.google.com&fp=qq&security=reality&pbk=m8NlVgma3zCfxdXIzMreVvi_O4c2-lZqPh_9UHOsM1I&sid=e9f4f534fd#🇩🇪 Germany
 vless://018cc321-b683-400c-84df-9f94fc14e44f@45.15.161.5:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4&sid=aaf5efcafe9a1b1e&sni=c3f5cb9e.fi23.h1clayd.shop#🇫🇮 Finland
 vless://018cc321-b683-400c-84df-9f94fc14e44f@c3f5cb9e.fi23.h1clayd.shop:443?type=tcp&headerType=none&security=reality&encryption=none&sni=c3f5cb9e.fi23.h1clayd.shop&fp=firefox&pbk=IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4&sid=aaf5efcafe9a1b1e&spx=%2F822b9c4bb1a2055&flow=xtls-rprx-vision#🇫🇮 Finland
-# source:FLAT447_black updated:2026-11-29T16:54:23Z count:2
+# source:FLAT447_black updated:2026-11-29T20:07:55Z count:6
+vless://9c69546a-e435-4037-bc63-f9e5829a8be3@static.lantri.buzz:443?flow=xtls-rprx-vision&fp=firefox&pbk=PmoNrv5LLpq-_paCNpZi7SzpebOHfCo0eKhGryi-hyw&security=reality&sid=ad689b917ae65620&sni=static.lantri.buzz&type=raw&encryption=none#🇩🇪 Germany
+vless://9c69546a-e435-4037-bc63-f9e5829a8be3@static.lormit.digital:443?security=reality&pbk=k_DjUz2cP6QGuDVwyvTrk3QTuJVntXCPjxJmO-UZchI&fp=firefox&type=raw&flow=xtls-rprx-vision&sni=static.lormit.digital&sid=9f07e56cfce2b9a3&encryption=none#🇳🇱 Netherlands
+vless://32161ae2-1a2d-4016-b765-0057247b366c@b2f3fet.tr2.h1clayd.click:443?type=raw&security=reality&fp=firefox&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&sid=246659a22149b0bf&sni=b2f3fet.tr2.h1clayd.click#🇹🇷 Turkey
+vless://c10f1664-7c10-4da9-b4bd-93709829fc52@45.86.158.162:443?security=reality&fp=firefox&pbk=pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU&sid=b362b8261b8be88f&sni=b005aet.us13.h1clayd.click#🇺🇸 United States
 vless://a76b07ff-6fde-48d3-9c00-17a17ec3850d@free.fugui.lol:54075?type=tcp&encryption=none&host=&path=&headerType=none&quicSecurity=none&serviceName=&security=reality&flow=xtls-rprx-vision&fp=ios&insecure=0&pcs=&sni=swdist.apple.com&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83#🇭🇰 Hong Kong
 vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?&security=reality&flow=xtls-rprx-vision&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&fp=ios&packet-encoding=xudp&sni=swdist.apple.com&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#🇭🇰 Hong Kong
 # source:FLAT447_white updated:2026-11-29T13:41:00Z count:2
