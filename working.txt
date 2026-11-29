@@ -46,9 +46,11 @@ vless://32161ae2-1a2d-4016-b765-0057247b366c@b2f3fet.tr2.h1clayd.click:443?type=
 vless://c10f1664-7c10-4da9-b4bd-93709829fc52@45.86.158.162:443?security=reality&fp=firefox&pbk=pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU&sid=b362b8261b8be88f&sni=b005aet.us13.h1clayd.click#🇺🇸 United States
 vless://a76b07ff-6fde-48d3-9c00-17a17ec3850d@free.fugui.lol:54075?type=tcp&encryption=none&host=&path=&headerType=none&quicSecurity=none&serviceName=&security=reality&flow=xtls-rprx-vision&fp=ios&insecure=0&pcs=&sni=swdist.apple.com&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83#🇭🇰 Hong Kong
 vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?&security=reality&flow=xtls-rprx-vision&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&fp=ios&packet-encoding=xudp&sni=swdist.apple.com&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#🇭🇰 Hong Kong
-# source:FLAT447_white updated:2026-11-29T13:41:00Z count:2
-vless://42d9e647-3176-4753-9a03-c114c54650bc@104.171.139.172:443?flow=xtls-rprx-vision&security=reality&sni=naiti.stroimvmeste.icu&fp=firefox&pbk=he69aiGpjMvuSvrd2U-zHYe-g5GJz3dgMfbiEXb-9RI&sid=d8bebe86e31c66d7&encryption=none&type=tcp#🇱🇻 Latvia
-vless://4748fc40-2026-4d6a-a64d-5dba4f7f6ef8@181.214.99.35:6789?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw&security=reality&sni=orvexe.app&type=tcp#UNKNOWN
+# source:FLAT447_white updated:2026-11-29T20:08:07Z count:4
+vless://9c69546a-e435-4037-bc63-f9e5829a8be3@static.lormit.digital:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=k_DjUz2cP6QGuDVwyvTrk3QTuJVntXCPjxJmO-UZchI&security=reality&sid=9f07e56cfce2b9a3&sni=static.lormit.digital&type=tcp#🇳🇱 Netherlands
+vless://c10f1664-7c10-4da9-b4bd-93709829fc52@b005aet.us13.h1clayd.click:443?type=tcp&security=reality&fp=firefox&sni=b005aet.us13.h1clayd.click&pbk=pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU&sid=b362b8261b8be88f&spx=%2F#🇺🇸 United States
+vless://32161ae2-1a2d-4016-b765-0057247b366c@45.92.143.5:443?encryption=none&fp=firefox&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&security=reality&sid=246659a22149b0bf&sni=b2f3fet.tr2.h1clayd.click&type=tcp#UNKNOWN
+vless://32161ae2-1a2d-4016-b765-0057247b366c@b2f3fet.tr2.h1clayd.click:443?type=raw&security=reality&fp=firefox&sni=b2f3fet.tr2.h1clayd.click&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&sid=246659a22149b0bf&spx=%2F#UNKNOWN
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
 # source:ebrasha updated:2026-11-29T20:00:16Z count:5
