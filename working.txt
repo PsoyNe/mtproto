@@ -62,8 +62,8 @@ vless://ead3595f-4020-4e76-a3ec-c248e1a2f2f7@free.fugui.lol:47396?&security=real
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
 # source:igareck updated:2026-11-29T07:08:04Z count:1
 vless://8328e61d-a855-46da-8b04-0a34e7d9558c@185.86.147.184:10490?flow=xtls-rprx-vision&security=reality&sni=ads.x5.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=firefox#UNKNOWN
-# source:aviamastersgh updated:2026-11-28T21:36:26Z count:1
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@6bf329t.nl22.h1clayd.shop:443?security=reality&encryption=none&pbk=p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=6bf329t.nl22.h1clayd.shop&sid=92aee92130b46fe2#🇳🇱 Netherlands
+# source:aviamastersgh updated:2026-11-29T07:10:41Z count:1
+vless://bce79198-02ad-498a-82a1-cbf913a70bf3@210.0.244.192:443?type=tcp&security=reality&fp=chrome&pbk=GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw&sid=d9f3337cac6cfb&sni=cloudflare.com#🇭🇰 Hong Kong
 # source:AetrisVPN_white updated:2026-11-29T04:00:51Z count:12
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@194.77.69.113:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=UIHULCJ5JuqZHg66twX_GyTtaSE4Zu7XN2VCX4Hc0l0&security=reality&sid=cf7cd748e03a6be8&sni=nexz747.richhoodfoc.com&type=tcp#🇩🇪 Germany
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@45.15.167.171:443?encryption=none&type=tcp&security=reality&headerType=none&sni=nemicro504.gangtype.com&fp=chrome&pbk=jJL6_Mg1oY5gX6RRRBu_BgoW-pkDQnfajYVEQ3qg_m4&sid=f61b0a5407ee1ccb&flow=xtls-rprx-vision#🇳🇱 Netherlands
