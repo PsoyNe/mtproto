@@ -96,10 +96,9 @@ vless://2444df7f-4a0c-45bd-9c62-25a7ff8c4dba@194.135.23.163:443?mode=auto&path=%
 vless://4748fc40-2026-4d6a-a64d-5dba4f7f6ef8@181.214.99.35:6789?flow=xtls-rprx-vision&fp=firefox&pbk=45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw&security=reality&sni=orvexe.app&type=raw#UNKNOWN
 vless://c086ebf9-79b8-4da8-aaf0-3d243dc945ee@45.15.169.84:777?type=grpc&headerType=none&security=reality&encryption=none&sni=it.nvidia.com&fp=firefox&pbk=kuU6kCQnPZSnNxA2oAy3tBwE3puma1NOSAsrH-DiJmo&sid=06c60aeaf70291#🇳🇱 Netherlands
 vless://2444df7f-4a0c-45bd-9c62-25a7ff8c4dba@194.135.23.163:443?type=xhttp&security=reality&fp=firefox&pbk=PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8&sid=0123456789abcdef&sni=www.sutd.edu.sg&mode=auto&extra={#🇸🇬 Singapore
-# source:FLAT447_white updated:2026-11-29T10:28:19Z count:3
+# source:FLAT447_white updated:2026-11-29T13:41:00Z count:2
 vless://42d9e647-3176-4753-9a03-c114c54650bc@104.171.139.172:443?flow=xtls-rprx-vision&security=reality&sni=naiti.stroimvmeste.icu&fp=firefox&pbk=he69aiGpjMvuSvrd2U-zHYe-g5GJz3dgMfbiEXb-9RI&sid=d8bebe86e31c66d7&encryption=none&type=tcp#🇱🇻 Latvia
-vless://4748fc40-2026-4d6a-a64d-5dba4f7f6ef8@181.214.99.35:6789?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw&security=reality&sni=orvexe.app&type=tcp#🇩🇪 Germany
-vless://08fad098-c34a-4c7e-9434-b8360a0a0415@185.86.147.85:48123?flow=xtls-rprx-vision&security=reality&sni=passport.yandex.ru&fp=firefox&pbk=h3PxQ32Z6lviFIFgoCIZH2H9Px_4wm-jHSINA1sY_yQ&sid=cf6a9710478b871b#UNKNOWN
+vless://4748fc40-2026-4d6a-a64d-5dba4f7f6ef8@181.214.99.35:6789?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw&security=reality&sni=orvexe.app&type=tcp#UNKNOWN
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
 # source:ebrasha updated:2026-11-29T13:32:51Z count:12
