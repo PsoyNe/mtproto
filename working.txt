@@ -1,5 +1,4 @@
-# source:SoliSpirit updated:2026-11-29T23:36:27Z count:2
-vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@83.141.91.114:443?security=reality&encryption=none&pbk=PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=1ef51449#UNKNOWN
+# source:SoliSpirit updated:2026-11-30T02:50:17Z count:1
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@6bf329t.nl22.h1clayd.shop:443?security=reality&encryption=none&pbk=p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=6bf329t.nl22.h1clayd.shop&sid=92aee92130b46fe2#🇳🇱 Netherlands
 # source:wiki updated:2026-11-30T01:58:20Z count:23
 vless://856ddc7d-8d08-47d8-8a6b-eb7693653fc8@94.237.100.66:443?security=reality&encryption=none&pbk=9Ibwd-bQncO3Me_cbkSdttcSLOJW16MBGYGx2VHUlwI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ormilabs.com&sid=ad429430#🇩🇪 Germany
