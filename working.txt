@@ -1,5 +1,5 @@
-# source:SoliSpirit updated:2026-11-30T09:17:09Z count:1
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@6bf329t.nl22.h1clayd.shop:443?security=reality&encryption=none&pbk=p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=6bf329t.nl22.h1clayd.shop&sid=92aee92130b46fe2#🇳🇱 Netherlands
+# source:SoliSpirit updated:2026-11-30T15:49:59Z count:1
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@6bf329t.nl22.h1clayd.shop:443?security=reality&encryption=none&pbk=p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=6bf329t.nl22.h1clayd.shop&sid=92aee92130b46fe2#UNKNOWN
 # source:wiki updated:2026-11-30T14:49:54Z count:32
 vless://9c69546a-e435-4037-bc63-f9e5829a8be3@200.96.108.123:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=PmoNrv5LLpq-_paCNpZi7SzpebOHfCo0eKhGryi-hyw&security=reality&sid=ad689b917ae65620&sni=static.lantri.buzz&type=tcp#🇩🇪 Germany
 vless://9c69546a-e435-4037-bc63-f9e5829a8be3@static.amberlo.pro:443?security=reality&encryption=none&pbk=C98lmNMA2tOCRtKoHKIthOpgUQ4iOPHwm60fKo9IChE&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=static.amberlo.pro&sid=6db791ad6c8fda8e#🇩🇪 Germany
