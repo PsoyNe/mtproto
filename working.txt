@@ -53,8 +53,8 @@ vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.235.205:8443?encryption=none
 vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.233.68:8443?encryption=none&flow=xtls-rprx-vision&pbk=pQitrPDAtjMuwILvXvfCgyzg1lD2FI56xZGqrzC7ABY&security=reality&sid=2ad1cc63d9beec33&sni=static.worldpres.xyz&type=tcp&fp=edge#🇳🇱 Netherlands
 vless://f2c9ded5-bbca-42e7-97dd-815390436b20@46.243.234.172:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=docs.helpscenter.xyz&pbk=o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw&sid=4c2f8435d7555b76&fp=qq#🇳🇱 Netherlands
 vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.45.22:8553?security=reality&type=tcp&sni=www.samsung.com&fp=firefox&sid=0c519095&pbk=puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI#🇮🇹 Italy
-# source:aviamastersgh updated:2026-11-29T07:10:41Z count:1
-vless://bce79198-02ad-498a-82a1-cbf913a70bf3@210.0.244.192:443?type=tcp&security=reality&fp=chrome&pbk=GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw&sid=d9f3337cac6cfb&sni=cloudflare.com#🇭🇰 Hong Kong
+# source:aviamastersgh updated:2026-11-30T02:31:15Z count:1
+vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?security=reality&type=tcp&sni=swdist.apple.com&fp=ios&flow=xtls-rprx-vision&sid=fa514b83&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ#🇭🇰 Hong Kong
 # source:AetrisVPN_white updated:2026-11-29T23:18:06Z count:16
 vless://f2c9ded5-bbca-42e7-97dd-815390436b20@81.94.148.242:5443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=media.worldpres.xyz&pbk=OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs&sid=9d38f712c433fcfb&fp=qq#🇩🇪 Germany
 vless://f2c9ded5-bbca-42e7-97dd-815390436b20@78.159.245.109:5443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=news.worldpres.xyz&pbk=OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs&sid=9d38f712c433fcfb&fp=qq#🇩🇪 Germany
