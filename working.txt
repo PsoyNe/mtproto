@@ -98,9 +98,10 @@ vless://b432a23a-acff-425c-bf69-70480cd6ed09@188.225.76.103:443?encryption=none&
 vless://85a2710a-2436-4233-a4f4-164c77cb8fc9@171.22.130.69:443?flow=xtls-rprx-vision&security=reality&sni=7.festroku.online&fp=firefox&pbk=QI_uuIxv9ihWJW_etAKVwGF6h8qK15W4RTr21tILhHo&sid=3081aaff8f8800c1#🇸🇬 Singapore
 vless://c10f1664-7c10-4da9-b4bd-93709829fc52@45.86.158.162:443?encryption=none&fp=firefox&pbk=pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU&security=reality&sid=b362b8261b8be88f&sni=b005aet.us13.h1clayd.click&type=tcp#🇺🇸 United States
 vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.45.22:8553?security=reality&fp=firefox&pbk=puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI&sid=0c519095&sni=www.samsung.com#🇮🇹 Italy
-# source:FLAT447_white updated:2026-11-29T23:21:08Z count:3
+# source:FLAT447_white updated:2026-11-30T02:35:21Z count:4
+vless://9c69546a-e435-4037-bc63-f9e5829a8be3@static.amberlo.pro:443?encryption=none&flow=xtls-rprx-vision&headerType=&pbk=C98lmNMA2tOCRtKoHKIthOpgUQ4iOPHwm60fKo9IChE&security=reality&sid=6db791ad6c8fda8e&sni=static.amberlo.pro&type=tcp&fp=firefox#🇩🇪 Germany
+vless://08fad098-c34a-4c7e-9434-b8360a0a0415@185.86.147.85:48123?flow=xtls-rprx-vision&security=reality&sni=passport.yandex.ru&fp=firefox&pbk=h3PxQ32Z6lviFIFgoCIZH2H9Px_4wm-jHSINA1sY_yQ&sid=cf6a9710478b871b#🇳🇱 Netherlands
 vless://32161ae2-1a2d-4016-b765-0057247b366c@45.92.143.5:443?encryption=none&fp=firefox&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&security=reality&sid=246659a22149b0bf&sni=b2f3fet.tr2.h1clayd.click&type=tcp#🇹🇷 Turkey
-vless://b432a23a-acff-425c-bf69-70480cd6ed09@188.225.76.103:443?flow=xtls-rprx-vision&security=reality&sni=noda2.worldfly.io&fp=firefox&pbk=EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8&sid=24bdc58c105351b9#🇩🇪 Germany
 vless://c10f1664-7c10-4da9-b4bd-93709829fc52@b005aet.us13.h1clayd.click:443?type=tcp&security=reality&fp=firefox&sni=b005aet.us13.h1clayd.click&pbk=pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU&sid=b362b8261b8be88f&spx=%2F#🇺🇸 United States
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
