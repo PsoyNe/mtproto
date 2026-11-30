@@ -64,11 +64,8 @@ vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.45.22:8553?security=reality
 vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.45.22:8565?security=reality&fp=firefox&pbk=zYInNWfdberQjmXg79-wQj4xy58QA-7d3bglSNq0nE0&sid=82721ffd&sni=www.mozilla.org#🇧🇬 Bulgaria
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@76574ct.nl8.h1clayd.click:443?security=reality&type=tcp&packetEncoding=xudp&sni=76574ct.nl8.h1clayd.click&fp=firefox&sid=2ca59bdc5121f921&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&encryption=none#🇳🇱 Netherlands
 vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?&security=reality&flow=xtls-rprx-vision&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&fp=ios&packet-encoding=xudp&sni=swdist.apple.com&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#UNKNOWN
-# source:FLAT447_white updated:2026-11-30T09:02:31Z count:4
-vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.45.22:8553?security=reality&type=tcp&sni=www.samsung.com&fp=firefox&sid=0c519095&pbk=puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI#🇮🇹 Italy
-vless://c10f1664-7c10-4da9-b4bd-93709829fc52@b005aet.us13.h1clayd.click:443?security=reality&encryption=none&pbk=pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU&headerType=none&fp=firefox&spx=%2F&type=tcp&sni=b005aet.us13.h1clayd.click&sid=b362b8261b8be88f#🇺🇸 United States
-vless://b432a23a-acff-425c-bf69-70480cd6ed09@188.225.76.103:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8&security=reality&sid=24bdc58c105351b9&sni=noda2.worldfly.io&type=raw#🇩🇪 Germany
-vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.45.22:8565?security=reality&type=tcp&sni=www.mozilla.org&fp=firefox&sid=82721ffd&pbk=zYInNWfdberQjmXg79-wQj4xy58QA-7d3bglSNq0nE0#UNKNOWN
+# source:FLAT447_white updated:2026-11-30T15:35:13Z count:1
+vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.45.22:8553?&security=reality&pbk=puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI&sid=0c519095&fp=firefox&sni=www.samsung.com&type=tcp&headerType=none&host=www.samsung.com&path=%2F#🇮🇹 Italy
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
 # source:ebrasha updated:2026-11-30T15:16:33Z count:8
