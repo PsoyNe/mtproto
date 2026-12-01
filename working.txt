@@ -75,11 +75,9 @@ vless://f624ec4d-3a6e-4ef9-9409-089c5fa8b0b7@45.151.30.201:443?security=reality&
 vless://3aad695f-f521-4cf2-9c21-59531c70d591@212.41.8.191:443?flow=xtls-rprx-vision&security=reality&sni=pl3.flcplonnectius.com&fp=firefox&pbk=8ixpAFsv9z1fGZwI0v1f7cCghzZ02Zx19nZNNSyhS3c&sid=ec642685&encryption=none&type=tcp#🇵🇱 Poland
 vless://f624ec4d-3a6e-4ef9-9409-089c5fa8b0b7@45.151.30.201:443?flow=xtls-rprx-vision&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&security=reality&sid=305321c34191f1f3&sni=kz1.stich.my&fp=edge#UNKNOWN
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@76574ct.nl8.h1clayd.click:443?encryption=none&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&security=reality&sid=2ca59bdc5121f921&sni=76574ct.nl8.h1clayd.click&type=tcp&fp=ios#UNKNOWN
-# source:aviamastersgh updated:2026-12-01T11:41:45Z count:4
-vless://a5446e31-6370-42cc-b6d4-44698f57acf5@87.120.252.67:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=game.worldoftanks.com#🇺🇸 United States
-vless://9bdfe54d-44b6-44cd-9bb9-f079829e4db2@coughed-gongs.freevideochats.org:443?mode=auto&path=/&security=reality&encryption=none&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&host=game.worldoftanks.com&fp=chrome&type=xhttp&sni=game.worldoftanks.com#🇺🇸 United States
+# source:aviamastersgh updated:2026-12-01T15:05:57Z count:2
 vless://b0296570-3467-4de6-860b-691886b14c05@caudal-reason.freevideochats.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=worldoftanks.eu#🇺🇸 United States
-vless://36edddde-95f7-4f30-966e-6c19c737ef55@free.fugui.lol:54075?type=tcp&encryption=none&host=&path=&headerType=none&quicSecurity=none&serviceName=&security=reality&flow=xtls-rprx-vision&fp=chrome&insecure=0&pcs=&sni=swdist.apple.com&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83#🇭🇰 Hong Kong
+vless://a5446e31-6370-42cc-b6d4-44698f57acf5@87.120.252.67:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=game.worldoftanks.com#🇺🇸 United States
 # source:AetrisVPN_white updated:2026-12-01T11:43:15Z count:9
 vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@89.124.92.143:443?flow=xtls-rprx-vision&security=reality&sni=gpuger1.inboxlv.app&fp=firefox&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM#🇳🇱 Netherlands
 vless://b247d9fc-188a-4d45-86e4-8bc76b5e732b@83.141.70.102:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA&security=reality&sid=caee11cf164c6e6a&sni=ru1.cloudgran.net&type=tcp#🇷🇺 Russia
