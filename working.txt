@@ -63,10 +63,12 @@ vless://36edddde-95f7-4f30-966e-6c19c737ef55@free.fugui.lol:54075?type=tcp&encry
 # source:AetrisVPN_white updated:2026-12-01T21:56:46Z count:2
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.92.143.2:443?encryption=none&flow=xtls-rprx-vision&pbk=tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU&security=reality&sid=6fddab1e1e358290&sni=f309e0t.fi24.h1clayd.shop&type=tcp&fp=edge#🇫🇮 Finland
 vless://c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f@153.56.231.182:443?security=reality&fp=firefox&pbk=h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do&sid=e8ad90b7cad2ed75&sni=21fe89t.de35.h1clayd.shop#🇩🇪 Germany
-# source:AetrisVPN_global updated:2026-12-01T18:33:27Z count:3
+# source:AetrisVPN_global updated:2026-12-01T21:59:32Z count:5
+vless://c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f@153.56.231.182:443?encryption=none&fp=firefox&pbk=h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do&security=reality&sid=e8ad90b7cad2ed75&sni=21fe89t.de35.h1clayd.shop&type=tcp#🇩🇪 Germany
+vless://018cc321-b683-400c-84df-9f94fc14e44f@c3f5cb9e.fi23.h1clayd.shop:443?type=raw&security=reality&sni=c3f5cb9e.fi23.h1clayd.shop&fp=firefox&pbk=IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4&sid=aaf5efcafe9a1b1e&spx=%2F822b9c4bb1a2055&flow=xtls-rprx-vision#🇫🇮 Finland
+vless://a8d16510-3694-4922-ba0d-5fd067e43843@176.126.122.236:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&security=reality&sni=challenge.worldoftanks.eu&type=tcp#🇺🇸 United States
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@e293c7t.us3.h1clayd.click:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w&sid=449f801b009f33f4&sni=e293c7t.us3.h1clayd.click#🇺🇸 United States
 vless://22fceaac-aef2-41ad-a131-06bb7919c6f9@87.120.106.95:443?type=xhttp&security=reality&fp=firefox&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=samoanews.com&host=samoanews.com&mode=auto#UNKNOWN
-vless://018cc321-b683-400c-84df-9f94fc14e44f@c3f5cb9e.fi23.h1clayd.shop:443?type=raw&security=reality&sni=c3f5cb9e.fi23.h1clayd.shop&fp=firefox&pbk=IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4&sid=aaf5efcafe9a1b1e&spx=%2F822b9c4bb1a2055&flow=xtls-rprx-vision#🇫🇮 Finland
 # source:FLAT447_black updated:2026-12-01T18:35:22Z count:53
 vless://e8655f37-95d3-4a69-b23b-8623d059bdf5@162.216.231.214:443?type=xhttp&security=reality&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=samoanews.com&host=samoanews.com&mode=auto#UNKNOWN
 vless://da9fa513-d8a6-48a0-b266-d31062375070@162.216.231.214:443?type=xhttp&security=reality&fp=firefox&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=rss.worldoftanks.com&host=rss.worldoftanks.com#🇺🇸 United States
