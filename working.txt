@@ -158,10 +158,9 @@ vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@76574ct.nl8.h1clayd.click:443?secur
 # source:aviamastersgh updated:2026-12-01T04:48:15Z count:2
 vless://f10fef5d-645e-4e9e-8cb4-35e644dbfa4e@87.120.252.67:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=samoanews.com#🇺🇸 United States
 vless://51a12d4d-dfcd-4b87-bb55-68e0e629dd48@caudal-reason.freevideochats.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=lockheart.info#🇺🇸 United States
-# source:AetrisVPN_white updated:2026-12-01T01:28:56Z count:4
-vless://2765f87d-9245-4109-9b29-b3750c8dce49@pawuk.belka.tv:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=pawuk.belka.tv&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=firefox#🇩🇪 Germany
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@13.141.36.43:443?encryption=none&flow=xtls-rprx-vision&pbk=KL_OXi6x4KXO7T4xJGhA83SJtXyWXIbskbuGpIcefWY&security=reality&sid=6a9539c48b9dbf87&sni=31b300t.nl18.h1clayd.click&type=tcp&fp=ios#🇳🇱 Netherlands
+# source:AetrisVPN_white updated:2026-12-01T04:49:53Z count:3
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.92.143.2:443?encryption=none&flow=xtls-rprx-vision&pbk=tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU&security=reality&sid=6fddab1e1e358290&sni=f309e0t.fi24.h1clayd.shop&type=tcp&fp=edge#🇫🇮 Finland
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@13.141.36.43:443?encryption=none&flow=xtls-rprx-vision&pbk=KL_OXi6x4KXO7T4xJGhA83SJtXyWXIbskbuGpIcefWY&security=reality&sid=6a9539c48b9dbf87&sni=31b300t.nl18.h1clayd.click&type=tcp&fp=ios#🇳🇱 Netherlands
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@31b300t.nl18.h1clayd.click:443?flow=xtls-rprx-vision&headerType=none&pbk=KL_OXi6x4KXO7T4xJGhA83SJtXyWXIbskbuGpIcefWY&security=reality&sid=6a9539c48b9dbf87&sni=31b300t.nl18.h1clayd.click&type=tcp&fp=edge#🇳🇱 Netherlands
 # source:AetrisVPN_global updated:2026-12-01T01:31:28Z count:9
 vless://69795cb7-77be-4b9a-8e1f-66a4d75b3e0b@2.27.26.144:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=aq-1.global-cdn.org&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335&fp=firefox&spx=/v/7zpcwottodxve#🇫🇮 Finland
