@@ -78,16 +78,11 @@ vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@76574ct.nl8.h1clayd.click:443?encry
 # source:aviamastersgh updated:2026-12-01T15:05:57Z count:2
 vless://b0296570-3467-4de6-860b-691886b14c05@caudal-reason.freevideochats.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=worldoftanks.eu#🇺🇸 United States
 vless://a5446e31-6370-42cc-b6d4-44698f57acf5@87.120.252.67:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=game.worldoftanks.com#🇺🇸 United States
-# source:AetrisVPN_white updated:2026-12-01T11:43:15Z count:9
-vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@89.124.92.143:443?flow=xtls-rprx-vision&security=reality&sni=gpuger1.inboxlv.app&fp=firefox&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM#🇳🇱 Netherlands
+# source:AetrisVPN_white updated:2026-12-01T15:07:27Z count:4
 vless://b247d9fc-188a-4d45-86e4-8bc76b5e732b@83.141.70.102:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA&security=reality&sid=caee11cf164c6e6a&sni=ru1.cloudgran.net&type=tcp#🇷🇺 Russia
-vless://33d42f6b-da94-4ac3-8eb1-493d5b2ea3a0@213.165.58.176:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=hRllSmqS51Qaj-QyVKUxaB3NxHXY6yi-eITBeFPqnXQ&security=reality&sid=825d392c67e4&sni=fn.webfree.icu&type=tcp#🇫🇮 Finland
-vless://6e7074b7-1af9-441d-9e01-2364e3eb8460@95.133.247.20:8443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=fr.atlanta-api.com&pbk=dJqaQL_kSl2DFR7Dx3igZXhPuw1uW9d7XejtyYSvkGg&sid=aaa2ba7d45c12957&fp=edge&spx=%2Fv%2F7zpcwottodxve&encryption=none#🇫🇷 France
-vless://c5860bb8-1c5a-4bf5-9395-3d8597275298@87.242.95.254:8009?flow=xtls-rprx-vision&security=reality&sni=87.242.95.254&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&sid=abcd#UNKNOWN
-vless://c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f@153.56.231.182:443?security=reality&fp=firefox&pbk=h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do&sid=e8ad90b7cad2ed75&sni=21fe89t.de35.h1clayd.shop#🇩🇪 Germany
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@31b300t.nl18.h1clayd.click:443?flow=xtls-rprx-vision&headerType=none&pbk=KL_OXi6x4KXO7T4xJGhA83SJtXyWXIbskbuGpIcefWY&security=reality&sid=6a9539c48b9dbf87&sni=31b300t.nl18.h1clayd.click&type=tcp&fp=ios#🇳🇱 Netherlands
-vless://59773e6c-f55d-48f7-ae1b-4b39923239c6@177.3.208.80:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=www.ardmediathek.de&pbk=uHD6uxqVzijIR8DlpqHwhT9bEDq9uwCAPaNozssGBHA&sid=959de1e87114bd3e&fp=chrome&spx=%2Fv%2F7zpcwottodxve&encryption=none#UNKNOWN
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@13.141.36.43:443?encryption=none&flow=xtls-rprx-vision&pbk=KL_OXi6x4KXO7T4xJGhA83SJtXyWXIbskbuGpIcefWY&security=reality&sid=6a9539c48b9dbf87&sni=31b300t.nl18.h1clayd.click&type=tcp&fp=edge#🇳🇱 Netherlands
+vless://c5860bb8-1c5a-4bf5-9395-3d8597275298@87.242.95.254:8009?flow=xtls-rprx-vision&security=reality&sni=87.242.95.254&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&sid=abcd#🇵🇱 Poland
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.92.143.2:443?encryption=none&flow=xtls-rprx-vision&pbk=tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU&security=reality&sid=6fddab1e1e358290&sni=f309e0t.fi24.h1clayd.shop&type=tcp&fp=edge#🇫🇮 Finland
+vless://c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f@153.56.231.182:443?security=reality&fp=firefox&pbk=h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do&sid=e8ad90b7cad2ed75&sni=21fe89t.de35.h1clayd.shop#UNKNOWN
 # source:AetrisVPN_global updated:2026-12-01T11:46:02Z count:15
 vless://6f1ac2ee-4382-4869-9049-1a07e3bdc3dd@177.202.118.19:3101?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=LRizzTQQOURAqBEwIQ45zRBBg6Q-9NdjZ02-AnRsSXg&fp=firefox&type=tcp&sni=nl2-ykb86k.vpvr4ib84nuv6hdkt.ru&sid=8ea327de6a5bc301#🇳🇱 Netherlands
 vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@79.182.58.170:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=PrRVlkkbXfTg7j4AzXrdVvkrqqKL7K3CLTRc27Jmrws&security=reality&sid=95c9f24dd9ad36d3&sni=c46805t.ee3.h1clayd.click&type=tcp#🇩🇪 Germany
