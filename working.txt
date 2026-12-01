@@ -26,8 +26,8 @@ vless://81d81baa-1450-4f1a-a152-82da8a2584ec@homestead-walloping.sports-streams.
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@201.58.139.197:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM&sid=92aee92130b46fe2&sni=6bf329t.nl25.h1clayd.shop#🇳🇱 Netherlands
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@6bf329t.nl25.h1clayd.shop:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=6bf329t.nl25.h1clayd.shop&pbk=p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM&sid=92aee92130b46fe2&fp=firefox&headerType=none&encryption=none#🇳🇱 Netherlands
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@76574ct.nl8.h1clayd.click:443?security=reality&type=tcp&packetEncoding=xudp&sni=76574ct.nl8.h1clayd.click&fp=firefox&sid=2ca59bdc5121f921&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&encryption=none#🇳🇱 Netherlands
-# source:roosterkid updated:2026-11-20T01:21:45Z count:1
-vless://ead3595f-4020-4e76-a3ec-c248e1a2f2f7@free.fugui.lol:47396?&security=reality&flow=xtls-rprx-vision&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&fp=chrome&sni=swdist.apple.com&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#🇭🇰 Hong Kong
+# source:roosterkid updated:2026-12-01T01:17:51Z count:1
+vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?encryption=none&flow=xtls-rprx-vision&security=reality&sni=swdist.apple.com&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#🇭🇰 Hong Kong
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
 # source:igareck updated:2026-11-30T22:06:41Z count:11
