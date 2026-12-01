@@ -110,7 +110,7 @@ vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.133.149.217:443?encryption=none&
 vless://59c583be-e58b-4ca7-8fd3-23312c3ddf21@82.202.183.4:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=smart-api01.burevestnik.io&pbk=N1QBB-CAUDTDUnmAqXUY7MM82bCXPsgka6zlFzBGaTQ&fp=firefox&spx=%2Fv%2F7zpcwottodxve&encryption=none#UNKNOWN
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@7f509et.nl27.h1clayd.shop:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=7f509et.nl27.h1clayd.shop&pbk=AE4hF3H1Ck7Wrzozl4UQLPNhnH2OLgpqprL--cWBa0E&sid=1bbcdef9fb51e9f7&fp=firefox&headerType=none#UNKNOWN
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.133.149.217:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=AE4hF3H1Ck7Wrzozl4UQLPNhnH2OLgpqprL--cWBa0E&security=reality&sid=1bbcdef9fb51e9f7&sni=7f509et.nl27.h1clayd.shop&type=tcp#🇳🇱 Netherlands
-# source:aviamastersgh updated:2026-12-01T04:48:15Z count:2
+# source:aviamastersgh updated:2026-12-01T08:13:17Z count:2
 vless://f10fef5d-645e-4e9e-8cb4-35e644dbfa4e@87.120.252.67:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=samoanews.com#🇺🇸 United States
 vless://51a12d4d-dfcd-4b87-bb55-68e0e629dd48@caudal-reason.freevideochats.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=lockheart.info#🇺🇸 United States
 # source:AetrisVPN_white updated:2026-12-01T04:49:53Z count:3
