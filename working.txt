@@ -38,10 +38,9 @@ vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=realit
 vless://bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc@fi2.stich.my:443?flow=xtls-rprx-vision&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&security=reality&sid=305321c34191f1f3&sni=fi2.stich.my&type=tcp&fp=edge#UNKNOWN
 # source:aviamastersgh updated:2026-12-02T13:06:02Z count:1
 vless://c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f@153.56.231.182:443?security=reality&encryption=none&pbk=h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do&headerType=none&fp=chrome&type=tcp&sni=21fe89t.de35.h1clayd.shop&sid=e8ad90b7cad2ed75#🇩🇪 Germany
-# source:AetrisVPN_white updated:2026-12-02T09:35:47Z count:3
-vless://726eaafe-2095-4542-b1cc-ad51f1f28964@135.126.12.140:443?flow=xtls-rprx-vision&security=reality&sni=cvetidamam.growmart.site&fp=firefox&pbk=LW0B4oSrkCd3atsq6Lr3M2dDReW8dVtodLsau4qlxWM&sid=05a874ff16cfe500#🇳🇱 Netherlands
+# source:AetrisVPN_white updated:2026-12-02T13:07:25Z count:2
 vless://726eaafe-2095-4542-b1cc-ad51f1f28964@dogklinik.growmart.site:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=dogklinik.growmart.site&pbk=ju1YyCfbO_sLy_LZK6G7DbHpR8hhmSc4SaOLLbjuGSE&sid=cd9c321977831739&fp=firefox#🇳🇱 Netherlands
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@f2b773t.nl12.h1clayd.click:443?flow=xtls-rprx-vision&headerType=none&pbk=SB5NkiJAVAUvgtYdPgv9OyrPay4EJqxhCYZxHK8pBwQ&security=reality&sid=b1174b48b937c151&sni=f2b773t.nl12.h1clayd.click&type=tcp&fp=ios#🇳🇱 Netherlands
+vless://0876cfec-41c7-4b1d-9e08-a082b735efa9@62.60.255.129:10443?security=reality&flow=xtls-rprx-vision&fp=qq&pbk=S2eD61fCVg8SCE4JWloODFxnwhssnZjJ2xh0F4ELER4&sid=b48d95177b2468a8&sni=fi1.healvpn.space#UNKNOWN
 # source:AetrisVPN_global updated:2026-12-02T09:38:37Z count:21
 vless://64b0650b-fe50-4f10-9dce-68ad9e452259@90.156.150.130:6443?flow=xtls-rprx-vision&type=raw&security=reality&sni=mostmev2.loneliumvpn.click&pbk=gtWbRxn203JiZhVkdmrSEjmZFOQL0Q19lXEsCXPBblg&sid=c2425cc973554c5c&fp=firefox#🇵🇱 Poland
 vless://42b3f2f2-fe0e-55bb-a0fe-e4c37c3ed577@135.106.208.31:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=VgX9N3I4ELJA5PCSaEXwJMly3GprvfDWhNTAu5yfgm0&sid=c00d8a77&sni=max.ru#🇵🇱 Poland
