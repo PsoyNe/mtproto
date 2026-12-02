@@ -55,15 +55,11 @@ vless://d6f86ea2-e932-1b5b-aa54-e5203d42c173@168.113.141.103:443?security=realit
 # source:AetrisVPN_white updated:2026-12-02T13:07:25Z count:2
 vless://726eaafe-2095-4542-b1cc-ad51f1f28964@dogklinik.growmart.site:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=dogklinik.growmart.site&pbk=ju1YyCfbO_sLy_LZK6G7DbHpR8hhmSc4SaOLLbjuGSE&sid=cd9c321977831739&fp=firefox#🇳🇱 Netherlands
 vless://0876cfec-41c7-4b1d-9e08-a082b735efa9@62.60.255.129:10443?security=reality&flow=xtls-rprx-vision&fp=qq&pbk=S2eD61fCVg8SCE4JWloODFxnwhssnZjJ2xh0F4ELER4&sid=b48d95177b2468a8&sni=fi1.healvpn.space#UNKNOWN
-# source:AetrisVPN_global updated:2026-12-02T13:10:27Z count:8
-vless://12a399f2-4f3c-0001-a61e-979745f1277d@178.254.168.90:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=brointelengence.com&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&sid=1c3e8241a8743df9&fp=chrome#🇳🇱 Netherlands
+# source:AetrisVPN_global updated:2026-12-02T16:36:49Z count:4
 vless://d7474e47-98d7-43c6-ba32-fe8a703c782f@b-3.anarabdulaev.com:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=b-3.anarabdulaev.com&pbk=10pHPLYoqUmpcLRoTbEYCuGuMxTW4_WBfOPsslZMmEA&sid=cab55e3e&fp=firefox#🇫🇮 Finland
-vless://d6f86ea2-e932-1b61-aa54-e5203d42c173@168.113.143.80:443?type=raw&security=reality&flow=xtls-rprx-vision&sni=charts.larchstatic.com&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&sid=165001f96060b6bd&fp=firefox&spx=%2Fv%2F7zpcwottodxve#🇮🇳 India
-vless://17dfe571-253a-4ad5-acb7-1c40e2692249@109.73.206.122:2443/?type=tcp&encryption=none&flow=&sni=s2.slimerancher.pro&fp=firefox&security=reality&pbk=ebqnMco0yHnI3DLE_BfTTBbl6CRATn_c6sSw3D8VoG8&sid=35c028d9d9de#UNKNOWN
-vless://0876cfec-41c7-4b1d-9e08-a082b735efa9@62.60.255.129:10443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=S2eD61fCVg8SCE4JWloODFxnwhssnZjJ2xh0F4ELER4&sid=b48d95177b2468a8&sni=fi1.healvpn.space#🇫🇮 Finland
-vless://e89502d5-32ba-000b-9f1e-595661f089db@37.139.42.37:443?flow=xtls-rprx-vision&security=reality&sni=rf.stich.my&fp=qq&pbk=H9fcn9PYzwPVE1egy37sbK04CCXE0dn4goOfiFFsIEs&sid=acc22b7b5ba9dbf2&type=raw#🇩🇪 Germany
-vless://d6f86ea2-e932-1b5b-aa54-e5203d42c173@191.217.243.77:8443?flow=xtls-rprx-vision&fp=firefox&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&security=reality&sid=165001f96060b6bd&sni=charts.larchstatic.com&type=raw#🇭🇰 Hong Kong
-vless://018cc321-b683-400c-84df-9f94fc14e44f@89.125.234.92:443?flow=xtls-rprx-vision&fp=firefox&pbk=IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4&security=reality&sid=aaf5efcafe9a1b1e&sni=c3f5cb9e.fi23.h1clayd.shop&type=raw#UNKNOWN
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@3146e2t.es10.h1clayd.shop:443?type=raw&security=reality&fp=firefox&pbk=tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04&sid=3989d4c92a195470&sni=3146e2t.es10.h1clayd.shop#UNKNOWN
+vless://d6f86ea2-e932-1b61-aa54-e5203d42c173@168.113.143.80:443?type=raw&security=reality&flow=xtls-rprx-vision&sni=charts.larchstatic.com&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&sid=165001f96060b6bd&fp=firefox&spx=%2Fv%2F7zpcwottodxve#UNKNOWN
+vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?encryption=none&flow=xtls-rprx-vision&security=reality&sni=swdist.apple.com&fp=random&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&type=tcp&headerType=none#UNKNOWN
 # source:FLAT447_black updated:2026-12-02T13:12:01Z count:3
 vless://89424034-d8de-4173-98b6-ef0a85b8c98f@5da0f2t.de40.h1clayd.shop:443?encryption=none&pbk=wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg&security=reality&sid=940b4190cc186320&sni=5da0f2t.de40.h1clayd.shop&spx=%2F&type=tcp&fp=ios#🇩🇪 Germany
 vless://c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f@153.56.231.182:443?encryption=none&fp=firefox&pbk=h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do&security=reality&sid=e8ad90b7cad2ed75&sni=21fe89t.de35.h1clayd.shop&type=tcp#🇩🇪 Germany
