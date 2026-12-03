@@ -1,5 +1,8 @@
-# source:SoliSpirit updated:2026-12-03T09:50:20Z count:1
-vless://1b9a5411-029c-47f4-9e8e-8f3ba49c7ec7@foryou.in.ir.bhbh.net:8888?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=9vf04FZVGlG1gmjimp1mz_QRlWcfR4Num6A5aCFqhE8&security=reality&sid=39&sni=c.s-microsoft.com&spx=/0f5d8f621c6e8d5&support-x25519mlkem768=true&type=tcp#🇫🇷 France
+# source:SoliSpirit updated:2026-12-03T13:17:00Z count:4
+vless://c88e3f12-ad4a-4960-8a81-eecd2289b128@snapp.ir.kanek.paxaro.ir:443?security=reality&encryption=none&pbk=oYzGaAJp6SjTaoQSa-QxNHiIyvdkJ0glN62EPqioMEY&headerType=&fp=chrome&type=tcp&sni=cloud.digitalocean.com&sid=197b9a8e622bf2d8#🇩🇪 Germany
+vless://1b9a5411-029c-47f4-9e8e-8f3ba49c7ec7@foryou.in.ir.bhbh.net:8888?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=9vf04FZVGlG1gmjimp1mz_QRlWcfR4Num6A5aCFqhE8&security=reality&sid=39&sni=c.s-microsoft.com&spx=/0f5d8f621c6e8d5&support-x25519mlkem768=true&type=tcp#UNKNOWN
+vless://810d2d46-81e4-4a3a-a9e5-0ce91983b8ed@45.150.36.111:443?mode=auto&security=reality&encryption=none&pbk=PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8&fp=chrome&type=xhttp&sni=www.sutd.edu.sg&sid=0123456789abcdef#🇸🇬 Singapore
+vless://d6f86ea2-e932-1b5b-aa54-e5203d42c173@168.113.141.103:443?security=reality&encryption=none&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&headerType=none&fp=safari&spx=%2Fv%2F7zpcwottodxve&type=tcp&flow=xtls-rprx-vision&sni=charts.larchstatic.com&sid=165001f96060b6bd#UNKNOWN
 # source:wiki updated:2026-12-03T12:15:40Z count:4
 vless://c8e40f7d-5d6c-4c96-8151-0582c65b5465@141.0.187.220:11443?sni=141.0.187.4&flow=xtls-rprx-vision&fp=firefox&security=reality&pbk=GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE&sid=26ca0f0ba115925d#🇳🇱 Netherlands
 vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@yxvat8b5e.siwy-node.552213.xyz:20000?flow=xtls-rprx-vision&fp=chrome&pbk=cvWfxxOeo8Uwn9zkeYZ5Hx2DWnAxm9ahmVaioSf7bVI&security=reality&sid=68214070&sni=www.ragora.de&type=tcp#🇸🇮 Slovenia
