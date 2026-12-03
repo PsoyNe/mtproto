@@ -11,10 +11,8 @@ vless://d6f86ea2-e932-1b5b-aa54-e5203d42c173@168.113.141.103:443?encryption=none
 vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?encryption=none&flow=xtls-rprx-vision&security=reality&sni=swdist.apple.com&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#🇭🇰 Hong Kong
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
-# source:igareck updated:2026-12-03T12:52:20Z count:3
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt5.h1clayd.shop:443?encryption=none&security=reality&sni=bdc5a0t.lt5.h1clayd.shop&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&type=tcp&headerType=none#UNKNOWN
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt5.h1clayd.shop:443?encryption=none&headerType=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&security=reality&sid=0b7a02ad3ef5b4e3&sni=bdc5a0t.lt5.h1clayd.shop&type=tcp&fp=safari#UNKNOWN
-vless://d6e78fde-772f-4124-90c6-7d83ff55ee4c@90.156.210.113:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&sid=3f8f63d4b2a5226f&sni=edge.copperkiln.top#UNKNOWN
+# source:igareck updated:2026-12-03T16:19:28Z count:1
+vless://b004845f-5c2e-4d86-b23f-34499f0bac2d@api.setevoypriliv.cc:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=api.setevoypriliv.cc&fp=safari&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&type=tcp&headerType=none#UNKNOWN
 # source:aviamastersgh updated:2026-12-03T12:55:05Z count:1
 vless://d6f86ea2-e932-1b5b-aa54-e5203d42c173@168.113.141.103:443?security=reality&encryption=none&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&headerType=none&fp=chrome&spx=/v/7zpcwottodxve&type=tcp&flow=xtls-rprx-vision&sni=charts.larchstatic.com&sid=165001f96060b6bd#UNKNOWN
 # source:AetrisVPN_white updated:2026-12-03T09:29:38Z count:1
