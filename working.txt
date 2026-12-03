@@ -13,8 +13,8 @@ vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=realit
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt5.h1clayd.shop:443?encryption=none&security=reality&sni=bdc5a0t.lt5.h1clayd.shop&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&type=tcp&headerType=none#UNKNOWN
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt5.h1clayd.shop:443?encryption=none&headerType=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&security=reality&sid=0b7a02ad3ef5b4e3&sni=bdc5a0t.lt5.h1clayd.shop&type=tcp&fp=safari#UNKNOWN
 vless://d6e78fde-772f-4124-90c6-7d83ff55ee4c@90.156.210.113:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&sid=3f8f63d4b2a5226f&sni=edge.copperkiln.top#UNKNOWN
-# source:aviamastersgh updated:2026-12-03T06:06:52Z count:1
-vless://d6f86ea2-e932-1b5b-aa54-e5203d42c173@168.113.141.103:443?security=reality&encryption=none&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&headerType=none&fp=chrome&spx=/v/7zpcwottodxve&type=tcp&flow=xtls-rprx-vision&sni=charts.larchstatic.com&sid=165001f96060b6bd#🇭🇰 Hong Kong
+# source:aviamastersgh updated:2026-12-03T12:55:05Z count:1
+vless://d6f86ea2-e932-1b5b-aa54-e5203d42c173@168.113.141.103:443?security=reality&encryption=none&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&headerType=none&fp=chrome&spx=/v/7zpcwottodxve&type=tcp&flow=xtls-rprx-vision&sni=charts.larchstatic.com&sid=165001f96060b6bd#UNKNOWN
 # source:AetrisVPN_white updated:2026-12-03T09:29:38Z count:1
 vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@31.207.7.198:443?encryption=none&type=tcp&security=reality&sni=sub2.newvpnsubscribe.cfd&pbk=zzmJDz2BcHvzKNCXmYRxwO3m0o5e0iQ8IrYtFvG_FBc&sid=1b940ac96255e6&fp=firefox&spx=/HGSagB5oJwiVlLl#🇫🇮 Finland
 # source:AetrisVPN_global updated:2026-12-03T09:32:22Z count:6
