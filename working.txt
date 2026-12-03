@@ -35,6 +35,5 @@ vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@95e489t.pl17.h1clayd.shop:443?type=
 vless://c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f@153.56.231.182:443?security=reality&fp=firefox&pbk=h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do&sid=e8ad90b7cad2ed75&sni=21fe89t.de35.h1clayd.shop#🇩🇪 Germany
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
-# source:ebrasha updated:2026-12-03T09:23:11Z count:2
+# source:ebrasha updated:2026-12-03T12:44:06Z count:1
 vless://1b9a5411-029c-47f4-9e8e-8f3ba49c7ec7@foryou.in.ir.bhbh.net:8888?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=9vf04FZVGlG1gmjimp1mz_QRlWcfR4Num6A5aCFqhE8&security=reality&sid=39&sni=c.s-microsoft.com&spx=/0f5d8f621c6e8d5&support-x25519mlkem768=true&type=tcp#🇫🇷 France
-vless://4201786b-d99b-4147-a5f0-20d47acddb81@4935e4t.de25.h1clayd.click:443?security=reality&type=tcp&packetEncoding=xudp&sni=4935e4t.de25.h1clayd.click&fp=chrome&flow=xtls-rprx-vision&sid=6976d670818644cc&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw#UNKNOWN
