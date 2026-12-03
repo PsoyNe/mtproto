@@ -44,8 +44,7 @@ vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=realit
 # source:igareck updated:2026-12-03T06:04:05Z count:2
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt5.h1clayd.shop:443?encryption=none&security=reality&sni=bdc5a0t.lt5.h1clayd.shop&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&type=tcp&headerType=none&fp=firefox#🇱🇹 Lithuania
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt5.h1clayd.shop:443?encryption=none&security=reality&sni=bdc5a0t.lt5.h1clayd.shop&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&type=tcp&headerType=none&fp=random#🇱🇹 Lithuania
-# source:aviamastersgh updated:2026-12-03T02:47:39Z count:2
-vless://c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f@153.56.231.182:443?security=reality&encryption=none&pbk=h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do&headerType=none&fp=chrome&type=tcp&sni=21fe89t.de35.h1clayd.shop&sid=e8ad90b7cad2ed75#🇩🇪 Germany
+# source:aviamastersgh updated:2026-12-03T06:06:52Z count:1
 vless://d6f86ea2-e932-1b5b-aa54-e5203d42c173@168.113.141.103:443?security=reality&encryption=none&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&headerType=none&fp=chrome&spx=/v/7zpcwottodxve&type=tcp&flow=xtls-rprx-vision&sni=charts.larchstatic.com&sid=165001f96060b6bd#🇭🇰 Hong Kong
 # source:AetrisVPN_white updated:2026-12-03T02:49:09Z count:1
 vless://726eaafe-2095-4542-b1cc-ad51f1f28964@dogklinik.growmart.site:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=dogklinik.growmart.site&pbk=ju1YyCfbO_sLy_LZK6G7DbHpR8hhmSc4SaOLLbjuGSE&sid=cd9c321977831739&fp=firefox#🇳🇱 Netherlands
