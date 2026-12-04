@@ -18,8 +18,8 @@ vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@83.171.241.144:443?security=reality
 vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&sni=www.microsoft.com&fp=chrome#🇸🇬 Singapore
 # source:AetrisVPN_white updated:2026-12-04T09:40:56Z count:1
 vless://8f61d1d6-8e48-45f9-a0aa-700adf99a2f9@love.getsrvbot.xyz:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=love.getsrvbot.xyz&pbk=x1lAN9wifZEuBBLwPkgsQ6W1XxhHLVlkgYN1K5vrGUQ&sid=386de82f0ed53b98&fp=firefox#🇵🇱 Poland
-# source:AetrisVPN_global updated:2026-12-04T02:48:53Z count:1
-vless://d6f86ea2-e932-1b5b-aa54-e5203d42c173@168.113.141.103:443?security=reality&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&fp=safari&spx=%2Fv%2F7zpcwottodxve&type=raw&flow=xtls-rprx-vision&sni=charts.larchstatic.com&sid=165001f96060b6bd#🇭🇰 Hong Kong
+# source:AetrisVPN_global updated:2026-12-04T09:43:35Z count:1
+vless://8f61d1d6-8e48-45f9-a0aa-700adf99a2f9@love.getsrvbot.xyz:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=love.getsrvbot.xyz&pbk=x1lAN9wifZEuBBLwPkgsQ6W1XxhHLVlkgYN1K5vrGUQ&sid=386de82f0ed53b98&fp=firefox#🇫🇮 Finland
 # source:FLAT447_black updated:2026-12-03T02:53:47Z count:5
 vless://89424034-d8de-4173-98b6-ef0a85b8c98f@5da0f2t.de40.h1clayd.shop:443?encryption=none&pbk=wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg&security=reality&sid=940b4190cc186320&sni=5da0f2t.de40.h1clayd.shop&spx=%2F&type=tcp&fp=ios#🇩🇪 Germany
 vless://c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f@153.56.231.182:443?encryption=none&fp=firefox&pbk=h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do&security=reality&sid=e8ad90b7cad2ed75&sni=21fe89t.de35.h1clayd.shop&type=tcp#🇩🇪 Germany
