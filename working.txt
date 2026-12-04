@@ -56,9 +56,8 @@ vless://c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f@153.56.231.182:443?encryption=none&
 vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?&security=reality&flow=xtls-rprx-vision&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&fp=ios&packet-encoding=xudp&sni=swdist.apple.com&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#🇭🇰 Hong Kong
 vless://36edddde-95f7-4f30-966e-6c19c737ef55@free.fugui.lol:54075?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&sni=swdist.apple.com&quicSecurity=none#🇭🇰 Hong Kong
 vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@7f75edt.us17.h1clayd.shop:443?pbk=gKmZ0d4Hpns-nLEZVkSEWU-Y0i8WNZk-MyuKr6LVFDM&security=reality&sid=9b69e60965080533&sni=7f75edt.us17.h1clayd.shop&type=tcp&fp=ios#UNKNOWN
-# source:FLAT447_white updated:2026-12-03T02:54:12Z count:2
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@95e489t.pl17.h1clayd.shop:443?type=tcp&security=reality&fp=firefox&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&sid=1463e3da6fb051f8&sni=95e489t.pl17.h1clayd.shop#🇵🇱 Poland
-vless://c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f@153.56.231.182:443?security=reality&fp=firefox&pbk=h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do&sid=e8ad90b7cad2ed75&sni=21fe89t.de35.h1clayd.shop#🇩🇪 Germany
+# source:FLAT447_white updated:2026-12-04T16:33:03Z count:1
+vless://b432a23a-acff-425c-bf69-70480cd6ed09@a58n97qm.newdomain.pro:443?encryption=none&flow=xtls-rprx-vision&pbk=EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8&security=reality&sid=24bdc58c105351b9&sni=noda2.worldfly.io&fp=safari#UNKNOWN
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
 # source:ebrasha updated:2026-12-04T16:18:25Z count:9
