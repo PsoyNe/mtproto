@@ -15,9 +15,8 @@ vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?encryption=non
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
 # source:igareck updated:2026-12-04T19:47:25Z count:1
 vless://ba7389a9-aa6e-4f38-b7d4-291136366461@83.171.241.173:443?flow=xtls-rprx-vision&security=reality&sni=ed2ef3t.nl19.hopnode.icu&fp=firefox&pbk=Nh5jzClQxvKC36h5Enb9mUwyiezlRIzilBdHo90ISnw&sid=958b4acf8303dccc#🇳🇱 Netherlands
-# source:aviamastersgh updated:2026-12-04T13:03:42Z count:2
-vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&sni=www.microsoft.com&fp=chrome#🇸🇬 Singapore
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@648bddt.fi6.hopnode.icu:443?security=reality&encryption=none&pbk=rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY&headerType=none&fp=chrome&spx=/&type=tcp&sni=648bddt.fi6.hopnode.icu&sid=2ded94f2e874a146#🇫🇮 Finland
+# source:aviamastersgh updated:2026-12-04T19:50:14Z count:1
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@648bddt.fi6.hopnode.icu:443?security=reality&encryption=none&pbk=rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY&headerType=none&fp=chrome&spx=/&type=tcp&sni=648bddt.fi6.hopnode.icu&sid=2ded94f2e874a146#UNKNOWN
 # source:AetrisVPN_white updated:2026-12-04T16:28:14Z count:1
 vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@d0c101t.nl28.nodegate.club:443?type=tcp&security=reality&sni=d0c101t.nl28.nodegate.club&fp=firefox&pbk=2_itmOTpMV6mdf7neUmSvT1Joigr-LNfJlcnroDLSzw&sid=a15a44d6eaab6cab&spx=%2F&encryption=none#🇳🇱 Netherlands
 # source:AetrisVPN_global updated:2026-12-04T16:30:57Z count:18
