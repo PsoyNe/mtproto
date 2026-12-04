@@ -59,8 +59,8 @@ vless://de03e988-c380-4aaf-a38d-e9a283876af3@201.34.135.111:41443?encryption=non
 vless://224afcff-381c-4334-b24d-a03418c4a1ab@2.26.8.210:443?security=reality&flow=xtls-rprx-vision&fp=randomized&pbk=b5VaXsT5MRRBTqUeSC4vSCgX_Jb9oEsSaoAoUGkihG0&sid=bcdc67aebc7e14cf&sni=x4-2.megabitvpn.org#🇺🇸 United States
 vless://bca4a956-3e7f-439c-9cb7-f6982ecb8dc8@13.143.184.248:3443?type=xhttp&security=reality&fp=ios&pbk=wSZ-HG-c86AH8sHhf8Sv4gyLODSO-Dt2hpNtbdmjI0s&sid=f091cfa65c1fabc3&sni=www.abb.com&mode=auto#🇪🇪 Estonia
 vless://31d2db60-05d1-4665-9b5c-e1cf85c8ea62@168.113.189.143:8445?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=gateway.icloud.com&fp=firefox&pbk=57YniNNntPu3ZbT7bCDYITmuBdVIUbgTveEculOZv38&sid=f194d433#🇸🇪 Sweden
-# source:aviamastersgh updated:2026-12-04T19:50:14Z count:1
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@648bddt.fi6.hopnode.icu:443?security=reality&encryption=none&pbk=rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY&headerType=none&fp=chrome&spx=/&type=tcp&sni=648bddt.fi6.hopnode.icu&sid=2ded94f2e874a146#UNKNOWN
+# source:aviamastersgh updated:2026-12-04T23:12:11Z count:1
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@ea22e7t.es4.nodegate.club:443?security=reality&encryption=none&pbk=tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8&headerType=none&fp=chrome&spx=/&type=tcp&sni=ea22e7t.es4.nodegate.club&sid=efe2b02155fac1e4#🇪🇸 Spain
 # source:AetrisVPN_white updated:2026-12-04T19:51:36Z count:1
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a7dc6bg.pl7.nodegate.club:443?encryption=none&type=tcp&security=reality&sni=a7dc6bg.pl7.nodegate.club&pbk=e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U&sid=2e09998233273745&fp=firefox&spx=/#🇵🇱 Poland
 # source:AetrisVPN_global updated:2026-12-04T19:54:15Z count:16
