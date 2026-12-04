@@ -18,8 +18,8 @@ vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=t
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@648bddt.fi6.hopnode.icu:443?security=reality&encryption=none&pbk=rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY&headerType=none&fp=chrome&spx=/&type=tcp&sni=648bddt.fi6.hopnode.icu&sid=2ded94f2e874a146#🇫🇮 Finland
 # source:AetrisVPN_white updated:2026-12-04T09:40:56Z count:1
 vless://8f61d1d6-8e48-45f9-a0aa-700adf99a2f9@love.getsrvbot.xyz:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=love.getsrvbot.xyz&pbk=x1lAN9wifZEuBBLwPkgsQ6W1XxhHLVlkgYN1K5vrGUQ&sid=386de82f0ed53b98&fp=firefox#🇵🇱 Poland
-# source:AetrisVPN_global updated:2026-12-04T09:43:35Z count:1
-vless://8f61d1d6-8e48-45f9-a0aa-700adf99a2f9@love.getsrvbot.xyz:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=love.getsrvbot.xyz&pbk=x1lAN9wifZEuBBLwPkgsQ6W1XxhHLVlkgYN1K5vrGUQ&sid=386de82f0ed53b98&fp=firefox#🇫🇮 Finland
+# source:AetrisVPN_global updated:2026-12-04T13:07:40Z count:1
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@e89a95t.es4.nodegate.club:443?type=tcp&security=reality&fp=firefox&pbk=iUKBATPLoOIEKrcfu55qEAIbp7mBKffOFtuE04H_rxM&sid=8723d5f85a95359d&sni=e89a95t.es4.nodegate.club&encryption=none#UNKNOWN
 # source:FLAT447_black updated:2026-12-03T02:53:47Z count:5
 vless://89424034-d8de-4173-98b6-ef0a85b8c98f@5da0f2t.de40.h1clayd.shop:443?encryption=none&pbk=wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg&security=reality&sid=940b4190cc186320&sni=5da0f2t.de40.h1clayd.shop&spx=%2F&type=tcp&fp=ios#🇩🇪 Germany
 vless://c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f@153.56.231.182:443?encryption=none&fp=firefox&pbk=h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do&security=reality&sid=e8ad90b7cad2ed75&sni=21fe89t.de35.h1clayd.shop&type=tcp#🇩🇪 Germany
