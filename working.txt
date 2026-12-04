@@ -13,8 +13,8 @@ vless://d6f86ea2-e932-1b5b-aa54-e5203d42c173@168.113.141.103:443?encryption=none
 vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?encryption=none&flow=xtls-rprx-vision&security=reality&sni=swdist.apple.com&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#🇭🇰 Hong Kong
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
-# source:igareck updated:2026-12-04T13:00:57Z count:1
-vless://a5848112-56cc-432b-83b5-9f00e2064c4b@api.setevoypriliv.cc:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=api.setevoypriliv.cc&fp=safari&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#UNKNOWN
+# source:igareck updated:2026-12-04T19:47:25Z count:1
+vless://ba7389a9-aa6e-4f38-b7d4-291136366461@83.171.241.173:443?flow=xtls-rprx-vision&security=reality&sni=ed2ef3t.nl19.hopnode.icu&fp=firefox&pbk=Nh5jzClQxvKC36h5Enb9mUwyiezlRIzilBdHo90ISnw&sid=958b4acf8303dccc#🇳🇱 Netherlands
 # source:aviamastersgh updated:2026-12-04T13:03:42Z count:2
 vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&sni=www.microsoft.com&fp=chrome#🇸🇬 Singapore
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@648bddt.fi6.hopnode.icu:443?security=reality&encryption=none&pbk=rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY&headerType=none&fp=chrome&spx=/&type=tcp&sni=648bddt.fi6.hopnode.icu&sid=2ded94f2e874a146#🇫🇮 Finland
