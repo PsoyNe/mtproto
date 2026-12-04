@@ -17,8 +17,8 @@ vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=realit
 vless://ba7389a9-aa6e-4f38-b7d4-291136366461@83.171.241.173:443?flow=xtls-rprx-vision&security=reality&sni=ed2ef3t.nl19.hopnode.icu&fp=firefox&pbk=Nh5jzClQxvKC36h5Enb9mUwyiezlRIzilBdHo90ISnw&sid=958b4acf8303dccc#🇳🇱 Netherlands
 # source:aviamastersgh updated:2026-12-04T19:50:14Z count:1
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@648bddt.fi6.hopnode.icu:443?security=reality&encryption=none&pbk=rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY&headerType=none&fp=chrome&spx=/&type=tcp&sni=648bddt.fi6.hopnode.icu&sid=2ded94f2e874a146#UNKNOWN
-# source:AetrisVPN_white updated:2026-12-04T16:28:14Z count:1
-vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@d0c101t.nl28.nodegate.club:443?type=tcp&security=reality&sni=d0c101t.nl28.nodegate.club&fp=firefox&pbk=2_itmOTpMV6mdf7neUmSvT1Joigr-LNfJlcnroDLSzw&sid=a15a44d6eaab6cab&spx=%2F&encryption=none#🇳🇱 Netherlands
+# source:AetrisVPN_white updated:2026-12-04T19:51:36Z count:1
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a7dc6bg.pl7.nodegate.club:443?encryption=none&type=tcp&security=reality&sni=a7dc6bg.pl7.nodegate.club&pbk=e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U&sid=2e09998233273745&fp=firefox&spx=/#🇵🇱 Poland
 # source:AetrisVPN_global updated:2026-12-04T16:30:57Z count:18
 vless://71fc1517-a797-459d-9b01-ab495dbe17e6@t5hx.mediastok.shop:2401?flow=xtls-rprx-vision&type=raw&security=reality&sni=t5hx.mediastok.shop&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&fp=firefox#🇩🇰 Denmark
 vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@27.123.224.194:8080?encryption=none&type=grpc&mode=gun&security=reality&sni=cdn.shopify.com&fp=firefox&pbk=BdP6J16lFLZtQKwujGOU-EF0sDsKPxM6GREJTxo3mlE&sid=e4&spx=%2F&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%7D#🇩🇪 Germany
