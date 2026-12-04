@@ -29,8 +29,8 @@ vless://a5848112-56cc-432b-83b5-9f00e2064c4b@api.setevoypriliv.cc:443?encryption
 # source:aviamastersgh updated:2026-12-04T13:03:42Z count:2
 vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&sni=www.microsoft.com&fp=chrome#🇸🇬 Singapore
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@648bddt.fi6.hopnode.icu:443?security=reality&encryption=none&pbk=rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY&headerType=none&fp=chrome&spx=/&type=tcp&sni=648bddt.fi6.hopnode.icu&sid=2ded94f2e874a146#🇫🇮 Finland
-# source:AetrisVPN_white updated:2026-12-04T09:40:56Z count:1
-vless://8f61d1d6-8e48-45f9-a0aa-700adf99a2f9@love.getsrvbot.xyz:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=love.getsrvbot.xyz&pbk=x1lAN9wifZEuBBLwPkgsQ6W1XxhHLVlkgYN1K5vrGUQ&sid=386de82f0ed53b98&fp=firefox#🇵🇱 Poland
+# source:AetrisVPN_white updated:2026-12-04T16:28:14Z count:1
+vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@d0c101t.nl28.nodegate.club:443?type=tcp&security=reality&sni=d0c101t.nl28.nodegate.club&fp=firefox&pbk=2_itmOTpMV6mdf7neUmSvT1Joigr-LNfJlcnroDLSzw&sid=a15a44d6eaab6cab&spx=%2F&encryption=none#🇳🇱 Netherlands
 # source:AetrisVPN_global updated:2026-12-04T13:07:40Z count:1
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@e89a95t.es4.nodegate.club:443?type=tcp&security=reality&fp=firefox&pbk=iUKBATPLoOIEKrcfu55qEAIbp7mBKffOFtuE04H_rxM&sid=8723d5f85a95359d&sni=e89a95t.es4.nodegate.club&encryption=none#UNKNOWN
 # source:FLAT447_black updated:2026-12-03T02:53:47Z count:5
