@@ -147,8 +147,14 @@ vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@179e8ft.us3.nodegate.club:443?type=
 vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@d0c101t.nl28.nodegate.club:443?type=tcp&security=reality&sni=d0c101t.nl28.nodegate.club&fp=firefox&pbk=2_itmOTpMV6mdf7neUmSvT1Joigr-LNfJlcnroDLSzw&sid=a15a44d6eaab6cab&spx=%2F&encryption=none#🇳🇱 Netherlands
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.130.140:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ae1.nfnpx.online&fp=firefox&pbk=nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo&sid=eda3fdbedf69a6a3&spx=%2F#🇵🇱 Poland
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@72.56.41.134:443?flow=xtls-rprx-vision&security=reality&sni=usa3.nfnpx.online&fp=firefox&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&sid=c47eebaddf019503#🇺🇸 United States
-# source:FLAT447_white updated:2026-12-05T02:41:34Z count:1
-vless://b432a23a-acff-425c-bf69-70480cd6ed09@a58n97qm.newdomain.pro:443?encryption=none&flow=xtls-rprx-vision&pbk=EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8&security=reality&sid=24bdc58c105351b9&sni=noda2.worldfly.io&fp=safari#🇩🇪 Germany
+# source:FLAT447_white updated:2026-12-05T06:08:12Z count:7
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@89.124.99.206:443?flow=xtls-rprx-vision&security=reality&sni=nl3.nfnpx.online&fp=firefox&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&sid=76fcb5564b425e62#🇳🇱 Netherlands
+vless://86b88b5a-8842-4b18-8759-4f1b81efe62f@188.225.33.224:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=av5EoP3cfT-aNRkg283e5H62JNTZ327gxvWy4GzwyWk&security=reality&sid=58c7cc67eaa135c0&sni=fl.whiteinet.click&type=raw#🇫🇮 Finland
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@no2.starmy.store:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=no2.starmy.store&fp=chrome&pbk=dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM&sid=e956f10dc81ca4e0&spx=%2F#🇳🇴 Norway
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@95e489t.pl17.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&sid=1463e3da6fb051f8&sni=95e489t.pl17.hopnode.icu#UNKNOWN
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.130.140:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ae1.nfnpx.online&fp=chrome&pbk=nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo&sid=eda3fdbedf69a6a3&spx=/#UNKNOWN
+vless://224afcff-381c-4334-b24d-a03418c4a1ab@187.54.0.166:443?flow=xtls-rprx-vision&security=reality&sni=st2.megabitvpn.org&fp=firefox&pbk=YTO2eLUPj_pLJijheLCvxg3d53o5BTNSjRSpJKCAa3k&sid=f54ec8b46381247f&encryption=none&type=tcp#🇩🇪 Germany
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@by1.nfnpx.online:443?security=reality&encryption=none&pbk=jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8&headerType=&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=by1.nfnpx.online&sid=9169314a19131b2f#UNKNOWN
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
 # source:ebrasha updated:2026-12-05T05:53:58Z count:24
