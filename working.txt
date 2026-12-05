@@ -99,16 +99,9 @@ vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@691fd6t.de15.hopnode.icu:443?encryp
 vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?encryption=none&flow=xtls-rprx-vision&security=reality&sni=swdist.apple.com&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#🇭🇰 Hong Kong
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
-# source:igareck updated:2026-12-05T02:32:48Z count:9
-vless://2694d829-e345-4e3a-9a46-1d38f894a1f7@139.100.197.164:443?flow=xtls-rprx-vision&security=reality&sni=d7k4586wr2.edge-origin.space&fp=firefox&pbk=xJZgy1PaEukFZ06H3VV64iLhA8nlAj2MYwC68BKA5Sc#🇫🇮 Finland
-vless://2694d829-e345-4e3a-9a46-1d38f894a1f7@168.113.142.108:443?flow=xtls-rprx-vision&security=reality&sni=su9czwrl.staticbay.sbs&fp=firefox&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA#🇵🇱 Poland
-vless://de03e988-c380-4aaf-a38d-e9a283876af3@yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg&security=reality&sid=4e07408562be&sni=river-3-369.rtbcdn.ru&spx=%2F&type=tcp#🇩🇪 Germany
-vless://2694d829-e345-4e3a-9a46-1d38f894a1f7@77.221.151.147:443?flow=xtls-rprx-vision&security=reality&sni=l8a9kem0k.fastnode.best&fp=firefox&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA#🇦🇲 Armenia
-vless://2694d829-e345-4e3a-9a46-1d38f894a1f7@168.113.141.92:443?flow=xtls-rprx-vision&security=reality&sni=nf894hmlvr2.edgestore.click&fp=firefox&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA&sid=6ba85179e30d4fc2#🇹🇷 Turkey
-vless://2694d829-e345-4e3a-9a46-1d38f894a1f7@138.124.14.93:443?flow=xtls-rprx-vision&security=reality&sni=whzj8r7or5nc.axelvora-net35.cfd&fp=firefox&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA&sid=6ba85179e30d4fc2#🇬🇧 United Kingdom
-vless://2694d829-e345-4e3a-9a46-1d38f894a1f7@138.124.14.130:443?flow=xtls-rprx-vision&security=reality&sni=n2bk3l9ikh1t.edge-parcel.sbs&fp=firefox&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA&sid=6ba85179e30d4fc2#🇦🇿 Azerbaijan
-vless://396c8904-49bf-4d4f-828e-ce86298e19f6@83.166.239.199:2109?flow=xtls-rprx-vision&security=reality&sni=59e3e5.relay-edge.net&fp=qq&pbk=4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI&sid=11f303a9ff001d7c#🇨🇦 Canada
-vless://396c8904-49bf-4d4f-828e-ce86298e19f6@185.241.195.196:2105?flow=xtls-rprx-vision&security=reality&sni=83df0a.relay-edge.net&fp=qq&pbk=4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI&sid=11f303a9ff001d7c#🇧🇷 Brazil
+# source:igareck updated:2026-12-05T05:59:47Z count:2
+vless://6da5b530-53a8-48f4-a135-01059342d1e9@web.belka.tv:443?encryption=none&flow=xtls-rprx-vision&pbk=D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo&security=reality&sid=26e2b503fada0e3a&sni=web.belka.tv&type=tcp&fp=safari#🇩🇪 Germany
+vless://de03e988-c380-4aaf-a38d-e9a283876af3@yellow-2hmq5ehr3ievlnabv8l2.concept7.ru:443?flow=xtls-rprx-vision&fp=firefox&pbk=KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg&security=reality&sid=4e07408562be&sni=river-3-369.rtbcdn.ru&spx=%2F&type=raw#🇳🇱 Netherlands
 # source:aviamastersgh updated:2026-12-04T23:12:11Z count:1
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@ea22e7t.es4.nodegate.club:443?security=reality&encryption=none&pbk=tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8&headerType=none&fp=chrome&spx=/&type=tcp&sni=ea22e7t.es4.nodegate.club&sid=efe2b02155fac1e4#🇪🇸 Spain
 # source:AetrisVPN_white updated:2026-12-05T02:36:38Z count:8
