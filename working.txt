@@ -79,9 +79,20 @@ vless://d6f86ea2-e932-1b5b-aa54-e5203d42c173@168.113.141.103:443?encryption=none
 vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?encryption=none&flow=xtls-rprx-vision&security=reality&sni=swdist.apple.com&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#🇭🇰 Hong Kong
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
-# source:igareck updated:2026-12-05T05:59:47Z count:2
-vless://6da5b530-53a8-48f4-a135-01059342d1e9@web.belka.tv:443?encryption=none&flow=xtls-rprx-vision&pbk=D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo&security=reality&sid=26e2b503fada0e3a&sni=web.belka.tv&type=tcp&fp=safari#🇩🇪 Germany
+# source:igareck updated:2026-12-05T09:29:05Z count:13
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@eu124.cdn77.icu:20084?type=tcp&headerType=none&security=reality&encryption=none&sni=eu122.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74#🇸🇮 Slovenia
+vless://1c5bd7a5-319e-206c-9454-e60e6acb8f39@94.183.195.212:20034?security=reality&sni=eu124.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74#🇭🇺 Hungary
+vless://1c5bd7a5-319e-206c-9454-e60e6acb8f39@eu124.cdn77.icu:20034?type=tcp&security=reality&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&sni=eu124.cdn77.icu#🇭🇺 Hungary
+vless://1265dfba-4ca9-4c69-bbc5-92d3261f9acb@185.86.147.184:10490?flow=xtls-rprx-vision&security=reality&sni=ads.x5.ru&fp=chrome&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326#UNKNOWN
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@94.183.195.212:20038?security=reality&sni=eu124.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74#🇩🇪 Germany
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@94.183.195.212:20044?security=reality&sni=eu124.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74#🇰🇿 Kazakhstan
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@94.183.195.212:20026?security=reality&sni=eu124.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8#🇪🇸 Spain
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@eu124.cdn77.icu:20038?type=tcp&security=reality&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&sni=eu124.cdn77.icu#🇮🇶 Iraq
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@eu124.cdn77.icu:20033?type=tcp&security=reality&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&sni=eu124.cdn77.icu#🇭🇷 Croatia
 vless://de03e988-c380-4aaf-a38d-e9a283876af3@yellow-2hmq5ehr3ievlnabv8l2.concept7.ru:443?flow=xtls-rprx-vision&fp=firefox&pbk=KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg&security=reality&sid=4e07408562be&sni=river-3-369.rtbcdn.ru&spx=%2F&type=raw#🇳🇱 Netherlands
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@94.183.195.212:20033?security=reality&sni=eu124.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74#🇭🇷 Croatia
+vless://de03e988-c380-4aaf-a38d-e9a283876af3@46.243.233.254:443?security=reality&encryption=none&pbk=KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg&headerType=&fp=firefox&spx=%2Fv%2F7zpffawadojhc&type=tcp&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&sid=6b86b273ff34#UNKNOWN
+vless://de03e988-c380-4aaf-a38d-e9a283876af3@yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443?flow=xtls-rprx-vision&fp=firefox&pbk=KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg&security=reality&sid=4e07408562be&sni=river-3-369.rtbcdn.ru&spx=%2F&type=raw#UNKNOWN
 # source:aviamastersgh updated:2026-12-05T06:02:21Z count:1
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@df1fa7t.fi6.hopnode.icu:443?security=reality&encryption=none&pbk=ZekQDzATZuBXxxkszb01Z5Xy7Cmneyaf5e8LgWWmKi4&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=df1fa7t.fi6.hopnode.icu&sid=371542a1abe2b9f7#🇫🇮 Finland
 # source:AetrisVPN_white updated:2026-12-05T06:04:01Z count:8
