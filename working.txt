@@ -67,13 +67,15 @@ vless://b432a23a-acff-425c-bf69-70480cd6ed09@a58n97qm.newdomain.pro:443?security
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@136.234.20.131:443?flow=xtls-rprx-vision&security=reality&sni=4b7159t.ch3.nodegate.club&fp=chrome&pbk=KwC9qmUkhXgSSBXAYMVKl84PTqr5HwLXwT91KJM8mR4&sid=2c2219a4915ce0b8&encryption=none&type=tcp#🇨🇭 Switzerland
 # source:aviamastersgh updated:2026-12-05T13:40:27Z count:1
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@df1fa7t.fi6.hopnode.icu:443?security=reality&encryption=none&pbk=ZekQDzATZuBXxxkszb01Z5Xy7Cmneyaf5e8LgWWmKi4&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=df1fa7t.fi6.hopnode.icu&sid=371542a1abe2b9f7#🇫🇮 Finland
-# source:AetrisVPN_white updated:2026-12-05T09:33:24Z count:6
-vless://224afcff-381c-4334-b24d-a03418c4a1ab@187.54.0.166:443?flow=xtls-rprx-vision&security=reality&sni=st2.megabitvpn.org&fp=firefox&pbk=YTO2eLUPj_pLJijheLCvxg3d53o5BTNSjRSpJKCAa3k&sid=f54ec8b46381247f&encryption=none&type=tcp#🇩🇪 Germany
-vless://b3abcc53-d116-43f2-99a8-0f1fe342223b@141.98.190.154:8232?type=tcp&headerType=none&security=reality&encryption=none&sni=made.roamnotes.site&fp=firefox&pbk=IE73vL1-Vu0XledeZafUm2vO34wfz3YKbrLKb-dBUho&sid=053278d11d4d9ae5&flow=xtls-rprx-vision#🇳🇱 Netherlands
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@ad7f4bt.nl22.nodegate.club:443?type=tcp&security=reality&fp=firefox&pbk=0WI-JHv-w7QxFZiE051S08_UG-vagSDV_zED2P7kSxw&sid=7269caa4e50e3d58&sni=ad7f4bt.nl22.nodegate.club#🇳🇱 Netherlands
-vless://d6f86ea2-e932-1b5d-aa54-e5203d42c173@168.113.142.137:443?type=tcp&headerType=none&security=reality&encryption=none&sni=charts.larchstatic.com&fp=firefox&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&sid=165001f96060b6bd&flow=xtls-rprx-vision#🇬🇧 United Kingdom
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@46.29.251.47:443?type=xhttp&security=reality&fp=firefox&pbk=Pqksz2cHOdZzR5-8MJtxfGVNDyoDStc2TatTgB3_33c&sid=f1e461de00591667&sni=bd5102t.de21.nodegate.club&mode=auto#🇩🇪 Germany
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443/?encryption=none&flow=&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&security=reality&sid=39496c3904d5ab31&sni=a8083et.de21.nodegate.club&type=tcp&fp=ios#🇩🇪 Germany
+# source:AetrisVPN_white updated:2026-12-05T13:41:48Z count:8
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@94.183.196.22:8443?security=reality&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sni=eu69.cdn77.icu#🇳🇱 Netherlands
+vless://37c7d34e-5a84-42e5-bd1f-88c5452c21af@48.103.203.13:20443?flow=xtls-rprx-vision&security=reality&sni=plh.rawivpn.com&fp=firefox&pbk=lXrqRfJ5ZvhpST2GUvhLLAGTaAkIQqV-4qLYuO9620E&sid=b3acdce4e71e4082&encryption=none&type=tcp#🇵🇱 Poland
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@179.253.182.69:443?security=reality&sni=eu64.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&encryption=none&type=tcp#🇬🇧 United Kingdom
+vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@193.178.158.138:9443?flow=xtls-rprx-vision&security=reality&sni=s3.yandexcloud.net&fp=firefox&pbk=t7TvIAb2y4iMTVGCL_wCz0ox9cb3oVDJfC65MSzLimM&sid=19e7375c&type=raw#🇵🇱 Poland
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.204.165:25353?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&sid=664b92f5168dd1b4&sni=storage-finland.peregrine-sub.net#🇫🇮 Finland
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@179.254.148.55:443?flow=xtls-rprx-vision&security=reality&sni=ger4.nfnpx.online&fp=firefox&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&sid=c47eebaddf019503#🇩🇪 Germany
+vless://3fca127d-f515-4afe-8742-32478fc784e4@nl-ams-ovh-03.kolhoz.fuck-rkn.xyz:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=crops-video.download&type=tcp#UNKNOWN
+vless://a449d403-11e5-4378-a215-b9b3c1c4e21d@85.31.151.213:443?flow=xtls-rprx-vision&security=reality&sni=psps.jetstoreapp.ru&fp=firefox&pbk=IuElg4yMzP7F5avuyucDV2ZCTmkSyZzb3OA0lI8D8EU&sid=25cd23df7c1eeeca#🇳🇱 Netherlands
 # source:AetrisVPN_global updated:2026-12-05T09:36:32Z count:17
 vless://b3abcc53-d116-43f2-99a8-0f1fe342223b@185.86.147.77:10002?flow=xtls-rprx-vision&security=reality&sni=an.yandex.ru&fp=firefox&pbk=Gc9_EFy9mw5UvB0EjeqcgTFJbwl7y5WxP4RbzN-IFXs&sid=e09533c2dc998499#🇫🇷 France
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@114d31t.nl22.nodegate.club:443?type=raw&security=reality&fp=firefox&pbk=-2jkLw8uM8Nw3L4yHz-dWy_Bw91zUVX4XkH0uzV6M0k&sid=d9add3056687e26c&sni=114d31t.nl22.nodegate.club#🇳🇱 Netherlands
