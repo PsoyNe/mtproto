@@ -110,10 +110,8 @@ vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@165.231.99.131:443?security=reality
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@ea22e7t.es4.nodegate.club:443?type=tcp&security=reality&fp=firefox&pbk=tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8&sid=efe2b02155fac1e4&sni=ea22e7t.es4.nodegate.club#UNKNOWN
 vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@d0c101t.nl28.nodegate.club:443?type=tcp&security=reality&sni=d0c101t.nl28.nodegate.club&fp=firefox&pbk=2_itmOTpMV6mdf7neUmSvT1Joigr-LNfJlcnroDLSzw&sid=a15a44d6eaab6cab&spx=%2F&encryption=none#UNKNOWN
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@usa3.nfnpx.online:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=usa3.nfnpx.online&fp=firefox&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&sid=c47eebaddf019503&spx=%2F#UNKNOWN
-# source:FLAT447_white updated:2026-12-05T13:46:15Z count:3
-vless://8a5e1cbf-3ff5-4f5a-bdcc-0481dea24a8d@81.163.23.123:8463?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=7GpKlTm_s0v0ekg80qVuB4w366CYKZgmoQT33vn72Vw&security=reality&sid=f26ca9ca&sni=f2o6jw.lindenwork.com&type=raw#🇳🇱 Netherlands
-vless://b432a23a-acff-425c-bf69-70480cd6ed09@a58n97qm.newdomain.pro:443?security=reality&encryption=none&pbk=EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8&host=%2F%3FTelegram---mehrosaboran&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=noda2.worldfly.io&sid=24bdc58c105351b9#UNKNOWN
-vless://dc8e9e55-d033-4026-aff3-954133cf4fa2@188.225.33.139:8888?encryption=none&fp=firefox&pbk=agZZLk3GNH8CME1dobmtO1UwIrXYL-WrEuLREy_EqnA&security=reality&sid=aefe467c7b22f190&sni=static.anmbl.com&type=raw#🇩🇪 Germany
+# source:FLAT447_white updated:2026-12-05T17:43:55Z count:1
+vless://1a4ffbbd-3665-4f86-b042-ceabda851829@185.141.227.107:48002?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0MOg9pueCEfWFtWyApFIes43xBZSqrc1L3kbEQYOllY&security=reality&sid=5bc0f9a0d5fd2c7c&sni=quartzpine.hobbybroken.com&type=raw#UNKNOWN
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
 # source:ebrasha updated:2026-12-05T17:31:10Z count:35
