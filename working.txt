@@ -29,12 +29,8 @@ vless://53a44f0c-a480-4042-802c-92e796ed77c9@206.1.101.220:25037?security=realit
 vless://9f0831c9-913f-42b4-aa6b-fe0cd728a152@5.180.145.32:2443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=GIdUDm_mdepVu66icsn97L4ZTe5DAIMY7LMDHFLDi28&security=reality&sid=f9d30e73ee32e6fa&sni=fr1.hys.braidx.tech&type=tcp#🇫🇷 France
 vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?type=raw&security=reality&sni=4d4f0et.ee5.safetunn.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&spx=%2F#UNKNOWN
 vless://9f0831c9-913f-42b4-aa6b-fe0cd728a152@fr1.hys.braidx.tech:2443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=GIdUDm_mdepVu66icsn97L4ZTe5DAIMY7LMDHFLDi28&security=reality&sid=f9d30e73ee32e6fa&sni=fr1.hys.braidx.tech&type=tcp#🇫🇷 France
-# source:AetrisVPN_global updated:2026-12-06T14:19:47Z count:5
-vless://9f0831c9-913f-42b4-aa6b-fe0cd728a152@fr1.hys.braidx.tech:2443?flow=xtls-rprx-vision&fp=chrome&pbk=GIdUDm_mdepVu66icsn97L4ZTe5DAIMY7LMDHFLDi28&security=reality&sid=f9d30e73ee32e6fa&sni=fr1.hys.braidx.tech&type=raw#🇫🇷 France
-vless://9f0831c9-913f-42b4-aa6b-fe0cd728a152@5.180.145.32:2443?flow=xtls-rprx-vision&fp=edge&pbk=GIdUDm_mdepVu66icsn97L4ZTe5DAIMY7LMDHFLDi28&security=reality&sid=f9d30e73ee32e6fa&sni=fr1.hys.braidx.tech&type=raw#🇫🇷 France
+# source:AetrisVPN_global updated:2026-12-06T18:27:47Z count:1
 vless://9ff576a1-47c1-4739-9a6a-45dae0ab61b0@48.102.143.93:6443?type=xhttp&security=reality&fp=edge&pbk=xRsMdZMiSYnD41O9PWABx2V1TTX-Gr6rzMLCv8UL8Hk&sid=f4c2&sni=qyui.trumpvpn.online&mode=auto#🇸🇪 Sweden
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@portal-usa.peregrine-sub.net:25037?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw&sid=c25cd373738c2b47&sni=portal-usa.peregrine-sub.net#🇺🇸 United States
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@206.1.101.220:25037?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw&sid=c25cd373738c2b47&sni=portal-usa.peregrine-sub.net#🇺🇸 United States
 # source:FLAT447_black updated:2026-12-06T14:21:11Z count:9
 vless://9ff576a1-47c1-4739-9a6a-45dae0ab61b0@48.102.143.93:6443?type=xhttp&security=reality&fp=edge&pbk=xRsMdZMiSYnD41O9PWABx2V1TTX-Gr6rzMLCv8UL8Hk&sid=f4c2&sni=qyui.trumpvpn.online&mode=auto#🇸🇪 Sweden
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443?type=raw&security=reality&fp=firefox&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&sni=a8083et.de21.nodegate.club#🇩🇪 Germany
