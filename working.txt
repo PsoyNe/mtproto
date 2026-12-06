@@ -63,17 +63,16 @@ vless://53a44f0c-a480-4042-802c-92e796ed77c9@206.1.101.220:25037?security=realit
 vless://bce0bca0-e75a-466c-b660-911a0f656586@2dfe33t.de9.hopnode.icu:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=ALRtUb9faEZlCRWEsoTcfWoQQps_xb6VQGgBgXV32W8&sid=644974a8892e1c7a&sni=2dfe33t.de9.hopnode.icu#UNKNOWN
 vless://bce0bca0-e75a-466c-b660-911a0f656586@2dfe33t.de9.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=ALRtUb9faEZlCRWEsoTcfWoQQps_xb6VQGgBgXV32W8&security=reality&sid=644974a8892e1c7a&sni=2dfe33t.de9.hopnode.icu&type=tcp#UNKNOWN
 vless://bce0bca0-e75a-466c-b660-911a0f656586@206.1.96.41:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=ALRtUb9faEZlCRWEsoTcfWoQQps_xb6VQGgBgXV32W8&sid=644974a8892e1c7a&sni=2dfe33t.de9.hopnode.icu#UNKNOWN
-# source:FLAT447_black updated:2026-12-06T06:05:09Z count:10
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a7dc6bg.pl2.safetunn.shop:443?type=raw&security=reality&fp=firefox&pbk=e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U&sid=2e09998233273745&sni=a7dc6bg.pl2.safetunn.shop#🇵🇱 Poland
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@206.1.96.58:443?type=xhttp&security=reality&fp=firefox&pbk=Pqksz2cHOdZzR5-8MJtxfGVNDyoDStc2TatTgB3_33c&sid=f1e461de00591667&sni=bd5102t.de21.nodegate.club#🇩🇪 Germany
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@206.1.96.58:443?type=tcp&security=reality&fp=firefox&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&sni=a8083et.de21.nodegate.club#🇩🇪 Germany
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@bd5102t.de21.nodegate.club:443?type=xhttp&security=reality&fp=firefox&pbk=Pqksz2cHOdZzR5-8MJtxfGVNDyoDStc2TatTgB3_33c&sid=f1e461de00591667&sni=bd5102t.de21.nodegate.club&path=/#🇩🇪 Germany
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443?type=tcp&security=reality&fp=firefox&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&sni=a8083et.de21.nodegate.club#UNKNOWN
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@114d31t.nl22.nodegate.club:443?type=tcp&security=reality&fp=firefox&pbk=-2jkLw8uM8Nw3L4yHz-dWy_Bw91zUVX4XkH0uzV6M0k&sid=d9add3056687e26c&sni=114d31t.nl22.nodegate.club#UNKNOWN
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@6d3546t.us15.safetunn.shop:443?security=reality&encryption=none&pbk=nbm7rRgzblmF7xJyGKx45V2yvADXgMZhIxxus-P1nS0&fp=firefox&spx=%2F&type=grpc&sni=6d3546t.us15.safetunn.shop&sid=b6dc53ec6a889fa6#🇺🇸 United States
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@bd5102t.de21.nodegate.club:443?type=xhttp&security=reality&fp=firefox&pbk=Pqksz2cHOdZzR5-8MJtxfGVNDyoDStc2TatTgB3_33c&sid=f1e461de00591667&sni=bd5102t.de21.nodegate.club&mode=auto#🇩🇪 Germany
-vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.144:443?security=reality&fp=firefox&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&sni=55661dt.nl9.hopnode.icu#UNKNOWN
-vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@164.5.225.148:443?type=tcp&security=reality&fp=firefox&pbk=2_itmOTpMV6mdf7neUmSvT1Joigr-LNfJlcnroDLSzw&sid=a15a44d6eaab6cab&sni=d0c101t.nl28.nodegate.club#UNKNOWN
+# source:FLAT447_black updated:2026-12-06T10:13:59Z count:9
+vless://9ff576a1-47c1-4739-9a6a-45dae0ab61b0@48.102.143.93:6443?type=xhttp&security=reality&fp=edge&pbk=xRsMdZMiSYnD41O9PWABx2V1TTX-Gr6rzMLCv8UL8Hk&sid=f4c2&sni=qyui.trumpvpn.online&mode=auto#🇸🇪 Sweden
+vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl9.hopnode.icu:443?&security=reality&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&fp=chrome&sni=55661dt.nl9.hopnode.icu&type=tcp&headerType=none&host=55661dt.nl9.hopnode.icu&path=%2F#UNKNOWN
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@196.242.10.24:443?type=tcp&security=reality&fp=firefox&pbk=tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8&sid=efe2b02155fac1e4&sni=ea22e7t.es4.nodegate.club#UNKNOWN
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@bd5102t.de21.nodegate.club:443?type=xhttp&security=reality&fp=firefox&pbk=Pqksz2cHOdZzR5-8MJtxfGVNDyoDStc2TatTgB3_33c&sid=f1e461de00591667&sni=bd5102t.de21.nodegate.club&path=/#UNKNOWN
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@648bddt.fi6.hopnode.icu:443?type=raw&security=reality&fp=firefox&pbk=rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY&sid=2ded94f2e874a146&sni=648bddt.fi6.hopnode.icu#UNKNOWN
+vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@5da0f2t.de40.hopnode.icu:443?type=raw&security=reality&fp=firefox&pbk=wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg&sid=940b4190cc186320&sni=5da0f2t.de40.hopnode.icu#UNKNOWN
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@330310t.fi6.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=yb8uj_f55e-2aAYi2AIq6n7aWIZlQftDt5V1UE4z1h0&sid=212ebc3cf1306194&sni=330310t.fi6.hopnode.icu#UNKNOWN
+vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@179e8ft.us3.nodegate.club:443?type=tcp&headerType=none&security=reality&encryption=none&sni=179e8ft.us3.nodegate.club&fp=firefox&pbk=RH8zY6GSVhUlK6Syor-YAuSEzXHsat_8qjjFU9Bj_Bo&sid=124d6c010d03e1af#🇺🇸 United States
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443?security=reality&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&fp=ios&sni=a8083et.de21.nodegate.club&type=tcp&headerType=none&host=a8083et.de21.nodegate.club&path=%2F#UNKNOWN
 # source:FLAT447_white updated:2026-12-06T01:57:54Z count:1
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443?type=raw&security=reality&fp=firefox&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&sni=a8083et.de21.nodegate.club#🇩🇪 Germany
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
