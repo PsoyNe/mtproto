@@ -55,8 +55,8 @@ vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@206.1.96.58:443?type=tcp&security=r
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de28.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&sni=a8083et.de28.hopnode.icu#UNKNOWN
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@196.242.10.24:443?type=tcp&security=reality&fp=firefox&pbk=tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8&sid=efe2b02155fac1e4&sni=ea22e7t.es4.nodegate.club#UNKNOWN
 vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@5da0f2t.de40.hopnode.icu:443?type=raw&security=reality&fp=firefox&pbk=wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg&sid=940b4190cc186320&sni=5da0f2t.de40.hopnode.icu#UNKNOWN
-# source:FLAT447_white updated:2026-12-06T10:14:17Z count:1
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443?type=raw&security=reality&fp=firefox&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&sni=a8083et.de21.nodegate.club#UNKNOWN
+# source:FLAT447_white updated:2026-12-06T14:21:30Z count:1
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@95e489t.pl17.hopnode.icu:443?type=raw&security=reality&fp=firefox&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&sid=1463e3da6fb051f8&sni=95e489t.pl17.hopnode.icu#UNKNOWN
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
 # source:ebrasha updated:2026-12-06T14:10:41Z count:21
