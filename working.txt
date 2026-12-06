@@ -54,8 +54,8 @@ vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@ea22e7t.es4.nodegate.club:443?secur
 vless://9ff576a1-47c1-4739-9a6a-45dae0ab61b0@48.102.143.93:6443?type=xhttp&security=reality&fp=edge&pbk=xRsMdZMiSYnD41O9PWABx2V1TTX-Gr6rzMLCv8UL8Hk&sid=f4c2&sni=qyui.trumpvpn.online&mode=auto#🇸🇪 Sweden
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@330310t.fi25.nodegate.club:443?type=tcp&security=reality&fp=firefox&pbk=yb8uj_f55e-2aAYi2AIq6n7aWIZlQftDt5V1UE4z1h0&sid=212ebc3cf1306194&sni=330310t.fi25.nodegate.club#🇫🇮 Finland
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@648bddt.fi25.nodegate.club:443?type=tcp&security=reality&fp=firefox&pbk=rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY&sid=2ded94f2e874a146&sni=648bddt.fi25.nodegate.club#🇫🇮 Finland
-# source:FLAT447_white updated:2026-12-06T14:21:30Z count:1
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@95e489t.pl17.hopnode.icu:443?type=raw&security=reality&fp=firefox&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&sid=1463e3da6fb051f8&sni=95e489t.pl17.hopnode.icu#UNKNOWN
+# source:FLAT447_white updated:2026-12-06T22:37:05Z count:1
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@666c5ax.pl2.safetunn.shop:443?encryption=none&security=reality&sni=666c5ax.pl2.safetunn.shop&fp=firefox&pbk=yNaYpFyMOz-IXCl_EeN5MNsjnfp7UD8Kln05HQbA90Q&sid=46ec3354b646c793&type=tcp&headerType=none#UNKNOWN
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
 # source:ebrasha updated:2026-12-06T22:27:19Z count:17
