@@ -1,8 +1,7 @@
-# source:SoliSpirit updated:2026-12-06T06:21:01Z count:4
-vless://TELEGRAM-ID-conf0088@img.tworiverssoftware.com:8443?security=reality&encryption=none&pbk=oUJl9fhLvCqVeu7gZ1nGCIttWzrhddMpyVgo02do8lo&headerType=none&fp=chrome&spx=/a4e4ff8f8ffe163&type=tcp&flow=xtls-rprx-vision&sni=dubbelh.nl&sid=f502642a#UNKNOWN
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@45.88.161.6:443?security=reality&fp=chrome&pbk=PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU&sid=e28362d4f89cc20d&sni=e60764t.pl2.safetunn.shop#🇵🇱 Poland
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@ea22e7t.es4.nodegate.club:443?security=reality&encryption=none&pbk=tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8&headerType=none&fp=chrome&spx=/&type=tcp&sni=ea22e7t.es4.nodegate.club&sid=efe2b02155fac1e4#🇪🇸 Spain
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@666c5ax.pl2.safetunn.shop:443?type=tcp&security=reality&fp=chrome&pbk=yNaYpFyMOz-IXCl_EeN5MNsjnfp7UD8Kln05HQbA90Q&sid=46ec3354b646c793&sni=666c5ax.pl2.safetunn.shop#UNKNOWN
+# source:SoliSpirit updated:2026-12-06T10:30:10Z count:3
+vless://TELEGRAM-ID-conf0088@img.tworiverssoftware.com:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=oUJl9fhLvCqVeu7gZ1nGCIttWzrhddMpyVgo02do8lo&security=reality&sid=f502642a&sni=dubbelh.nl&spx=/a4e4ff8f8ffe163&type=tcp#🇩🇪 Germany
+vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@5da0f2t.de40.hopnode.icu:443?security=reality&encryption=none&pbk=wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg&headerType=&fp=chrome&spx=/&type=tcp&sni=5da0f2t.de40.hopnode.icu&sid=940b4190cc186320#UNKNOWN
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@ea22e7t.es4.nodegate.club:443?security=reality&encryption=none&pbk=tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8&headerType=none&fp=chrome&spx=/&type=tcp&sni=ea22e7t.es4.nodegate.club&sid=efe2b02155fac1e4#UNKNOWN
 # source:wiki updated:2026-12-06T09:32:31Z count:37
 vless://9522779f-3a9c-4c19-a9ab-9411b16422ab@92.243.74.23:443?flow=xtls-rprx-vision&security=reality&sni=gm4.omgcloud.ru&fp=edge&pbk=esEeATk4ISYOZHzKEzrUrpw1HKGnrhrC1GTx_OL5zCs#🇩🇪 Germany
 vless://6ff8a124-831e-457f-b63b-1a87f82fe2cf@92.243.74.13:443?flow=xtls-rprx-vision&security=reality&sni=gm3.omgcloud.ru&fp=edge&pbk=kPK-5_69umJb2-wJESlWtunsbnL0m-XmE4Jx9Uesqxk&encryption=none&type=tcp#🇩🇪 Germany
