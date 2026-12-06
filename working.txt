@@ -20,10 +20,8 @@ vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@648bddt.fi25.nodegate.club:443?type
 vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?encryption=none&flow=xtls-rprx-vision&security=reality&sni=swdist.apple.com&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#🇭🇰 Hong Kong
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
-# source:igareck updated:2026-12-05T21:43:51Z count:3
-vless://396c8904-49bf-4d4f-828e-ce86298e19f6@89.208.209.80:2113?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI&sid=11f303a9ff001d7c&sni=86ad93.relay-edge.net#UNKNOWN
-vless://396c8904-49bf-4d4f-828e-ce86298e19f6@84.23.52.53:2109?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI&security=reality&sid=11f303a9ff001d7c&sni=59e3e5.relay-edge.net&type=raw#UNKNOWN
-vless://396c8904-49bf-4d4f-828e-ce86298e19f6@89.208.210.17:2104?security=reality&flow=xtls-rprx-vision&fp=qq&pbk=4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI&sid=11f303a9ff001d7c&sni=419ec9.relay-edge.net#UNKNOWN
+# source:igareck updated:2026-12-06T22:29:45Z count:1
+vless://b320a94d-a76d-4f0b-b6af-bfb89a6d2a5c@ingress.zhaopn.xyz:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=mdA5ZBHMErRWnpP0XhRgKHt9vbKLpfVPxkmlHxrPOg4&security=reality&sid=7d9724c85fb9711a&sni=share.zhaopn.xyz&type=tcp#🇹🇷 Turkey
 # source:aviamastersgh updated:2026-12-06T18:23:17Z count:1
 vless://fad6c240-14d0-47ce-9264-21c5f18689c1@3.253.19.74:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=ZODw0ijKEfbSpHjvQqTyYzsbLpnlnA3j9Io5PfmZ-Ts&security=reality&sni=www.amazon.com&type=tcp#🇩🇪 Germany
 # source:AetrisVPN_white updated:2026-12-06T14:17:10Z count:6
