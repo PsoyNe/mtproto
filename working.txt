@@ -73,8 +73,8 @@ vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@5da0f2t.de40.hopnode.icu:443?type=r
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@330310t.fi6.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=yb8uj_f55e-2aAYi2AIq6n7aWIZlQftDt5V1UE4z1h0&sid=212ebc3cf1306194&sni=330310t.fi6.hopnode.icu#UNKNOWN
 vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@179e8ft.us3.nodegate.club:443?type=tcp&headerType=none&security=reality&encryption=none&sni=179e8ft.us3.nodegate.club&fp=firefox&pbk=RH8zY6GSVhUlK6Syor-YAuSEzXHsat_8qjjFU9Bj_Bo&sid=124d6c010d03e1af#🇺🇸 United States
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443?security=reality&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&fp=ios&sni=a8083et.de21.nodegate.club&type=tcp&headerType=none&host=a8083et.de21.nodegate.club&path=%2F#UNKNOWN
-# source:FLAT447_white updated:2026-12-06T01:57:54Z count:1
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443?type=raw&security=reality&fp=firefox&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&sni=a8083et.de21.nodegate.club#🇩🇪 Germany
+# source:FLAT447_white updated:2026-12-06T10:14:17Z count:1
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443?type=raw&security=reality&fp=firefox&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&sni=a8083et.de21.nodegate.club#UNKNOWN
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
 # source:ebrasha updated:2026-12-06T10:02:19Z count:15
