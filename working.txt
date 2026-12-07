@@ -69,10 +69,8 @@ vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@179e8ft.us3.nodegate.club:443?encry
 vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?encryption=none&flow=xtls-rprx-vision&security=reality&sni=swdist.apple.com&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#🇭🇰 Hong Kong
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
-# source:igareck updated:2026-12-07T02:40:30Z count:3
-vless://304bdd4b-a005-422d-a815-915b7b2552ea@83.222.9.194:44326?flow=xtls-rprx-vision&security=reality&sni=dropbox.ignorelist.com&fp=firefox&pbk=MGThyklN8gvuJsj-IFAwyDqdQg73J7oPMIRIUJme_Fo&sid=f7c0aff13cb37bb5#🇳🇱 Netherlands
-vless://304bdd4b-a005-422d-a815-915b7b2552ea@ru1.safe-connect.info:44326?security=reality&pbk=MGThyklN8gvuJsj-IFAwyDqdQg73J7oPMIRIUJme_Fo&fp=firefox&type=raw&flow=xtls-rprx-vision&sni=dropbox.ignorelist.com&sid=f7c0aff13cb37bb5#🇳🇱 Netherlands
-vless://3f726ef3-1385-4715-9ca8-f3513c687240@cd1416t.fi20.nodegate.club:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cd1416t.fi20.nodegate.club&pbk=C2aHjTW2xg_kF8Pd-f_FT1ovRxvo4E92EQSgcAVDIVI&sid=48a9ae8dcf5b68f5&fp=firefox#🇫🇮 Finland
+# source:igareck updated:2026-12-07T06:50:35Z count:1
+vless://0c7211c5-afa1-46d0-8bae-dacf87bae9e7@185.185.69.99:25570?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&sid=43dcff53849b81e6&sni=kookas.fi#🇫🇮 Finland
 # source:aviamastersgh updated:2026-12-06T22:32:13Z count:1
 vless://fad6c240-14d0-47ce-9264-21c5f18689c1@3.253.19.74:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=ZODw0ijKEfbSpHjvQqTyYzsbLpnlnA3j9Io5PfmZ-Ts&security=reality&sni=www.amazon.com&type=tcp#🇩🇪 Germany
 # source:AetrisVPN_white updated:2026-12-07T02:44:36Z count:22
