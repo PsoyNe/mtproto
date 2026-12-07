@@ -114,8 +114,7 @@ vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443?encr
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443?type=raw&security=reality&fp=firefox&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&sni=a8083et.de21.nodegate.club#🇩🇪 Germany
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@bd5102t.de21.nodegate.club:443?type=xhttp&security=reality&fp=firefox&pbk=Pqksz2cHOdZzR5-8MJtxfGVNDyoDStc2TatTgB3_33c&sid=f1e461de00591667&sni=bd5102t.de21.nodegate.club&mode=auto#🇩🇪 Germany
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@ea22e7t.es4.nodegate.club:443?type=raw&security=reality&fp=firefox&pbk=tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8&sid=efe2b02155fac1e4&sni=ea22e7t.es4.nodegate.club#🇪🇸 Spain
-# source:FLAT447_white updated:2026-12-07T02:48:36Z count:3
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@666c5ax.pl2.safetunn.shop:443?encryption=none&security=reality&sni=666c5ax.pl2.safetunn.shop&fp=firefox&pbk=yNaYpFyMOz-IXCl_EeN5MNsjnfp7UD8Kln05HQbA90Q&sid=46ec3354b646c793&type=tcp&headerType=none#🇵🇱 Poland
+# source:FLAT447_white updated:2026-12-07T06:58:19Z count:2
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443/?encryption=none&flow=&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&security=reality&sid=39496c3904d5ab31&sni=a8083et.de21.nodegate.club&type=tcp&fp=ios#🇩🇪 Germany
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@bd5102t.de28.hopnode.icu:443?encryption=none&type=xhttp&security=reality&sni=bd5102t.de28.hopnode.icu&pbk=Pqksz2cHOdZzR5-8MJtxfGVNDyoDStc2TatTgB3_33c&sid=f1e461de00591667&fp=firefox&spx=%2F&path=%2F&mode=auto#🇩🇪 Germany
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
