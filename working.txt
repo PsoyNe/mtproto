@@ -163,8 +163,10 @@ vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@bd5102t.de28.hopnode.icu:443?type=x
 vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@5da0f2t.de40.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg&sid=940b4190cc186320&sni=5da0f2t.de40.hopnode.icu#🇩🇪 Germany
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@ea22e7t.es4.nodegate.club:443?type=raw&security=reality&fp=firefox&pbk=tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8&sid=efe2b02155fac1e4&sni=ea22e7t.es4.nodegate.club#UNKNOWN
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@ea22e7t.es4.nodegate.club:443?security=reality&encryption=none&pbk=tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8&headerType=none&fp=firefox&spx=%2F&type=tcp&sni=ea22e7t.es4.nodegate.club&sid=efe2b02155fac1e4#UNKNOWN
-# source:FLAT447_white updated:2026-12-06T22:37:05Z count:1
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@666c5ax.pl2.safetunn.shop:443?encryption=none&security=reality&sni=666c5ax.pl2.safetunn.shop&fp=firefox&pbk=yNaYpFyMOz-IXCl_EeN5MNsjnfp7UD8Kln05HQbA90Q&sid=46ec3354b646c793&type=tcp&headerType=none#UNKNOWN
+# source:FLAT447_white updated:2026-12-07T02:48:36Z count:3
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@666c5ax.pl2.safetunn.shop:443?encryption=none&security=reality&sni=666c5ax.pl2.safetunn.shop&fp=firefox&pbk=yNaYpFyMOz-IXCl_EeN5MNsjnfp7UD8Kln05HQbA90Q&sid=46ec3354b646c793&type=tcp&headerType=none#🇵🇱 Poland
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443/?encryption=none&flow=&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&security=reality&sid=39496c3904d5ab31&sni=a8083et.de21.nodegate.club&type=tcp&fp=ios#🇩🇪 Germany
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@bd5102t.de28.hopnode.icu:443?encryption=none&type=xhttp&security=reality&sni=bd5102t.de28.hopnode.icu&pbk=Pqksz2cHOdZzR5-8MJtxfGVNDyoDStc2TatTgB3_33c&sid=f1e461de00591667&fp=firefox&spx=%2F&path=%2F&mode=auto#🇩🇪 Germany
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
 # source:ebrasha updated:2026-12-07T02:35:12Z count:27
