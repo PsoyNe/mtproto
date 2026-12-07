@@ -44,11 +44,8 @@ vless://b320a94d-a76d-4f0b-b6af-bfb89a6d2a5c@5.188.142.32:443?encryption=none&fl
 vless://b320a94d-a76d-4f0b-b6af-bfb89a6d2a5c@5.188.142.32:443?encryption=none&flow=xtls-rprx-vision&pbk=mdA5ZBHMErRWnpP0XhRgKHt9vbKLpfVPxkmlHxrPOg4&security=reality&sid=7d9724c85fb9711a&sni=share.zhaopn.xyz&type=raw&fp=qq#🇹🇷 Turkey
 # source:aviamastersgh updated:2026-12-07T22:55:46Z count:1
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@by1.nfnpx.online:443?security=reality&encryption=none&pbk=jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8&headerType=&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=by1.nfnpx.online&sid=9169314a19131b2f#UNKNOWN
-# source:AetrisVPN_white updated:2026-12-07T15:02:27Z count:4
-vless://a630709a-5f26-4979-a24a-bb16cc653e86@ger3.nihaoschool.space:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cavestory.one&pbk=7rJYzNjhk38XMG6Oainze07J6QBVYMqnA6un-2u7cVw&sid=68e4afce&fp=chrome#🇩🇪 Germany
-vless://618f55cd-951d-411e-aa0f-ef8adc64930b@206.1.101.221:443?fp=safari&pbk=zj0D-D5ss1L0lNjmLWOKzP2VKYtTQsgv9O66MS6njjs&security=reality&sid=a62377ef6d7fb210&sni=9b6f0dt.es17.hopnode.icu#🇪🇸 Spain
-vless://77b958fe-a83f-416d-97c6-0db330a0ce01@77.221.151.174:443?flow=xtls-rprx-vision&security=reality&sni=k3n8us2wp5.kaspers.icu&fp=firefox&pbk=CYOxdK7VE9YZ6bBqLpaBHfrAie9wB0AOIwgUsLEwXV0#🇺🇸 United States
-vless://66620e0a-2c6e-45f7-a6b2-36839ffcb0e6@5.253.29.77:443?flow=xtls-rprx-vision&security=reality&sni=in-ufo.maxleshax.icu&fp=firefox&pbk=mm0FHaByUL1-0Ova1uMe-2lfwHnz1YPAR6M7oUquAxo&sid=44be633210db6500#🇮🇳 India
+# source:AetrisVPN_white updated:2026-12-07T22:57:11Z count:1
+vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?security=tls&flow=xtls-rprx-vision&fp=chrome&sni=24c-48cf-8-de-d.vitaminp.ir&type=tcp&headerType=none&host=24c-48cf-8-de-d.vitaminp.ir&path=%2F#UNKNOWN
 # source:AetrisVPN_global updated:2026-12-07T18:53:16Z count:3
 vless://9f0831c9-913f-42b4-aa6b-fe0cd728a152@nl2.hys.braidx.tech:2443?flow=xtls-rprx-vision&fp=edge&pbk=dGvuz-qWbuDIWpKLQWN_Q7fpY7yKmV-6pWGsEJDlsko&security=reality&sid=e24a307fc0080d93&sni=nl2.hys.braidx.tech&type=raw#🇳🇱 Netherlands
 vless://9f0831c9-913f-42b4-aa6b-fe0cd728a152@de2.hys.braidx.tech:443?flow=xtls-rprx-vision&fp=firefox&pbk=gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s&security=reality&sid=abcded1950c35dcc&sni=de2.hys.braidx.tech&type=raw#🇳🇱 Netherlands
