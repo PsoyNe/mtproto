@@ -66,11 +66,10 @@ vless://66620e0a-2c6e-45f7-a6b2-36839ffcb0e6@5.253.29.77:443?flow=xtls-rprx-visi
 vless://9f0831c9-913f-42b4-aa6b-fe0cd728a152@nl2.hys.braidx.tech:2443?flow=xtls-rprx-vision&fp=edge&pbk=dGvuz-qWbuDIWpKLQWN_Q7fpY7yKmV-6pWGsEJDlsko&security=reality&sid=e24a307fc0080d93&sni=nl2.hys.braidx.tech&type=raw#🇳🇱 Netherlands
 vless://9f0831c9-913f-42b4-aa6b-fe0cd728a152@de2.hys.braidx.tech:443?flow=xtls-rprx-vision&fp=firefox&pbk=gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s&security=reality&sid=abcded1950c35dcc&sni=de2.hys.braidx.tech&type=raw#🇳🇱 Netherlands
 vless://55bd4521-3f45-4749-9855-6f37d0140984@33999at.de22.hopnode.icu:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&sni=33999at.de22.hopnode.icu#🇩🇪 Germany
-# source:FLAT447_black updated:2026-12-07T15:05:42Z count:4
-vless://87d52d1d-8d0c-431b-9f48-822752d0c5a5@2.27.244.129:8444?type=xhttp&security=reality&fp=firefox&pbk=mEnlQ80lAf1HAjMu-zPghicvVgRFLHsDMZTA6izEPVI&sid=0eb1ded4765e4bf4&sni=www.allegro.pl&mode=auto#🇵🇱 Poland
-vless://ee76f6a6-6d4f-4373-b1eb-46b6a68f4ed7@trtn.fusetea.ir:4545?type=xhttp&security=reality&fp=chrome&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&sid=1d1307693a8f18f9&sni=www.aparat.com&mode=auto#🇹🇷 Turkey
+# source:FLAT447_black updated:2026-12-07T18:54:07Z count:3
+vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?encryption=none&type=tcp&security=reality&sni=4d4f0et.ee5.safetunn.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&spx=/#🇪🇪 Estonia
+vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?type=raw&security=reality&fp=firefox&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&sni=4d4f0et.ee5.safetunn.shop#🇪🇪 Estonia
 vless://d64cd1db-0720-4139-b366-ad6803ae53e3@35.212.159.236:59098?type=tcp&security=reality&fp=chrome&pbk=4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4&sid=c7f3a060&sni=www.tesla.com#🇯🇵 Japan
-vless://5c44c7a4-327d-45d3-8dc1-d9a1c0da993b@46.182.24.234:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0kNvgruPzd9u70wqDKOBeSTGkg-xp80cNoQtbkqWm00&security=reality&sid=a931c1b4e496caa2&sni=helper.x5.ru&type=raw#UNKNOWN
 # source:FLAT447_white updated:2026-12-07T15:05:54Z count:2
 vless://618f55cd-951d-411e-aa0f-ef8adc64930b@206.1.101.221:443?fp=safari&pbk=zj0D-D5ss1L0lNjmLWOKzP2VKYtTQsgv9O66MS6njjs&security=reality&sid=a62377ef6d7fb210&sni=9b6f0dt.es17.hopnode.icu#🇪🇸 Spain
 vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?encryption=none&type=tcp&security=reality&sni=4d4f0et.ee5.safetunn.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&spx=/#🇪🇪 Estonia
