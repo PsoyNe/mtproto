@@ -85,8 +85,10 @@ vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@6d3546t.us15.safetunn.shop:443?secu
 vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?encryption=none&flow=xtls-rprx-vision&security=reality&sni=swdist.apple.com&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#🇭🇰 Hong Kong
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
-# source:igareck updated:2026-12-07T06:50:35Z count:1
-vless://0c7211c5-afa1-46d0-8bae-dacf87bae9e7@185.185.69.99:25570?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&sid=43dcff53849b81e6&sni=kookas.fi#🇫🇮 Finland
+# source:igareck updated:2026-12-07T10:53:07Z count:3
+vless://3a18794c-de7c-40d9-81e0-ea05d17f0dd1@189.74.117.25:443?flow=xtls-rprx-vision&security=reality&sni=api.riveatlas.cc&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#🇫🇷 France
+vless://b12f4515-d42a-44e8-a657-61aca6203cb9@178.130.133.188:9443?flow=xtls-rprx-vision&security=reality&sni=api.joby-ykt.ru&fp=firefox&pbk=v72jkDtoIeeykGs5o2JalU2jFaRrVwHcq1OM02mzrgY&sid=32636acd5105fdc8#🇳🇱 Netherlands
+vless://b12f4515-d42a-44e8-a657-61aca6203cb9@45.142.208.49:443?flow=xtls-rprx-vision&security=reality&sni=sub.seguroservice.ru&fp=firefox&pbk=ZME21iVONFkrjqhTq-sq_rI6RTLdrRQyNeoLUKSH4FU&sid=0ec87f5575bcd41d#🇳🇱 Netherlands
 # source:aviamastersgh updated:2026-12-06T22:32:13Z count:1
 vless://fad6c240-14d0-47ce-9264-21c5f18689c1@3.253.19.74:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=ZODw0ijKEfbSpHjvQqTyYzsbLpnlnA3j9Io5PfmZ-Ts&security=reality&sni=www.amazon.com&type=tcp#🇩🇪 Germany
 # source:AetrisVPN_white updated:2026-12-07T06:54:17Z count:12
