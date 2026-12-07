@@ -70,9 +70,8 @@ vless://55bd4521-3f45-4749-9855-6f37d0140984@33999at.de22.hopnode.icu:443?type=r
 vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?encryption=none&type=tcp&security=reality&sni=4d4f0et.ee5.safetunn.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&spx=/#🇪🇪 Estonia
 vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?type=raw&security=reality&fp=firefox&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&sni=4d4f0et.ee5.safetunn.shop#🇪🇪 Estonia
 vless://d64cd1db-0720-4139-b366-ad6803ae53e3@35.212.159.236:59098?type=tcp&security=reality&fp=chrome&pbk=4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4&sid=c7f3a060&sni=www.tesla.com#🇯🇵 Japan
-# source:FLAT447_white updated:2026-12-07T15:05:54Z count:2
-vless://618f55cd-951d-411e-aa0f-ef8adc64930b@206.1.101.221:443?fp=safari&pbk=zj0D-D5ss1L0lNjmLWOKzP2VKYtTQsgv9O66MS6njjs&security=reality&sid=a62377ef6d7fb210&sni=9b6f0dt.es17.hopnode.icu#🇪🇸 Spain
-vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?encryption=none&type=tcp&security=reality&sni=4d4f0et.ee5.safetunn.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&spx=/#🇪🇪 Estonia
+# source:FLAT447_white updated:2026-12-07T18:54:21Z count:1
+vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?type=raw&security=reality&sni=4d4f0et.ee5.safetunn.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&spx=%2F#🇪🇪 Estonia
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
 # source:ebrasha updated:2026-12-07T18:45:05Z count:17
