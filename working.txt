@@ -73,29 +73,19 @@ vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=realit
 vless://0c7211c5-afa1-46d0-8bae-dacf87bae9e7@185.185.69.99:25570?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&sid=43dcff53849b81e6&sni=kookas.fi#🇫🇮 Finland
 # source:aviamastersgh updated:2026-12-06T22:32:13Z count:1
 vless://fad6c240-14d0-47ce-9264-21c5f18689c1@3.253.19.74:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=ZODw0ijKEfbSpHjvQqTyYzsbLpnlnA3j9Io5PfmZ-Ts&security=reality&sni=www.amazon.com&type=tcp#🇩🇪 Germany
-# source:AetrisVPN_white updated:2026-12-07T02:44:36Z count:22
-vless://98c144e9-6254-4178-a17a-42ed91d04cb2@92.246.139.171:443?flow=xtls-rprx-vision&security=reality&sni=gm3.omgcloud.ru&fp=edge&pbk=kPK-5_69umJb2-wJESlWtunsbnL0m-XmE4Jx9Uesqxk#🇩🇪 Germany
-vless://ab7e41c5-ebdf-441a-b2d6-aa0ce324f519@ee-serv.maxleshax.icu:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=u5cNulbKaixqQpv4llDd39FEqWeh91ZxIStuy7O0cUE&security=reality&sid=ba3ff78b6b36165d&sni=ee-serv.maxleshax.icu&type=tcp#🇪🇪 Estonia
-vless://435255f9-7793-4971-a719-7b80ac4d5919@8.208.117.23:59352?encryption=none&type=tcp&security=reality&sni=linode.com&pbk=jiHS06KRyiM9aXXhrl7o1LiEbvPaXsU1IdeKdJQAKDY&fp=firefox#🇩🇪 Germany
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.14.201.96:443?flow=xtls-rprx-vision&security=reality&sni=c3b9d8t.fi7.nodegate.club&fp=firefox&pbk=mn-bcb_mvTwVbf7snPclXh89wue3YqXu0aqmSs1yjRE&sid=470f6bb244a06faa#🇫🇮 Finland
-vless://fad6c240-14d0-47ce-9264-21c5f18689c1@3.253.19.74:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=ZODw0ijKEfbSpHjvQqTyYzsbLpnlnA3j9Io5PfmZ-Ts&security=reality&sni=www.amazon.com&type=tcp#🇩🇪 Germany
-vless://1f97e774-b80e-4de3-be02-ac328c9dc331@48.102.145.47:443?flow=xtls-rprx-vision&security=reality&sni=media.tmgvideo.nl&fp=firefox&pbk=5vHC-Lfq-p_WXLtZg6tLnDc_OC35wDy2Requ4mq1AFk&sid=8aaa5d3f1dea4acb#🇳🇱 Netherlands
-vless://46887939-0fc7-4353-b9b9-f1f97ab0630f@185.86.147.77:10091?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&security=reality&sid=abcd&sni=185.86.147.77&type=tcp#🇦🇹 Austria
+# source:AetrisVPN_white updated:2026-12-07T06:54:17Z count:12
 vless://466f1e48-4591-4827-85f6-2e3f3719ebaa@96.62.224.59:12391?flow=xtls-rprx-vision&security=reality&sni=authgerm.travel-train.cc&fp=firefox&pbk=X7yrQMlwGPtAz3-tp5ZYNl4TsK7-eZhEZT_UXnIYYEc&sid=0ae49955ad8a90c4#🇩🇪 Germany
-vless://2eb3f0d0-c59d-441d-8a62-566ed6367005@94.228.161.188:443?flow=xtls-rprx-vision&security=reality&sni=nl-157-kxzf.wave-inside.site&fp=firefox&pbk=mmTbpUe485nx8p-PeBj3twqYIW7cf_zE9LmLni2wNBA&sid=88e209ff58b90b7a#🇩🇪 Germany
-vless://ab7e41c5-ebdf-441a-b2d6-aa0ce324f519@31.76.70.232:443?flow=xtls-rprx-vision&security=reality&sni=ee-serv.maxleshax.icu&fp=firefox&pbk=u5cNulbKaixqQpv4llDd39FEqWeh91ZxIStuy7O0cUE&sid=ba3ff78b6b36165d&encryption=none&type=tcp#🇪🇪 Estonia
 vless://1f97e774-b80e-4de3-be02-ac328c9dc331@82.40.62.189:443?flow=xtls-rprx-vision&security=reality&sni=www.wp.pl&fp=firefox&pbk=XSRY9BLEo0EZA6ZKOcvdYYDeFCF48P5DVJW_-3bEaQk&sid=a571962e33c1e04a#🇵🇱 Poland
+vless://1f97e774-b80e-4de3-be02-ac328c9dc331@48.102.145.47:443?flow=xtls-rprx-vision&security=reality&sni=media.tmgvideo.nl&fp=firefox&pbk=5vHC-Lfq-p_WXLtZg6tLnDc_OC35wDy2Requ4mq1AFk&sid=8aaa5d3f1dea4acb#🇳🇱 Netherlands
 vless://f4068b0c-ce37-4de2-9652-9e6dd86a5d49@177.202.118.3:3101?flow=xtls-rprx-vision&security=reality&sni=nl2-ykb86k.vpvr4ib84nuv6hdkt.ru&fp=firefox&pbk=LRizzTQQOURAqBEwIQ45zRBBg6Q-9NdjZ02-AnRsSXg&sid=8ea327de6a5bc301#🇳🇱 Netherlands
-vless://1f97e774-b80e-4de3-be02-ac328c9dc331@82.40.62.188:443?flow=xtls-rprx-vision&security=reality&sni=www.wp.pl&fp=firefox&pbk=XSRY9BLEo0EZA6ZKOcvdYYDeFCF48P5DVJW_-3bEaQk&sid=a571962e33c1e04a#🇵🇱 Poland
-vless://9f195b92-1122-51ce-84de-13f339786fed@109.172.54.170:8443?flow=xtls-rprx-vision&security=reality&sni=fi.illusion-vpn.ru&fp=firefox&pbk=4ZZ8wkNxaBDq2Y9DhPFg9tK3JUGX4Oo2xZGsMIe-xAc&sid=36a7c1d53916950c#🇫🇮 Finland
-vless://0ba4fabb-6e74-3215-a5c3-707bd0337ebb@83.141.78.227:443?flow=xtls-rprx-vision&security=reality&sni=cdn6.pinecrestops.net&fp=firefox&pbk=JJ04Tiv0ZzKv-RM8EcsSmvtnAieAeSavcAlIrfk05Ao&sid=54c963#🇳🇱 Netherlands
 vless://f4068b0c-ce37-4de2-9652-9e6dd86a5d49@177.202.118.198:3255?flow=xtls-rprx-vision&security=reality&sni=ee1-g4i.wcloud.su&fp=firefox&pbk=tjlsBWKnK2jXuxVaBAxEYu3ijgMQEmRaLnVOgF7gWH8&sid=d3e9e543bb72753b#🇳🇱 Netherlands
 vless://f4068b0c-ce37-4de2-9652-9e6dd86a5d49@145.79.141.163:3005?flow=xtls-rprx-vision&security=reality&sni=pl3-g75.wcloud.su&fp=firefox&pbk=gxvR_FWPZ9xnrl4RocwAMFhDlYqQAXPS4uaJqAJ9FyU&sid=46d0c3bbbc179f81#🇵🇱 Poland
-vless://6b2909d1-8ada-4b56-b361-41fc8ea603ba@178.72.135.21:443?flow=xtls-rprx-vision&security=reality&sni=dev.max.ru&fp=firefox&pbk=LkJ1AzF0IFsCt00kzaW9lzNGAfPK3l3HHVw62VcxdG8&sid=55690ddab4#🇮🇹 Italy
+vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.14.201.96:443?flow=xtls-rprx-vision&security=reality&sni=c3b9d8t.fi7.nodegate.club&fp=firefox&pbk=mn-bcb_mvTwVbf7snPclXh89wue3YqXu0aqmSs1yjRE&sid=470f6bb244a06faa#🇫🇮 Finland
+vless://1f97e774-b80e-4de3-be02-ac328c9dc331@82.40.62.188:443?flow=xtls-rprx-vision&security=reality&sni=www.wp.pl&fp=firefox&pbk=XSRY9BLEo0EZA6ZKOcvdYYDeFCF48P5DVJW_-3bEaQk&sid=a571962e33c1e04a#🇵🇱 Poland
 vless://3ec22e1b-6a08-452b-96d5-52c7eb35f83b@185.220.223.62:8443?encryption=none&security=tls&sni=185.220.223.62&fp=qq&type=tcp#🇱🇻 Latvia
 vless://224afcff-381c-4334-b24d-a03418c4a1ab@48.102.217.187:443?flow=xtls-rprx-vision&security=reality&sni=x5-2.megabitvpn.org&fp=randomized&pbk=2XR2fVxwoCSYQEKWAGJcNdY3-Hr_ngsqfjJGr3cTaQk&sid=2f58aad31c8470b7#🇳🇱 Netherlands
+vless://f4068b0c-ce37-4de2-9652-9e6dd86a5d49@138.124.6.110:443?flow=xtls-rprx-vision&security=reality&sni=finka1.shhgang.top&fp=firefox&pbk=rePnaYkBxxNmF4zW5HkRl16KRASdS-kxl77V8GaiYTo&sid=48198af44e3e3cdd#🇫🇮 Finland
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443?encryption=none&security=reality&sni=a8083et.de21.nodegate.club&fp=ios&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&type=tcp&headerType=none#🇩🇪 Germany
-vless://f4068b0c-ce37-4de2-9652-9e6dd86a5d49@138.124.6.110:443?flow=xtls-rprx-vision&security=reality&sni=finka1.shhgang.top&fp=firefox&pbk=rePnaYkBxxNmF4zW5HkRl16KRASdS-kxl77V8GaiYTo&sid=48198af44e3e3cdd#UNKNOWN
 # source:AetrisVPN_global updated:2026-12-07T02:47:16Z count:39
 vless://d7111544-b755-5ee9-9e1e-97faf99bc6a0@82.40.62.137:8443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A&sid=52c92aac1925af3b&sni=pl.illusion-vpn.ru#🇵🇱 Poland
 vless://97f8deb1-9bb2-5e81-b069-81ca809f7c24@82.40.62.137:2053?type=xhttp&security=reality&fp=firefox&pbk=aWdMNx6OAzjKMWVEdxrxD-0U9i-NzXyuRRIiVdJHZE8&sid=a43428ed58099200&sni=pl.illusion-vpn.ru&mode=auto#🇵🇱 Poland
