@@ -93,9 +93,9 @@ vless://87d52d1d-8d0c-431b-9f48-822752d0c5a5@2.27.244.129:8444?type=xhttp&securi
 vless://ee76f6a6-6d4f-4373-b1eb-46b6a68f4ed7@trtn.fusetea.ir:4545?type=xhttp&security=reality&fp=chrome&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&sid=1d1307693a8f18f9&sni=www.aparat.com&mode=auto#🇹🇷 Turkey
 vless://d64cd1db-0720-4139-b366-ad6803ae53e3@35.212.159.236:59098?type=tcp&security=reality&fp=chrome&pbk=4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4&sid=c7f3a060&sni=www.tesla.com#🇯🇵 Japan
 vless://5c44c7a4-327d-45d3-8dc1-d9a1c0da993b@46.182.24.234:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0kNvgruPzd9u70wqDKOBeSTGkg-xp80cNoQtbkqWm00&security=reality&sid=a931c1b4e496caa2&sni=helper.x5.ru&type=raw#UNKNOWN
-# source:FLAT447_white updated:2026-12-07T06:58:19Z count:2
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443/?encryption=none&flow=&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&security=reality&sid=39496c3904d5ab31&sni=a8083et.de21.nodegate.club&type=tcp&fp=ios#🇩🇪 Germany
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@bd5102t.de28.hopnode.icu:443?encryption=none&type=xhttp&security=reality&sni=bd5102t.de28.hopnode.icu&pbk=Pqksz2cHOdZzR5-8MJtxfGVNDyoDStc2TatTgB3_33c&sid=f1e461de00591667&fp=firefox&spx=%2F&path=%2F&mode=auto#🇩🇪 Germany
+# source:FLAT447_white updated:2026-12-07T15:05:54Z count:2
+vless://618f55cd-951d-411e-aa0f-ef8adc64930b@206.1.101.221:443?fp=safari&pbk=zj0D-D5ss1L0lNjmLWOKzP2VKYtTQsgv9O66MS6njjs&security=reality&sid=a62377ef6d7fb210&sni=9b6f0dt.es17.hopnode.icu#🇪🇸 Spain
+vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?encryption=none&type=tcp&security=reality&sni=4d4f0et.ee5.safetunn.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&spx=/#🇪🇪 Estonia
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
 # source:ebrasha updated:2026-12-07T14:58:14Z count:40
