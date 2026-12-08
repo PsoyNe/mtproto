@@ -39,9 +39,14 @@ vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=n
 vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=app.streamru29.net&type=tcp&fp=qq#🇸🇬 Singapore
 # source:aviamastersgh updated:2026-12-07T22:55:46Z count:1
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@by1.nfnpx.online:443?security=reality&encryption=none&pbk=jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8&headerType=&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=by1.nfnpx.online&sid=9169314a19131b2f#UNKNOWN
-# source:AetrisVPN_white updated:2026-12-08T11:20:49Z count:2
-vless://9f0831c9-913f-42b4-aa6b-fe0cd728a152@nl2.hys.braidx.tech:2443?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=dGvuz-qWbuDIWpKLQWN_Q7fpY7yKmV-6pWGsEJDlsko&security=reality&sid=e24a307fc0080d93&sni=nl2.hys.braidx.tech&type=tcp#🇳🇱 Netherlands
-vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=app.streamru29.net#🇸🇬 Singapore
+# source:AetrisVPN_white updated:2026-12-08T15:35:38Z count:7
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@base.shelter-vpn.site:5443?security=reality&flow=xtls-rprx-vision&sni=base.shelter-vpn.site&fp=firefox&pbk=no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE&sid=6fd3615f858c3e4c#🇪🇪 Estonia
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@84.38.177.178:5443?flow=xtls-rprx-vision&security=reality&sni=base.shelter-vpn.site&fp=firefox&pbk=no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE&sid=6fd3615f858c3e4c&type=raw#🇪🇪 Estonia
+vless://0456b119-77f5-4262-9220-a4ce928de66a@ger3.nihaoschool.space:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cavestory.one&pbk=7rJYzNjhk38XMG6Oainze07J6QBVYMqnA6un-2u7cVw&sid=68e4afce&fp=chrome#🇩🇪 Germany
+vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@78.137.109.20:8447?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=firefox&pbk=XZa7f7bABj7lY4HuLopVCBBBYTu-RB7QyIZ96njvYwo&sid=7bcfc0bc#🇳🇱 Netherlands
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@84.38.177.178:6443?flow=xtls-rprx-vision&security=reality&sni=base.shelter-vpn.site&fp=firefox&pbk=no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE&sid=6fd3615f858c3e4c&encryption=none&type=tcp#🇪🇸 Spain
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@base.shelter-vpn.site:6443?type=raw&security=reality&flow=xtls-rprx-vision&sni=base.shelter-vpn.site&fp=firefox&pbk=no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE&sid=6fd3615f858c3e4c#🇪🇸 Spain
+vless://991a2857-4944-42d7-b5da-cd62e102efee@176.12.79.55:443?flow=xtls-rprx-vision&security=reality&sni=kz2.s812331.shop&fp=firefox&pbk=cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As&sid=a42edba9fd083572&encryption=none&type=tcp#UNKNOWN
 # source:AetrisVPN_global updated:2026-12-08T11:23:42Z count:6
 vless://1b156d72-7fdf-001e-94fa-a1c89624d845@188.225.77.179:54002?flow=xtls-rprx-vision&security=reality&sni=lk.injlab.org&fp=firefox&pbk=1WWCm1gHVrghowSVLWlBq_ofcJThgEYUclB1oR22bBg&sid=3190c903#UNKNOWN
 vless://a7970b8b-800b-45b6-8533-0ba6c37bd18b@193.233.223.232:443?flow=xtls-rprx-vision&security=reality&sni=tr.staticedge.cloud&fp=firefox&pbk=JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4&sid=3019a6f3ed332ef1&encryption=none&type=tcp#🇹🇷 Turkey
