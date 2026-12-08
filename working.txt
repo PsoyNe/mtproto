@@ -61,13 +61,9 @@ vless://d5b9b669-40f8-4cbb-9920-073e63301391@kz.shelter-vpn.site:443?type=raw&se
 vless://d5b9b669-40f8-4cbb-9920-073e63301391@base.shelter-vpn.site:6443?flow=xtls-rprx-vision&security=reality&sni=base.shelter-vpn.site&fp=firefox&pbk=no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE&sid=6fd3615f858c3e4c&type=raw#🇪🇸 Spain
 vless://9e9fed37-5b34-4513-b914-a7ab59676a70@45.151.30.121:443?flow=xtls-rprx-vision&security=reality&sni=www.skai.online&fp=qq&pbk=EHYP4Ez6HnoownkYvid_lR89J23n9jFqlMjxiIw0lTM&sid=e9211597f1c9c903#UNKNOWN
 vless://a7970b8b-800b-45b6-8533-0ba6c37bd18b@193.233.223.232:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4&sid=3019a6f3ed332ef1&sni=tr.staticedge.cloud#UNKNOWN
-# source:FLAT447_black updated:2026-12-08T11:24:14Z count:6
-vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@130.49.175.104:8501?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=firefox&pbk=XZa7f7bABj7lY4HuLopVCBBBYTu-RB7QyIZ96njvYwo&sid=7bcfc0bc#🇩🇪 Germany
-vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@78.137.109.20:8501?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=firefox&pbk=XZa7f7bABj7lY4HuLopVCBBBYTu-RB7QyIZ96njvYwo&sid=7bcfc0bc#🇩🇪 Germany
-vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@188.225.34.95:443?type=raw&flow=xtls-rprx-vision&sni=status27.killershop.shop&fp=firefox&security=reality&pbk=LDGw1H2rNAJEVcuDoS0GdoO7wmPqYasJomO_wH1q5HU&sid=1b2a3f#UNKNOWN
-vless://991a2857-4944-42d7-b5da-cd62e102efee@176.12.79.55:443?flow=xtls-rprx-vision&security=reality&sni=kz2.s812331.shop&fp=firefox&pbk=cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As&sid=a42edba9fd083572&encryption=none&type=tcp#🇰🇿 Kazakhstan
-vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?flow=xtls-rprx-vision&security=reality&sni=fi1.s812331.shop&fp=firefox&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&sid=e5853a24e1dcb789#UNKNOWN
-vless://dda82e57-02c8-4d0b-9c6c-c2945e5509e5@kr.kefenhuimin.com:9001?type=tcp&security=reality&fp=chrome&pbk=Ep_RxUq0kSY2xhXtVRHJNQPgl3V_T4UGhTzOYXVPQEk&sid=458ff70ea97eeac2&sni=www.apple.com#🇰🇷 South Korea
+# source:FLAT447_black updated:2026-12-08T15:39:27Z count:2
+vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@130.49.175.104:8447?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=firefox&pbk=XZa7f7bABj7lY4HuLopVCBBBYTu-RB7QyIZ96njvYwo&sid=7bcfc0bc#UNKNOWN
+vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@132.243.65.160:443?flow=xtls-rprx-vision&security=reality&sni=est1.baterium.space&fp=firefox&pbk=Nfz0yoU5KHGxYYFSVo-ifH-a562loRTdzAcBdnxgrgs&type=raw#🇪🇪 Estonia
 # source:FLAT447_white updated:2026-12-08T07:12:52Z count:1
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl9.hopnode.icu:443?&security=reality&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&fp=chrome&sni=55661dt.nl9.hopnode.icu&type=tcp&headerType=none&host=55661dt.nl9.hopnode.icu&path=%2F#🇳🇱 Netherlands
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
