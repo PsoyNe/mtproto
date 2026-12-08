@@ -64,9 +64,9 @@ vless://55bd4521-3f45-4749-9855-6f37d0140984@33999at.de22.hopnode.icu:443?type=r
 vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=app.streamru29.net#🇸🇬 Singapore
 vless://9f0831c9-913f-42b4-aa6b-fe0cd728a152@nl2.hys.braidx.tech:2443?flow=xtls-rprx-vision&fp=edge&pbk=dGvuz-qWbuDIWpKLQWN_Q7fpY7yKmV-6pWGsEJDlsko&security=reality&sid=e24a307fc0080d93&sni=nl2.hys.braidx.tech&type=raw#🇳🇱 Netherlands
 vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@gm2.cdnbeelinebp.space:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=gm2.cdnbeelinebp.space&fp=firefox&pbk=Zt0h6JXTBSsDwgl1duhGNc3q6tpE1IVYbJcThjTN9gY&sid=072e288e84e5dd58&spx=%2F#UNKNOWN
-# source:FLAT447_black updated:2026-12-08T03:06:18Z count:2
-vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?encryption=none&type=tcp&security=reality&sni=4d4f0et.ee5.safetunn.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&spx=/#🇪🇪 Estonia
-vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?type=raw&security=reality&fp=firefox&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&sni=4d4f0et.ee5.safetunn.shop#🇪🇪 Estonia
+# source:FLAT447_black updated:2026-12-08T07:12:39Z count:2
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@by1.nfnpx.online:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8&sid=9169314a19131b2f&sni=by1.nfnpx.online#UNKNOWN
+vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?type=raw&security=reality&fp=firefox&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&sni=4d4f0et.ee5.safetunn.shop#UNKNOWN
 # source:FLAT447_white updated:2026-12-08T03:06:28Z count:1
 vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?type=raw&security=reality&sni=4d4f0et.ee5.safetunn.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&spx=%2F#🇪🇪 Estonia
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
