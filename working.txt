@@ -83,14 +83,11 @@ vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?encryptio
 vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?encryption=none&flow=xtls-rprx-vision&security=reality&sni=swdist.apple.com&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#🇭🇰 Hong Kong
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
-# source:igareck updated:2026-12-08T07:04:51Z count:7
-vless://cc3fa73b-9971-4743-8990-d66ab5acf365@188.225.84.213:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=ok.ru&pbk=pIcp1aQHV9D-R2SO8bNRTz3hp1ErytFxsSiX59Ys3Rs&sid=8c0c9c38452f4c74&fp=firefox#🇳🇱 Netherlands
-vless://cc3fa73b-9971-4743-8990-d66ab5acf365@188.225.84.213:443?security=reality&flow=xtls-rprx-vision&pbk=_TBMQhMakJks8TRGzrAkNdDNmw8YLZ2as68a0je_5zM&sid=4e61dc657dc27e0a&sni=dzen.ru&fp=ios#🇳🇱 Netherlands
-vless://cced1865-9945-4c22-ac28-29a5ffb32e87@84.38.187.190:443?flow=xtls-rprx-vision&security=reality&sni=vishnya.mycapibara.ru&pbk=SRCGMAj0TWGUTmlflfrwZtcOfMCATZhUn4SrC6REoEM&sid=978223ed14296435&fp=ios#🇮🇹 Italy
-vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=app.streamru29.net&type=tcp&fp=chrome#UNKNOWN
-vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=app.streamru29.net&type=tcp&fp=safari#UNKNOWN
-vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=app.streamru29.net&type=tcp&fp=ios#UNKNOWN
-vless://cc3fa73b-9971-4743-8990-d66ab5acf365@188.225.84.213:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=ok.ru&pbk=pIcp1aQHV9D-R2SO8bNRTz3hp1ErytFxsSiX59Ys3Rs&sid=8c0c9c38452f4c74&fp=safari#🇳🇱 Netherlands
+# source:igareck updated:2026-12-08T11:16:47Z count:4
+vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=app.streamru29.net&type=tcp&fp=firefox#UNKNOWN
+vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=app.streamru29.net&type=tcp&fp=safari#🇸🇬 Singapore
+vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=app.streamru29.net&type=tcp&fp=android#🇸🇬 Singapore
+vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=app.streamru29.net&type=tcp&fp=qq#🇸🇬 Singapore
 # source:aviamastersgh updated:2026-12-07T22:55:46Z count:1
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@by1.nfnpx.online:443?security=reality&encryption=none&pbk=jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8&headerType=&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=by1.nfnpx.online&sid=9169314a19131b2f#UNKNOWN
 # source:AetrisVPN_white updated:2026-12-08T07:08:54Z count:9
