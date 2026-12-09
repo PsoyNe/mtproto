@@ -46,8 +46,8 @@ vless://fdd6022d-25e6-467b-b364-51da37e2a282@185.86.145.119:10490?flow=xtls-rprx
 vless://fdd6022d-25e6-467b-b364-51da37e2a282@185.86.145.119:10490?flow=xtls-rprx-vision&security=reality&sni=ads.x5.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=edge#🇳🇱 Netherlands
 vless://07de793b-93db-4758-a6a7-ab7796263f9d@87.228.33.86:443?encryption=none&flow=xtls-rprx-vision&pbk=oVDRgxMPguk3QN2d2Zd4KMd3fywxyrntYEdDwmh84hQ&security=reality&sid=52996439b5474f30&sni=app.fan-video.study&type=raw&fp=chrome#UNKNOWN
 vless://07de793b-93db-4758-a6a7-ab7796263f9d@87.228.33.86:443?encryption=none&flow=xtls-rprx-vision&pbk=oVDRgxMPguk3QN2d2Zd4KMd3fywxyrntYEdDwmh84hQ&security=reality&sid=52996439b5474f30&sni=app.fan-video.study&type=raw&fp=edge#🇩🇪 Germany
-# source:aviamastersgh updated:2026-12-09T00:05:09Z count:1
-vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?type=raw&security=reality&sni=4d4f0et.ee5.safetunn.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=chrome&spx=/&encryption=none#🇪🇪 Estonia
+# source:aviamastersgh updated:2026-12-09T04:15:26Z count:1
+vless://26843758-24de-4f76-b5d0-624038e353c4@71b840t.de7.h1clayd.click:443?security=reality&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de7.h1clayd.click&type=tcp&headerType=none&host=71b840t.de7.h1clayd.click&path=%2F&fp=safari#🇩🇪 Germany
 # source:AetrisVPN_white updated:2026-12-09T00:06:04Z count:5
 vless://845f5627-0cbb-4bd1-b1ce-f50836a18ee9@4263735de24626gem.garluma.ir:3393?encryption=none&security=reality&sni=www.hetzner.com&fp=chrome&pbk=UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE&sid=9791feaccc1ca4d8&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&type=tcp&headerType=none#🇳🇱 Netherlands
 vless://f7b106e5-16d8-43e7-99c4-1a36f53a67dd@reserve1.maxleshax.icu:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=7oPnia729NPAaYRQ8fLurBrprd9JM9hzg3QqTuhMrTk&security=reality&sid=e033df8cbb573cc3&sni=ee1774.maxleshax.icu&type=tcp#🇪🇪 Estonia
