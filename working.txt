@@ -22,8 +22,8 @@ vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?encryption=non
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
 # source:igareck updated:2026-12-09T12:39:28Z count:1
 vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@a.webcraft-lab.org:9446?security=reality&type=tcp&headerType=&path=&host=a.webcraft-lab.org&sni=a.webcraft-lab.org&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&fp=chrome#UNKNOWN
-# source:aviamastersgh updated:2026-12-09T04:15:26Z count:1
-vless://26843758-24de-4f76-b5d0-624038e353c4@71b840t.de7.h1clayd.click:443?security=reality&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de7.h1clayd.click&type=tcp&headerType=none&host=71b840t.de7.h1clayd.click&path=%2F&fp=safari#🇩🇪 Germany
+# source:aviamastersgh updated:2026-12-09T16:56:44Z count:1
+vless://26843758-24de-4f76-b5d0-624038e353c4@71b840t.de7.h1clayd.click:443?fp=random&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&security=reality&sid=e572b6579ea525d4&sni=71b840t.de7.h1clayd.click&type=tcp#UNKNOWN
 # source:AetrisVPN_white updated:2026-12-09T12:43:31Z count:6
 vless://06285b43-b428-4512-9e49-715154406d4a@nl-globalcdn.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE&security=reality&sid=c68cb2aa8432aeb8&sni=nl-globalcdn.msemse.ru&type=tcp#🇳🇱 Netherlands
 vless://851608cf-695a-000a-856c-9459172a3798@cloud.somoni-network.work:443?encryption=none&flow=xtls-rprx-vision&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delays%22%3A%5B%220%22%5D%2C%22lengths%22%3A%5B%2210-20%22%5D%2C%22packets%22%3A%22tlshello%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&pbk=F50kBpSzEPB_qLPOTgh2DJqy0fsG1ELdC2Sz13eH5x4&security=reality&sni=cloud.somoni-network.work&type=tcp#🇨🇭 Switzerland
