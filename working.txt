@@ -29,8 +29,8 @@ vless://fdd6022d-25e6-467b-b364-51da37e2a282@185.86.145.119:10490?flow=xtls-rprx
 vless://fdd6022d-25e6-467b-b364-51da37e2a282@185.86.145.119:10490?flow=xtls-rprx-vision&security=reality&sni=ads.x5.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=edge#🇳🇱 Netherlands
 vless://07de793b-93db-4758-a6a7-ab7796263f9d@87.228.33.86:443?encryption=none&flow=xtls-rprx-vision&pbk=oVDRgxMPguk3QN2d2Zd4KMd3fywxyrntYEdDwmh84hQ&security=reality&sid=52996439b5474f30&sni=app.fan-video.study&type=raw&fp=chrome#UNKNOWN
 vless://07de793b-93db-4758-a6a7-ab7796263f9d@87.228.33.86:443?encryption=none&flow=xtls-rprx-vision&pbk=oVDRgxMPguk3QN2d2Zd4KMd3fywxyrntYEdDwmh84hQ&security=reality&sid=52996439b5474f30&sni=app.fan-video.study&type=raw&fp=edge#🇩🇪 Germany
-# source:aviamastersgh updated:2026-12-07T22:55:46Z count:1
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@by1.nfnpx.online:443?security=reality&encryption=none&pbk=jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8&headerType=&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=by1.nfnpx.online&sid=9169314a19131b2f#UNKNOWN
+# source:aviamastersgh updated:2026-12-09T00:05:09Z count:1
+vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?type=raw&security=reality&sni=4d4f0et.ee5.safetunn.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=chrome&spx=/&encryption=none#🇪🇪 Estonia
 # source:AetrisVPN_white updated:2026-12-08T19:55:17Z count:3
 vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?security=tls&flow=xtls-rprx-vision&fp=chrome&sni=24c-48cf-8-de-d.vitaminp.ir&type=tcp&headerType=none&host=24c-48cf-8-de-d.vitaminp.ir&path=%2F#UNKNOWN
 vless://d5b9b669-40f8-4cbb-9920-073e63301391@base.shelter-vpn.site:5443?security=reality&flow=xtls-rprx-vision&sni=base.shelter-vpn.site&fp=firefox&pbk=no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE&sid=6fd3615f858c3e4c#🇪🇪 Estonia
