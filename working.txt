@@ -37,8 +37,11 @@ vless://ebaf39ae-45e8-445e-ac5e-c563792486f8@109.69.17.23:2095?security=reality&
 vless://55bd4521-3f45-4749-9855-6f37d0140984@33999at.de22.hopnode.icu:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&sni=33999at.de22.hopnode.icu#UNKNOWN
 vless://ebaf39ae-45e8-445e-ac5e-c563792486f8@109.69.17.23:2095?flow=xtls-rprx-vision&security=reality&sni=ro1.corgi-community.com&fp=firefox&pbk=5BNeFgWttb0E-m_GyTLlzhs_m9dG4mcHO4AkIH-siAY&sid=ee0a56b36e7012c1&encryption=none&type=tcp#🇷🇴 Romania
 vless://06285b43-b428-4512-9e49-715154406d4a@escloud.msemse.ru:443?flow=xtls-rprx-vision&fp=firefox&pbk=Ec86IJ-TrJgOkDVbyF-z2Ikm691xqWb3Nsze1kH8DQg&security=reality&sid=1ef6fb49&sni=escloud.msemse.ru&type=raw#🇪🇪 Estonia
-# source:FLAT447_black updated:2026-12-09T12:47:22Z count:1
-vless://96544c2f-2199-4cf2-bffc-df7e0105051e@212.193.162.88:4443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=dzen.ru&fp=firefox&pbk=n6_DOqb7eFbKW-fCiy4slU072LLdyF710Xgm2c0ioT8&sid=c9feee60#UNKNOWN
+# source:FLAT447_black updated:2026-12-09T17:02:08Z count:4
+vless://9be16b8a-41c9-4c85-b317-74410633a06a@91.107.122.74:13919?type=xhttp&security=reality&fp=firefox&pbk=FPTo02FgWc1qSzWTqPFEdOS9A9NN9ps6KttGvu5YcgI&sid=acbbf43494088ac2&sni=live.vkvideo.ru&mode=auto#🇩🇪 Germany
+vless://9be16b8a-41c9-4c85-b317-74410633a06a@91.107.122.74:13919?type=xhttp&security=reality&encryption=none&sni=live.vkvideo.ru&fp=firefox&pbk=FPTo02FgWc1qSzWTqPFEdOS9A9NN9ps6KttGvu5YcgI&sid=acbbf43494088ac2&path=%2F&mode=auto&extra=%7B%22mode%22%3A#🇩🇪 Germany
+vless://2dad0a95-42cd-4c80-8f8f-41b34277afc0@217.69.167.109:43000?flow=xtls-rprx-vision&security=reality&sni=217.69.167.109&fp=firefox&pbk=ZO-6cvZcKAXa-bYkxsn8BK1wYxRl61kSjSLIiF8bYTY&sid=574be2b6#🇳🇱 Netherlands
+vless://c597ad5d-e376-4681-9d5e-8210cdd0f59e@82.41.50.104:20057?security=reality&fp=firefox&pbk=iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4&sid=46e3b75cd192562a&sni=aws.amazon.com#🇯🇵 Japan
 # source:FLAT447_white updated:2026-12-09T04:20:15Z count:2
 vless://26843758-24de-4f76-b5d0-624038e353c4@71b840t.de7.h1clayd.click:443?type=raw&security=reality&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de7.h1clayd.click&fp=safari#UNKNOWN
 vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?type=raw&security=reality&sni=4d4f0et.ee5.safetunn.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&spx=%2F#🇪🇪 Estonia
