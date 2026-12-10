@@ -17,8 +17,13 @@ vless://0d937ecd-e91e-441e-b7f1-fd42dbfb8009@31.128.40.80:443?flow=xtls-rprx-vis
 vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?encryption=none&flow=xtls-rprx-vision&security=reality&sni=swdist.apple.com&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#🇭🇰 Hong Kong
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
-# source:igareck updated:2026-12-09T12:39:28Z count:1
-vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@a.webcraft-lab.org:9446?security=reality&type=tcp&headerType=&path=&host=a.webcraft-lab.org&sni=a.webcraft-lab.org&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&fp=chrome#UNKNOWN
+# source:igareck updated:2026-12-10T18:38:23Z count:6
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=edge#🇯🇵 Japan
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=chrome#UNKNOWN
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@185.147.27.207:34471?flow=xtls-rprx-vision&security=reality&sni=fr.chick-chirik.com&pbk=59wXm_wZ9wKYVP9Qc5WHpDkjxSqAU_N-208CJicuqH8&sid=ddfaab36dc094eef&fp=ios#🇫🇷 France
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@185.147.27.207:34471?flow=xtls-rprx-vision&security=reality&sni=fr.chick-chirik.com&pbk=59wXm_wZ9wKYVP9Qc5WHpDkjxSqAU_N-208CJicuqH8&sid=ddfaab36dc094eef&fp=firefox#🇫🇷 France
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@185.147.27.207:34471?flow=xtls-rprx-vision&security=reality&sni=fr.chick-chirik.com&pbk=59wXm_wZ9wKYVP9Qc5WHpDkjxSqAU_N-208CJicuqH8&sid=ddfaab36dc094eef&fp=safari#🇫🇷 France
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=safari#UNKNOWN
 # source:aviamastersgh updated:2026-12-10T10:04:01Z count:1
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?encryption=none&headerType=none&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&security=reality&sid=361d0dd59c70516f&sni=5d0319t.nl7.h1clayd.click&type=tcp&fp=safari#🇳🇱 Netherlands
 # source:AetrisVPN_white updated:2026-12-10T14:24:26Z count:12
