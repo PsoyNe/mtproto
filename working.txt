@@ -42,8 +42,8 @@ vless://58e316f8-853b-4db7-9915-b774cc5c5e75@87.120.106.147:443?type=xhttp&secur
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&sid=89e0494514ec&sni=www.oracle.com#🇹🇷 Turkey
 vless://e777327e-b885-4aba-9a4f-e0d0fc0986fb@84.75.64.162:443?security=reality&fp=firefox&pbk=Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik&sid=dc05dd1014774457&sni=f776ae32.al2.hopnode.icu#🇳🇱 Netherlands
 vless://96544c2f-2199-4cf2-bffc-df7e0105051e@212.193.162.88:4443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=n6_DOqb7eFbKW-fCiy4slU072LLdyF710Xgm2c0ioT8&sid=c9feee60&sni=dzen.ru#UNKNOWN
-# source:FLAT447_white updated:2026-12-10T14:28:06Z count:1
-vless://106a7dd1-8701-4016-82fb-eb75226390ff@5.231.80.69:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=emotionalsupportbrick.space&fp=firefox&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo#UNKNOWN
+# source:FLAT447_white updated:2026-12-10T23:02:17Z count:1
+vless://106a7dd1-8701-4016-82fb-eb75226390ff@45.84.1.215:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=img.iknoweverything.wiki&fp=firefox&pbk=2BAmwEAoASfrR1wKvUudCJk3HCIXzjb0Qpq__zWieAM&sid=f565c09921428117#🇫🇮 Finland
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
 # source:ebrasha updated:2026-12-10T22:54:01Z count:7
