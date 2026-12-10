@@ -97,9 +97,8 @@ vless://106a7dd1-8701-4016-82fb-eb75226390ff@83.243.86.171:443?flow=xtls-rprx-vi
 vless://bc4f0c67-f53b-579f-b555-43fdcc192f00@140.99.130.146:443?security=reality&fp=firefox&pbk=VZdSFLUPwTJf1EXfVYNOny9PZC3lwWDZ34Kk-GIgRkA&sid=58d26486e33eb62b&sni=sg01.ultahost.mirrorspeed.com#UNKNOWN
 vless://106a7dd1-8701-4016-82fb-eb75226390ff@31.77.236.201:443?flow=xtls-rprx-vision&security=reality&sni=static.akinveef.top&fp=firefox&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo#🇪🇪 Estonia
 vless://621328f0-84f2-4500-9f63-6c80547476ba@216.219.92.177:443?type=tcp&security=reality&fp=firefox&pbk=pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU&sid=b362b8261b8be88f&sni=b005aet.us14.hopnode.icu#🇺🇸 United States
-# source:FLAT447_white updated:2026-12-09T21:19:40Z count:2
-vless://80c82007-df29-4f02-a297-f888eb85b830@178.18.158.67:43000?encryption=none&flow=xtls-rprx-vision&security=reality&sni=178.18.158.67&pbk=ZmzDSKlhcb2dFx46Yl85FRsLZthf5xbiLUrNevwT1nc&sid=a9872d48&fp=chrome&type=tcp#🇳🇱 Netherlands
-vless://9345b461-15bb-4df7-b838-39131b97c06c@82.24.142.5:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=safrangeti.xinkali.site&pbk=07ozINpdv0a13dUYNIO-rOcy0K-1ZWIJtE7pG0UQdHs&fp=firefox#🇫🇷 France
+# source:FLAT447_white updated:2026-12-10T14:28:06Z count:1
+vless://106a7dd1-8701-4016-82fb-eb75226390ff@5.231.80.69:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=emotionalsupportbrick.space&fp=firefox&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo#UNKNOWN
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
 # source:ebrasha updated:2026-12-10T14:19:51Z count:13
