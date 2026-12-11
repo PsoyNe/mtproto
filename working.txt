@@ -19,13 +19,8 @@ vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?type=raw&secur
 # source:aviamastersgh updated:2026-12-11T15:55:25Z count:2
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=firefox#🇯🇵 Japan
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&type=raw&fp=chrome#🇯🇵 Japan
-# source:AetrisVPN_white updated:2026-12-11T11:46:22Z count:6
-vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?security=tls&flow=xtls-rprx-vision&fp=chrome&sni=24c-48cf-8-de-d.vitaminp.ir&type=tcp&headerType=none&host=24c-48cf-8-de-d.vitaminp.ir&path=%2F#UNKNOWN
-vless://4b96fef5-54c8-4d09-88e1-080e556f31e6@144.31.172.58:11443?flow=xtls-rprx-vision&security=reality&sni=141.0.187.4&fp=firefox&pbk=GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE&sid=26ca0f0ba115925d&encryption=none&type=tcp#🇳🇱 Netherlands
-vless://5209dc4c-3e94-4f86-9275-96e0dc89ab3e@de-new.datanode-internal.net:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=r6lN34m1nN-xQZ458j5NPD5xJ3_QBF2bGzY4KJEo4ic&security=reality&sid=abbcd128&sni=openwrt.lan&type=tcp#UNKNOWN
-vless://e8a2d53f-82e9-4f80-ba5b-9157e2e57184@95.85.245.229:20443?flow=xtls-rprx-vision&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&pbk=SsNQIMWI5AXVCtuvf82MZasG3GjGRCC2urtoPxw4NAc&security=reality&sid=683045b97427396a&sni=ee.rawivpn.com&type=raw#🇪🇪 Estonia
-vless://51413ff2-53af-4354-9423-e6e375168439@ch2-dlw31.wcloud.su:3112?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ch2-dlw31.wcloud.su&fp=firefox&pbk=Q5QorlrMQDHnxu1fFA0jA6067LwZWzNwUm45A3Qj0jA&sid=172c2a7273d8d230#🇳🇱 Netherlands
-vless://e8a2d53f-82e9-4f80-ba5b-9157e2e57184@48.102.240.249:20443?flow=xtls-rprx-vision&fp=firefox&pbk=fJIuraYizktl0cy4eL5Ecw6BV3bOq0lwsn3JD903WVM&security=reality&sid=0e95806fab22ba5e&sni=uk.rawivpn.com&type=raw#UNKNOWN
+# source:AetrisVPN_white updated:2026-12-11T15:56:56Z count:1
+vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@71b840t.de40.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de40.hopnode.icu#🇩🇪 Germany
 # source:AetrisVPN_global updated:2026-12-11T11:49:06Z count:10
 vless://51413ff2-53af-4354-9423-e6e375168439@ch2-dlw31.wcloud.su:3112?type=raw&security=reality&flow=xtls-rprx-vision&sni=ch2-dlw31.wcloud.su&fp=firefox&pbk=Q5QorlrMQDHnxu1fFA0jA6067LwZWzNwUm45A3Qj0jA&sid=172c2a7273d8d230#🇳🇱 Netherlands
 vless://6dc6df7c-6c06-43df-aa11-ec3e9750ac8b@217.198.13.11:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&sid=3f8f63d4b2a5226f&sni=edge.copperkiln.top#UNKNOWN
