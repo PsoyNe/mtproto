@@ -35,8 +35,8 @@ vless://c84c315a-30a1-4080-9db7-9a2bcdaf72b2@78.159.246.34:443?encryption=none&f
 vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@ntl.vmagnum.win:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=api.adhara.gripe&fp=firefox&alpn=h2#UNKNOWN
 vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@38.180.107.86:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Htx9Re2gBblCZqaCrR1JRhoF8Rrb65Sr55mv1tvtLk8&sid=9e55e3e90b846539&sni=sg1.nfnpx.online#🇸🇬 Singapore
 vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.63:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&sni=33999at.de22.hopnode.icu#🇩🇪 Germany
-# source:FLAT447_black updated:2026-12-12T13:11:11Z count:1
-vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?&security=reality&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&fp=firefox&sni=8d3887t.nl25.h1clayd.shop&type=tcp&headerType=none&host=8d3887t.nl25.h1clayd.shop&path=%2F#UNKNOWN
+# source:FLAT447_black updated:2026-12-12T21:40:39Z count:1
+vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@71b840t.de40.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de40.hopnode.icu#🇩🇪 Germany
 # source:FLAT447_white updated:2026-12-10T23:02:17Z count:1
 vless://106a7dd1-8701-4016-82fb-eb75226390ff@45.84.1.215:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=img.iknoweverything.wiki&fp=firefox&pbk=2BAmwEAoASfrR1wKvUudCJk3HCIXzjb0Qpq__zWieAM&sid=f565c09921428117#🇫🇮 Finland
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
