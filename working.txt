@@ -30,9 +30,14 @@ vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-
 # source:aviamastersgh updated:2026-12-12T04:38:26Z count:2
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&type=raw&fp=chrome#🇯🇵 Japan
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=firefox#UNKNOWN
-# source:AetrisVPN_white updated:2026-12-12T04:39:16Z count:2
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=safari#UNKNOWN
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&type=raw&fp=chrome#UNKNOWN
+# source:AetrisVPN_white updated:2026-12-12T13:08:02Z count:7
+vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?security=tls&flow=xtls-rprx-vision&fp=chrome&sni=24c-48cf-8-de-d.vitaminp.ir&type=tcp&headerType=none&host=24c-48cf-8-de-d.vitaminp.ir&path=%2F#UNKNOWN
+vless://c84c315a-30a1-4080-9db7-9a2bcdaf72b2@ug6luxsp.edgecdn.pro:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=wl3.milas.top&fp=chrome&pbk=HNWITFJIXnw95R_sAmdPPV80FJ-flx0CN9Nk7EO9WWE&type=tcp&headerType=none#🇵🇱 Poland
+vless://690f5e94-88b1-40fa-9171-3bd248ef9c26@176.126.122.121:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=challenge.worldoftanks.eu#🇺🇸 United States
+vless://c84c315a-30a1-4080-9db7-9a2bcdaf72b2@78.159.246.34:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=HNWITFJIXnw95R_sAmdPPV80FJ-flx0CN9Nk7EO9WWE&security=reality&sni=wl3.milas.top&type=raw#🇵🇱 Poland
+vless://7e7cdfe5-85ac-48f5-9c8d-03e816871e67@ru.cutemedia.lol:38203?encryption=none&flow=xtls-rprx-vision&security=reality&sni=se-1.cutemedia.lol&fp=edge&pbk=IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0&sid=4c9499e6fc251e0c&type=tcp&headerType=none#UNKNOWN
+vless://e848971a-69ee-488a-9a73-689859d9a72c@hostelers-vocatives.freevideochats.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=promo.worldoftanks.com#🇺🇸 United States
+vless://9e986c7d-c112-45b0-85ee-a6ade7200e43@31.76.107.12:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.ardmediathek.de&pbk=4IFrK2mEJSNBJEqyiWLvPgXGNjV8vK49SxPI0RmheWg&sid=df130cd835587313&fp=chrome#UNKNOWN
 # source:AetrisVPN_global updated:2026-12-12T08:55:45Z count:6
 vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?security=tls&sni=24c-48cf-8-de-d.vitaminp.ir&fp=chrome&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#UNKNOWN
 vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@45.132.178.173:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=edge&pbk=SpJ_m3x3l5BoaLACieepIXKqJyJecO9Tbw3Y7s-_qBI&sid=cb7c36e6f59ae05b&sni=fin7.starmy.store#UNKNOWN
