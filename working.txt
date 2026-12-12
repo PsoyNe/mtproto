@@ -17,8 +17,9 @@ vless://0456b119-77f5-4262-9220-a4ce928de66a@ger3.nihaoschool.space:443?encrypti
 vless://11e4cd70-2201-0018-8813-321820be15ea@87.242.94.230:9443?flow=xtls-rprx-vision&security=reality&sni=passport.yandex.ru&fp=firefox&pbk=1TtWNQhTJr_3H7-ypMw4EiLzVxy22AzUtMiE5JmQMl4&sid=1c5869a95671bcb0#🇲🇽 Mexico
 vless://122153a9-76e6-459e-a41c-415406cd9505@195.226.89.5:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=_jUsh1nhmRzSt51GOSIdkDpS9vgH-pKVfLC_--V0k3c&sid=efdd4e2f7510d814&sni=195.226.89.5#🇩🇪 Germany
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=safari#🇯🇵 Japan
-# source:roosterkid updated:2026-12-01T01:17:51Z count:1
-vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?encryption=none&flow=xtls-rprx-vision&security=reality&sni=swdist.apple.com&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#🇭🇰 Hong Kong
+# source:roosterkid updated:2026-12-12T04:35:26Z count:2
+vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@d2l5x8n8kpppv.cloudfront.net:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=d2l5x8n8kpppv.cloudfront.net&type=ws&headerType=none&host=d2l5x8n8kpppv.cloudfront.net&path=%2F#🇩🇪 Germany
+vless://2647a7d7-a909-44b4-a670-684620df1c3a@d3o03cukaajh88.cloudfront.net:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=d3o03cukaajh88.cloudfront.net&type=ws&headerType=none&host=d3o03cukaajh88.cloudfront.net&path=%2F#🇨🇦 Canada
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
 # source:igareck updated:2026-12-12T00:23:24Z count:18
