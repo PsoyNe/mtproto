@@ -52,8 +52,8 @@ vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@45.132.178.181:443?type=raw&securit
 vless://a9326747-fcd9-466d-b451-9495457edfae@ultrahk.scalenot.com:443?type=tcp&security=reality&sni=ultrahk.scalenot.com&fp=firefox&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&sid=48900d5e744ad448&encryption=none&flow=xtls-rprx-vision#🇭🇰 Hong Kong
 vless://a9326747-fcd9-466d-b451-9495457edfae@ultratr.scalenot.com:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=ultratr.scalenot.com&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&sid=48900d5e744ad448&fp=firefox#🇹🇷 Turkey
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&fp=firefox&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&type=raw#🇯🇵 Japan
-# source:FLAT447_black updated:2026-12-12T00:29:39Z count:1
-vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@71b840t.de40.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de40.hopnode.icu#🇩🇪 Germany
+# source:FLAT447_black updated:2026-12-12T04:42:16Z count:1
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&sid=89e0494514ec&sni=www.oracle.com#🇹🇷 Turkey
 # source:FLAT447_white updated:2026-12-10T23:02:17Z count:1
 vless://106a7dd1-8701-4016-82fb-eb75226390ff@45.84.1.215:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=img.iknoweverything.wiki&fp=firefox&pbk=2BAmwEAoASfrR1wKvUudCJk3HCIXzjb0Qpq__zWieAM&sid=f565c09921428117#🇫🇮 Finland
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
