@@ -33,8 +33,8 @@ vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?flow=xtls-rprx
 # source:aviamastersgh updated:2026-12-12T00:25:48Z count:2
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&type=raw&fp=chrome#🇯🇵 Japan
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=firefox#🇯🇵 Japan
-# source:AetrisVPN_white updated:2026-12-11T15:56:56Z count:1
-vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@71b840t.de40.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de40.hopnode.icu#🇩🇪 Germany
+# source:AetrisVPN_white updated:2026-12-12T00:26:37Z count:1
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&type=raw&fp=chrome#🇯🇵 Japan
 # source:AetrisVPN_global updated:2026-12-11T11:49:06Z count:10
 vless://51413ff2-53af-4354-9423-e6e375168439@ch2-dlw31.wcloud.su:3112?type=raw&security=reality&flow=xtls-rprx-vision&sni=ch2-dlw31.wcloud.su&fp=firefox&pbk=Q5QorlrMQDHnxu1fFA0jA6067LwZWzNwUm45A3Qj0jA&sid=172c2a7273d8d230#🇳🇱 Netherlands
 vless://6dc6df7c-6c06-43df-aa11-ec3e9750ac8b@217.198.13.11:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&sid=3f8f63d4b2a5226f&sni=edge.copperkiln.top#UNKNOWN
