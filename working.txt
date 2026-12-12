@@ -25,9 +25,12 @@ vless://04f126ee-c44a-47a2-a7ed-55a72fcc5f39@sub-edge-17-1g.whitenw.net:10457?en
 # source:aviamastersgh updated:2026-12-12T04:38:26Z count:2
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&type=raw&fp=chrome#🇯🇵 Japan
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=firefox#UNKNOWN
-# source:AetrisVPN_white updated:2026-12-12T17:22:50Z count:2
+# source:AetrisVPN_white updated:2026-12-12T21:37:43Z count:5
+vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@82.202.136.113:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=edge&pbk=qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8&sid=ae31864abedb1b6a&sni=pl5.starmy.store&encryption=none#🇵🇱 Poland
 vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?security=tls&flow=xtls-rprx-vision&fp=chrome&sni=24c-48cf-8-de-d.vitaminp.ir&type=tcp&headerType=none&host=24c-48cf-8-de-d.vitaminp.ir&path=%2F#UNKNOWN
-vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@ntl.vmagnum.win:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=api.adhara.gripe&fp=firefox&alpn=h2#UNKNOWN
+vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@176.108.255.7:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=if1tUCGOslh60ZU0LF1OxjdcN-PzifjL0AIg2DwA7WQ&sid=c47eebaddf019503&sni=kz2.nfnpx.online#UNKNOWN
+vless://c84c315a-30a1-4080-9db7-9a2bcdaf72b2@ug6luxsp.edgecdn.pro:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=wl3.milas.top&fp=chrome&pbk=HNWITFJIXnw95R_sAmdPPV80FJ-flx0CN9Nk7EO9WWE&type=tcp&headerType=none#🇵🇱 Poland
+vless://c84c315a-30a1-4080-9db7-9a2bcdaf72b2@78.159.246.34:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=HNWITFJIXnw95R_sAmdPPV80FJ-flx0CN9Nk7EO9WWE&security=reality&sni=wl3.milas.top&type=raw#🇵🇱 Poland
 # source:AetrisVPN_global updated:2026-12-12T17:25:05Z count:1
 vless://a9326747-fcd9-466d-b451-9495457edfae@164.5.225.155:443?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&fp=firefox&type=tcp&sni=ultrafi4.scalenot.com&sid=48900d5e744ad448#🇫🇮 Finland
 # source:FLAT447_black updated:2026-12-12T13:11:11Z count:1
