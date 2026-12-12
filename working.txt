@@ -57,8 +57,8 @@ vless://9e986c7d-c112-45b0-85ee-a6ade7200e43@31.76.107.12:8443?encryption=none&f
 vless://7e7cdfe5-85ac-48f5-9c8d-03e816871e67@5.59.204.21:38203?flow=xtls-rprx-vision&security=reality&sni=se-1.cutemedia.lol&fp=edge&pbk=IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0&sid=4c9499e6fc251e0c#🇸🇪 Sweden
 vless://a9326747-fcd9-466d-b451-9495457edfae@ultrapl16.scalenot.com:443?type=raw&security=reality&flow=xtls-rprx-vision&sni=ultrapl16.scalenot.com&fp=firefox&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&sid=48900d5e744ad448#UNKNOWN
 vless://6b15d456-3843-411d-9812-da7a57df4e0a@be54bct.nl12.hopnode.icu:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=be54bct.nl12.hopnode.icu&pbk=7xixVa1i5CsAiwrPlFXHv7G2mCQbT4AvPFqnqwFrEho&sid=5e13aacb2a4c9c41&fp=firefox#UNKNOWN
-# source:FLAT447_black updated:2026-12-12T04:42:16Z count:1
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&sid=89e0494514ec&sni=www.oracle.com#🇹🇷 Turkey
+# source:FLAT447_black updated:2026-12-12T13:11:11Z count:1
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?&security=reality&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&fp=firefox&sni=8d3887t.nl25.h1clayd.shop&type=tcp&headerType=none&host=8d3887t.nl25.h1clayd.shop&path=%2F#UNKNOWN
 # source:FLAT447_white updated:2026-12-10T23:02:17Z count:1
 vless://106a7dd1-8701-4016-82fb-eb75226390ff@45.84.1.215:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=img.iknoweverything.wiki&fp=firefox&pbk=2BAmwEAoASfrR1wKvUudCJk3HCIXzjb0Qpq__zWieAM&sid=f565c09921428117#🇫🇮 Finland
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
