@@ -44,6 +44,6 @@ vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?type=raw&secur
 vless://106a7dd1-8701-4016-82fb-eb75226390ff@45.84.1.215:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=img.iknoweverything.wiki&fp=firefox&pbk=2BAmwEAoASfrR1wKvUudCJk3HCIXzjb0Qpq__zWieAM&sid=f565c09921428117#🇫🇮 Finland
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
-# source:ebrasha updated:2026-12-11T20:08:17Z count:2
+# source:ebrasha updated:2026-12-12T00:22:43Z count:2
 vless://0456b119-77f5-4262-9220-a4ce928de66a@ger3.nihaoschool.space:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cavestory.one&pbk=7rJYzNjhk38XMG6Oainze07J6QBVYMqnA6un-2u7cVw&sid=68e4afce&fp=chrome#🇩🇪 Germany
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?security=reality&type=tcp&sni=5d0319t.nl7.h1clayd.click&path=%2F&host=5d0319t.nl7.h1clayd.click&fp=random&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f#UNKNOWN
+vless://1de06c45-a12b-4b55-9b70-adcaa5914479@hostelers-vocatives.freevideochats.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=promo.worldoftanks.com#🇺🇸 United States
