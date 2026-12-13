@@ -47,10 +47,11 @@ vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-
 # source:AetrisVPN_white updated:2026-12-13T01:51:05Z count:2
 vless://c46844ba-1ee9-4592-8a40-dd220390f597@201.24.205.142:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ca-adapt.static-s3.org&fp=firefox&pbk=Abu3F12PPEaHlEV7-ZZGARI-cknZSs8_liuJYm2lWgU&sid=16121153649aff69&type=tcp&headerType=none#🇺🇸 United States
 vless://3b091901-a07f-408a-9cd8-f7d785b90f77@201.24.203.142:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ca-adapt.static-s3.org&fp=firefox&pbk=_uKpv8xGKKbFWcW_oX6FZRTmIX2oFg8lXIGNvb_64kQ&sid=1b0934b03f828bba&type=tcp&headerType=none#🇺🇸 United States
-# source:AetrisVPN_global updated:2026-12-12T21:39:58Z count:3
-vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@ntl.vmagnum.win:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=api.adhara.gripe&fp=firefox&alpn=h2#UNKNOWN
-vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@38.180.107.86:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Htx9Re2gBblCZqaCrR1JRhoF8Rrb65Sr55mv1tvtLk8&sid=9e55e3e90b846539&sni=sg1.nfnpx.online#🇸🇬 Singapore
+# source:AetrisVPN_global updated:2026-12-13T01:53:21Z count:4
+vless://3b091901-a07f-408a-9cd8-f7d785b90f77@201.24.203.142:443?flow=xtls-rprx-vision&security=reality&sni=ca-adapt.static-s3.org&fp=firefox&pbk=_uKpv8xGKKbFWcW_oX6FZRTmIX2oFg8lXIGNvb_64kQ&sid=1b0934b03f828bba#🇺🇸 United States
+vless://c46844ba-1ee9-4592-8a40-dd220390f597@201.24.205.142:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ca-adapt.static-s3.org&fp=firefox&pbk=Abu3F12PPEaHlEV7-ZZGARI-cknZSs8_liuJYm2lWgU&sid=16121153649aff69&type=tcp&headerType=none#🇺🇸 United States
 vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.63:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&sni=33999at.de22.hopnode.icu#🇩🇪 Germany
+vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@38.180.107.86:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Htx9Re2gBblCZqaCrR1JRhoF8Rrb65Sr55mv1tvtLk8&sid=9e55e3e90b846539&sni=sg1.nfnpx.online#🇸🇬 Singapore
 # source:FLAT447_black updated:2026-12-12T21:40:39Z count:1
 vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@71b840t.de40.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de40.hopnode.icu#🇩🇪 Germany
 # source:FLAT447_white updated:2026-12-10T23:02:17Z count:1
