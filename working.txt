@@ -22,9 +22,10 @@ vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=realit
 vless://af75cfac-8647-4a12-9e9b-65ac1ed5e79d@185.86.145.62:12928?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=api.vk.ru&pbk=SpaQwVwYrqARyO6gaKmO7KO84nlL0xOrpTHvoft8dks&sid=57523ef4b505485f&spx=%2F&fp=firefox#🇫🇮 Finland
 # source:aviamastersgh updated:2026-12-13T14:34:04Z count:1
 vless://b4f9985b-2809-4e20-89d0-9255107ee4a1@vl.027.node-for-bigairport.com:443?&security=reality&flow=xtls-rprx-vision&pbk=2a9IE87YZrm1dsNWDqxF3eUiDcU0FOAfb9tQZb0AJhg&sid=7a633511&fp=firefox&sni=ap-northeast-2.console.aws.amazon.com&type=tcp&headerType=none&host=ap-northeast-2.console.aws.amazon.com&path=%2F#🇰🇷 South Korea
-# source:AetrisVPN_white updated:2026-12-13T18:53:20Z count:2
-vless://6a591a99-d7cb-4d4a-9bb0-8a9eb95d3195@185.86.145.43:7443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&type=raw#UNKNOWN
-vless://e5e572e3-54f1-48ef-8897-039cf2df0a2c@185.86.145.64:10452?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=L1Ug_ELbeZ_5q9QRzO5Lg_ZMkus9n72aiUfvFirN9Vo&security=reality&sid=c8a79c7b64adca2a&sni=passport.yandex.ru&type=raw#UNKNOWN
+# source:AetrisVPN_white updated:2026-12-13T23:08:40Z count:3
+vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?security=tls&sni=24c-48cf-8-de-d.vitaminp.ir&fp=chrome&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#UNKNOWN
+vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@3642abt.pl4.hopnode.icu:443?security=reality&pbk=oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo&sid=1fd40b10222db7e5&fp=firefox&sni=3642abt.pl4.hopnode.icu&type=tcp&headerType=none&host=3642abt.pl4.hopnode.icu&path=%2F#🇵🇱 Poland
+vless://e5e572e3-54f1-48ef-8897-039cf2df0a2c@cloud-nine.whitenw.net:10452?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=passport.yandex.ru&pbk=L1Ug_ELbeZ_5q9QRzO5Lg_ZMkus9n72aiUfvFirN9Vo&sid=c8a79c7b64adca2a&fp=firefox&spx=%2F#UNKNOWN
 # source:AetrisVPN_global updated:2026-12-13T18:55:48Z count:10
 vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=24c-48cf-8-de-d.vitaminp.ir#UNKNOWN
 vless://e5e572e3-54f1-48ef-8897-039cf2df0a2c@185.86.145.64:10452?flow=xtls-rprx-vision&fp=firefox&pbk=L1Ug_ELbeZ_5q9QRzO5Lg_ZMkus9n72aiUfvFirN9Vo&security=reality&sid=c8a79c7b64adca2a&sni=passport.yandex.ru&type=raw#UNKNOWN
