@@ -1,5 +1,5 @@
-# source:SoliSpirit updated:2026-12-13T19:12:46Z count:1
-vless://6a591a99-d7cb-4d4a-9bb0-8a9eb95d3195@185.86.145.43:7443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&type=raw#UNKNOWN
+# source:SoliSpirit updated:2026-12-13T23:27:43Z count:1
+vless://6a591a99-d7cb-4d4a-9bb0-8a9eb95d3195@185.86.145.43:7443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&type=raw#🇩🇪 Germany
 # source:wiki updated:2026-12-13T22:35:27Z count:12
 vless://6a591a99-d7cb-4d4a-9bb0-8a9eb95d3195@185.86.145.43:7443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&type=raw#🇩🇪 Germany
 vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@71b840t.de40.hopnode.icu:443?&security=reality&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&fp=firefox&sni=71b840t.de40.hopnode.icu&type=tcp&headerType=none&host=71b840t.de40.hopnode.icu&path=%2F#🇩🇪 Germany
