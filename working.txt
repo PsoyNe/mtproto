@@ -23,12 +23,9 @@ vless://64bb1b6f-1138-4c75-a413-cbead16d6a07@189.74.106.79:443?flow=xtls-rprx-vi
 # source:aviamastersgh updated:2026-12-12T04:38:26Z count:2
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&type=raw&fp=chrome#🇯🇵 Japan
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=firefox#UNKNOWN
-# source:AetrisVPN_white updated:2026-12-13T06:04:54Z count:5
-vless://34c54270-9f99-4b87-9a84-6967430ea396@81.163.21.33:9443?security=reality&encryption=none&pbk=6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wf9.sondore.com&sid=911debda80e7b51b#🇩🇪 Germany
-vless://800746b6-b106-436b-bba8-d8f6309dcd77@pl1-gkvut.vpvr4ib84nuv6hdkt.ru:3224?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=pl1-gkvut.vpvr4ib84nuv6hdkt.ru&pbk=Hjq75-uMDi33vh3i828p-H93EunQc2aQqlBZTi4eKS4&sid=091f532774d494ba&fp=firefox#🇵🇱 Poland
+# source:AetrisVPN_white updated:2026-12-13T10:19:29Z count:2
+vless://51413ff2-53af-4354-9423-e6e375168439@al3-gi6kb.vpvr4ib84nuv6hdkt.ru:3172?flow=xtls-rprx-vision&security=reality&sni=al3-gi6kb.vpvr4ib84nuv6hdkt.ru&pbk=jK9K1gRsH3DPl3wmK8NAgK3TISAXwncP1LwKhFBT6l0&sid=13c76b2a42d85343&fp=firefox&type=raw#🇳🇱 Netherlands
 vless://6a591a99-d7cb-4d4a-9bb0-8a9eb95d3195@87.242.127.238:9449?flow=xtls-rprx-vision&security=reality&sni=passport.yandex.ru&fp=firefox&pbk=SsPslLCfw2CGDmCs17gTLRSUOsOfv0KgnuLnkyTqCzA&sid=62002c0a685ac208#UNKNOWN
-vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@71b840t.de40.hopnode.icu:443?encryption=none&security=reality&sni=71b840t.de40.hopnode.icu&fp=firefox&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&type=tcp&headerType=none#🇩🇪 Germany
-vless://6a591a99-d7cb-4d4a-9bb0-8a9eb95d3195@185.86.145.43:7443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&type=raw#UNKNOWN
 # source:AetrisVPN_global updated:2026-12-13T06:07:43Z count:17
 vless://7b9f3f2c-21d7-4010-b219-e1faebc2aa67@193.160.208.79:25566?flow=xtls-rprx-vision&type=raw&security=reality&sni=kookas.fi&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&sid=43dcff53849b81e6&fp=firefox&encryption=none#🇩🇪 Germany
 vless://7b9f3f2c-21d7-4010-b219-e1faebc2aa67@193.160.208.79:25566?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&sid=43dcff53849b81e6&sni=kookas.fi#🇩🇪 Germany
