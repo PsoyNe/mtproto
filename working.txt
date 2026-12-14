@@ -34,9 +34,9 @@ vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@3642abt.pl4.hopnode.icu:443?&securi
 # source:AetrisVPN_white updated:2026-12-14T20:42:54Z count:2
 vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&headerType=none&fp=ios&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=24c-48cf-8-de-d.vitaminp.ir#UNKNOWN
 vless://66a442a6-7ad5-4152-a946-310728902292@109.66.98.204:443?encryption=none&security=reality&sni=e82d71t.pl10.hopnode.icu&fp=firefox&pbk=cc2DBdRHmoQWaND5HxZrvHIys81R2T3Jc_jJ6FIJBzA&sid=9c698194d4fe48f4&type=tcp&headerType=none#UNKNOWN
-# source:AetrisVPN_global updated:2026-12-14T16:22:10Z count:2
-vless://99797d71-e1f6-485b-ac08-0abbb5b0c3dc@185.86.145.254:2053?flow=xtls-rprx-vision&fp=firefox&pbk=qSD_MYhqrXQuaMK8JQJ5LwSAg-uFFV8_5e25wxQBgQQ&security=reality&sid=e93af8ee383a25ee&sni=m.vk.com&type=raw#UNKNOWN
+# source:AetrisVPN_global updated:2026-12-14T20:45:47Z count:2
 vless://b341c4f6-d1e1-498c-a814-92d739c80bd2@smart2.khinikadze.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=smart2.khinikadze.com&fp=qq&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&spx=%2F#🇳🇱 Netherlands
+vless://55bd4521-3f45-4749-9855-6f37d0140984@33999at.de22.hopnode.icu:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&sni=33999at.de22.hopnode.icu#🇩🇪 Germany
 # source:FLAT447_black updated:2026-12-14T16:22:57Z count:1
 vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@71b840t.de40.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de40.hopnode.icu#🇩🇪 Germany
 # source:FLAT447_white updated:2026-12-10T23:02:17Z count:1
