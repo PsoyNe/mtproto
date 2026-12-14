@@ -27,8 +27,8 @@ vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@d2l5x8n8kpppv.cloudfront.net:443?&s
 vless://2647a7d7-a909-44b4-a670-684620df1c3a@d3o03cukaajh88.cloudfront.net:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=d3o03cukaajh88.cloudfront.net&type=ws&headerType=none&host=d3o03cukaajh88.cloudfront.net&path=%2F#🇨🇦 Canada
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
-# source:igareck updated:2026-12-13T23:05:08Z count:1
-vless://af75cfac-8647-4a12-9e9b-65ac1ed5e79d@185.86.145.62:12928?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=api.vk.ru&pbk=SpaQwVwYrqARyO6gaKmO7KO84nlL0xOrpTHvoft8dks&sid=57523ef4b505485f&spx=%2F&fp=firefox#🇫🇮 Finland
+# source:igareck updated:2026-12-14T03:20:00Z count:1
+vless://049021d3-a4a8-43ea-8ee9-725f68061386@xzpcd1o.videoruru.shop:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=xzpcd1o.videoruru.shop&security=reality&pbk=E4rhoMy4qVCo8g1SRvDvftRmN0LQSoCiQb_ZHLJbFno&sid=283c1278b324b4cd&fp=qq#🇳🇱 Netherlands
 # source:aviamastersgh updated:2026-12-13T14:34:04Z count:1
 vless://b4f9985b-2809-4e20-89d0-9255107ee4a1@vl.027.node-for-bigairport.com:443?&security=reality&flow=xtls-rprx-vision&pbk=2a9IE87YZrm1dsNWDqxF3eUiDcU0FOAfb9tQZb0AJhg&sid=7a633511&fp=firefox&sni=ap-northeast-2.console.aws.amazon.com&type=tcp&headerType=none&host=ap-northeast-2.console.aws.amazon.com&path=%2F#🇰🇷 South Korea
 # source:AetrisVPN_white updated:2026-12-13T23:08:40Z count:3
