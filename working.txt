@@ -1,5 +1,12 @@
-# source:SoliSpirit updated:2026-12-13T23:27:43Z count:1
-vless://6a591a99-d7cb-4d4a-9bb0-8a9eb95d3195@185.86.145.43:7443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&type=raw#🇩🇪 Germany
+# source:SoliSpirit updated:2026-12-14T03:43:46Z count:8
+vless://16079c57-b94d-4e4a-b974-538acdb8f23a@178.104.67.24:9053?security=reality&encryption=none&pbk=sx3DoHxeStGE2ZaYTUMU2FVqk7X1wmTMYqNTgqqHliY&headerType=none&fp=chrome&type=tcp&sni=www.hetzner.com&sid=9ef61e7bb420a318#🇩🇪 Germany
+vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@smart2.khinikadze.com:443?flow=xtls-rprx-vision&fp=chrome&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&security=reality&sni=smart2.khinikadze.com&type=raw#🇳🇱 Netherlands
+vless://dd552aba-f85d-4605-b628-fcc226afe179@144.31.172.220:11443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=141.0.187.27&pbk=ifZk88fwSuaM-5NYcS2wXeJ3Ieojkj-T0zcuFT7PBkU&sid=cafbe8d6d681140d&fp=firefox#🇳🇱 Netherlands
+vless://dd552aba-f85d-4605-b628-fcc226afe179@144.31.172.220:11443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=141.0.187.27&pbk=ifZk88fwSuaM-5NYcS2wXeJ3Ieojkj-T0zcuFT7PBkU&sid=cafbe8d6d681140d&fp=chrome#🇳🇱 Netherlands
+vless://b341c4f6-d1e1-498c-a814-92d739c80bd2@50.7.176.65:443?flow=xtls-rprx-vision&fp=chrome&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&security=reality&sni=smart2.khinikadze.com&type=tcp#🇳🇱 Netherlands
+vless://eb49d7c0-b97f-470a-86eb-323587467980@se2.h1cloud.net:25197?security=reality&encryption=none&pbk=-QaVWObsnxBPIZ1FGPjg1dytH4SX1mmN9u3zfNTvcAI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn-se.floweb.club&sid=0e42f92eaceaebd1#🇬🇧 United Kingdom
+vless://16079c57-b94d-4e4a-b974-538acdb8f23a@xn-free.onlinernet.ir:9053?security=reality&encryption=none&pbk=sx3DoHxeStGE2ZaYTUMU2FVqk7X1wmTMYqNTgqqHliY&headerType=none&fp=chrome&type=tcp&sni=www.hetzner.com&sid=9ef61e7bb420a318#🇩🇪 Germany
+vless://eb49d7c0-b97f-470a-86eb-323587467980@se2.h1cloud.net:25197?security=reality&encryption=none&pbk=-QaVWObsnxBPIZ1FGPjg1dytH4SX1mmN9u3zfNTvcAI&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn-se.floweb.club&sid=0e42f92eaceaebd1#🇬🇧 United Kingdom
 # source:wiki updated:2026-12-14T02:48:46Z count:21
 vless://62c17b51-3064-4049-95e6-7f4c0ac49426@200.102.178.203:443?flow=xtls-rprx-vision&security=reality&sni=sorrel-kiln.cdn.cachefleet.com&fp=firefox&pbk=qDNjUhuL_U-sTqv2RGJEn8WJ6Bj5r6uAYabHZQUlNiw&sid=63180cd3#🇩🇪 Germany
 vless://8f017030-79f8-4b7c-9762-02bc0aad07df@200.165.226.254:25570?security=reality&encryption=none&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=kookas.fi&sid=43dcff53849b81e6#🇫🇮 Finland
