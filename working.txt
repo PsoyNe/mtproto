@@ -87,7 +87,7 @@ vless://66a442a6-7ad5-4152-a946-310728902292@109.66.98.204:443?encryption=none&s
 # source:AetrisVPN_global updated:2026-12-15T01:06:02Z count:2
 vless://b341c4f6-d1e1-498c-a814-92d739c80bd2@smart2.khinikadze.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=smart2.khinikadze.com&fp=qq&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&spx=%2F#🇳🇱 Netherlands
 vless://66a442a6-7ad5-4152-a946-310728902292@109.66.98.204:443?type=raw&security=reality&fp=firefox&pbk=cc2DBdRHmoQWaND5HxZrvHIys81R2T3Jc_jJ6FIJBzA&sid=9c698194d4fe48f4&sni=e82d71t.pl10.hopnode.icu#🇵🇱 Poland
-# source:FLAT447_black updated:2026-12-14T16:22:57Z count:1
+# source:FLAT447_black updated:2026-12-15T01:06:48Z count:1
 vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@71b840t.de40.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de40.hopnode.icu#🇩🇪 Germany
 # source:FLAT447_white updated:2026-12-10T23:02:17Z count:1
 vless://106a7dd1-8701-4016-82fb-eb75226390ff@45.84.1.215:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=img.iknoweverything.wiki&fp=firefox&pbk=2BAmwEAoASfrR1wKvUudCJk3HCIXzjb0Qpq__zWieAM&sid=f565c09921428117#🇫🇮 Finland
