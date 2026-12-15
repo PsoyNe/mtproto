@@ -1,7 +1,5 @@
-# source:SoliSpirit updated:2026-12-15T14:24:25Z count:3
-vless://55eb34d8-5d1a-4417-9ef8-93d7afdbf721@31.77.75.78.sslip.io:49184?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=UjcoHYqMPTvSH_fqVilcb9_dOfTRBJxlPMRmyVyq6kM&security=reality&sid=c17e7460a1&sni=31.77.75.78.sslip.io&spx=%2Fa28fb680e3babae&support-x25519mlkem768=true&type=tcp#🇵🇱 Poland
-vless://ce0785c7-7340-4f30-9855-1fcf04ba1900@87.120.106.235:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.samsung.com#🇺🇸 United States
-vless://804a5943-d73a-4961-aebc-aa73c8d6515c@196.196.204.171:443?flow=xtls-rprx-vision&fp=chrome&pbk=pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs&security=reality&sid=e4df9a46ae4246b7&sni=f0d6a8t.fi11.hopnode.icu&type=tcp#🇫🇮 Finland
+# source:SoliSpirit updated:2026-12-15T19:07:04Z count:1
+vless://b341c4f6-d1e1-498c-a814-92d739c80bd2@50.7.176.65:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&security=reality&sni=smart2.khinikadze.com&type=tcp#UNKNOWN
 # source:wiki updated:2026-12-15T17:49:35Z count:15
 vless://737c406f-15f4-452d-9929-76aabe2ff69c@82.24.145.162:443?flow=xtls-rprx-vision&fp=firefox&pbk=OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk&security=reality&sid=9efb5271d6c5a1c1&sni=3f5607t.nl20.safetunn.shop&type=tcp#UNKNOWN
 vless://a57053d6-951d-42b2-8e2c-4dfac899615a@179.253.99.85:443?flow=xtls-rprx-vision&security=reality&sni=pl.ultraproxy.shop&fp=firefox&pbk=zn3kb5bSq6igdrW2_vIbOnHfxsg9qDQOgQT2vIt8SnA&sid=28866de7258d1e89#🇵🇱 Poland
