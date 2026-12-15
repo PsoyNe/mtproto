@@ -26,8 +26,8 @@ vless://e4cadc49-d18e-4fb7-847f-700d79faf27e@ec51edt.de12.velloran.shop:443?type
 vless://86b61e5b-fc55-45cc-841f-3fc63797e0e7@r2bs.waterof.shop:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=it.waterof.shop&pbk=HWrccq4xfZNnkdwL3C1aIh_zBxa2gT7IrfcNaqZZBRo&sid=aa87508adcd5eff5&fp=safari&spx=/#UNKNOWN
 # source:aviamastersgh updated:2026-12-15T01:01:54Z count:1
 vless://eb49d7c0-b97f-470a-86eb-323587467980@se2.h1cloud.net:25197?security=reality&encryption=none&pbk=-QaVWObsnxBPIZ1FGPjg1dytH4SX1mmN9u3zfNTvcAI&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn-se.floweb.club&sid=0e42f92eaceaebd1#🇸🇪 Sweden
-# source:AetrisVPN_white updated:2026-12-15T18:46:01Z count:1
-vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&headerType=none&fp=ios&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=24c-48cf-8-de-d.vitaminp.ir#UNKNOWN
+# source:AetrisVPN_white updated:2026-12-15T23:06:29Z count:1
+vless://737c406f-15f4-452d-9929-76aabe2ff69c@109.66.98.189:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk&sid=9efb5271d6c5a1c1&sni=3f5607t.nl20.safetunn.shop#🇳🇱 Netherlands
 # source:AetrisVPN_global updated:2026-12-15T18:49:04Z count:4
 vless://737c406f-15f4-452d-9929-76aabe2ff69c@109.66.98.189:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk&sid=9efb5271d6c5a1c1&sni=3f5607t.nl20.safetunn.shop#🇳🇱 Netherlands
 vless://98ee4378-7ea1-4578-ba6d-c3bbe1d615bb@ac41bet.lt1.hopnode.icu:443?type=raw&security=reality&fp=chrome&pbk=6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI&sid=392a64e80208ccbf&sni=ac41bet.lt1.hopnode.icu#🇱🇹 Lithuania
