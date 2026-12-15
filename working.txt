@@ -1,5 +1,5 @@
-# source:SoliSpirit updated:2026-12-15T05:43:41Z count:1
-vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@71b840t.de40.hopnode.icu:443?type=raw&security=reality&fp=chrome&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de40.hopnode.icu#🇩🇪 Germany
+# source:SoliSpirit updated:2026-12-15T10:03:49Z count:1
+vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@6ccde8x.de18.safetunn.shop:443?encryption=none&security=reality&sni=6ccde8x.de18.safetunn.shop&pbk=N94lTUxiw9rjP5lBoNR0DgCfMxJXK0ThyHVsFlGpgWc&sid=50792fae40dd4f37&fp=chrome&type=xhttp&path=/&host=6ccde8x.de18.safetunn.shop&mode=auto#UNKNOWN
 # source:wiki updated:2026-12-15T09:07:00Z count:7
 vless://930b18c0-f1d5-4135-9b01-a5d7a3bfeb87@185.86.147.182:10055?encryption=none&type=tcp&security=reality&sni=pic.rutubelist.ru&pbk=SouSnNpakCrDZdOhHE4xWCpr0jLQuc1TZHRfi7_9Vks&sid=317ece0e&fp=firefox&spx=/#🇳🇱 Netherlands
 vless://b4379878-e6c4-4afd-921a-883deb4090f5@saratov.gosgenarchive.com:443?encryption=none&type=xhttp&security=reality&sni=saratov.gosgenarchive.com&pbk=4ltYIatUJFFjrW8ZBDGLJaun0BnYIgxn-jmpmTEDGyc&fp=safari&host=saratov.gosgenarchive.com&mode=auto&extra=%7B%22mode%22%3A%22auto%22%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22400-600%22%2C%22hMaxReusableSecs%22%3A%22600-900%22%7D%7D#🇫🇮 Finland
