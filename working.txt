@@ -70,8 +70,8 @@ vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@212.193.10.242:443?flow=xtls-rprx-v
 vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@185.225.32.179:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=netakeh598.lkfnvflknsdn.com&pbk=1E0OcsAk9Uya_KWKia0yFJkBcS-9XqA705Mc4hDtyV0&fp=firefox#🇳🇱 Netherlands
 vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@147.90.235.217:443?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&fp=firefox&type=tcp&sni=us.milas.top&sid=4fa44664f6a566d3#UNKNOWN
 vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.63:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&sni=33999at.de22.hopnode.icu#UNKNOWN
-# source:FLAT447_black updated:2026-12-15T01:06:48Z count:1
-vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@71b840t.de40.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de40.hopnode.icu#🇩🇪 Germany
+# source:FLAT447_black updated:2026-12-15T05:26:48Z count:1
+vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@71b840t.de40.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de40.hopnode.icu#UNKNOWN
 # source:FLAT447_white updated:2026-12-10T23:02:17Z count:1
 vless://106a7dd1-8701-4016-82fb-eb75226390ff@45.84.1.215:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=img.iknoweverything.wiki&fp=firefox&pbk=2BAmwEAoASfrR1wKvUudCJk3HCIXzjb0Qpq__zWieAM&sid=f565c09921428117#🇫🇮 Finland
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
