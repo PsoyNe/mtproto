@@ -21,14 +21,9 @@ vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@d2l5x8n8kpppv.cloudfront.net:443?&s
 vless://2647a7d7-a909-44b4-a670-684620df1c3a@d3o03cukaajh88.cloudfront.net:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=d3o03cukaajh88.cloudfront.net&type=ws&headerType=none&host=d3o03cukaajh88.cloudfront.net&path=%2F#🇨🇦 Canada
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
-# source:igareck updated:2026-12-15T05:19:55Z count:7
-vless://ce72a1ed-d74d-4e2c-9114-9633760a18a8@189.74.116.23:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.sosnowybrzeg.top#🇵🇱 Poland
-vless://956be5ef-acf8-4597-8277-f503293df5be@189.74.116.23:443?flow=xtls-rprx-vision&security=reality&sni=api.jasnybrzeg.top&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#🇵🇱 Poland
-vless://ce72a1ed-d74d-4e2c-9114-9633760a18a8@189.74.115.21:443?flow=xtls-rprx-vision&security=reality&sni=api.tannenhang.top&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#🇦🇹 Austria
-vless://956be5ef-acf8-4597-8277-f503293df5be@api.setevoypriliv.cc:443?flow=xtls-rprx-vision&fp=safari&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&security=reality&sid=a8&sni=api.kieselgarten.top&type=tcp#🇩🇪 Germany
-vless://ce72a1ed-d74d-4e2c-9114-9633760a18a8@api.mapleshoal.top:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=api.mapleshoal.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox#🇺🇸 United States
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@89.110.89.53:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=rumicro323.grizpliz.am&pbk=zlx-LzkgpA_zdY3qv0sRJz8AaXc2aso1dFbUb_lSQFI&sid=88d1af2ba1bb9674&fp=firefox#🇳🇱 Netherlands
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@176.123.165.226:443?flow=xtls-rprx-vision&security=reality&sni=sbmicro483.alexdjane.am&fp=qq&pbk=1vBP8HprR4gjb_MbI0YTK9lRYMYq5-v7vVV0t2w1oTE&sid=5f76d26270fc313f#🇳🇱 Netherlands
+# source:igareck updated:2026-12-15T23:02:47Z count:2
+vless://e4cadc49-d18e-4fb7-847f-700d79faf27e@ec51edt.de12.velloran.shop:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ec51edt.de12.velloran.shop&fp=firefox&pbk=_T0JshWKPS3ZunlofKC64Vi_QkdN5tvq00q_rFhxAXM&sid=ffc29a8801083c28#🇩🇪 Germany
+vless://86b61e5b-fc55-45cc-841f-3fc63797e0e7@r2bs.waterof.shop:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=it.waterof.shop&pbk=HWrccq4xfZNnkdwL3C1aIh_zBxa2gT7IrfcNaqZZBRo&sid=aa87508adcd5eff5&fp=safari&spx=/#UNKNOWN
 # source:aviamastersgh updated:2026-12-15T01:01:54Z count:1
 vless://eb49d7c0-b97f-470a-86eb-323587467980@se2.h1cloud.net:25197?security=reality&encryption=none&pbk=-QaVWObsnxBPIZ1FGPjg1dytH4SX1mmN9u3zfNTvcAI&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn-se.floweb.club&sid=0e42f92eaceaebd1#🇸🇪 Sweden
 # source:AetrisVPN_white updated:2026-12-15T18:46:01Z count:1
