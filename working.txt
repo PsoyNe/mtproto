@@ -31,9 +31,8 @@ vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@d2l5x8n8kpppv.cloudfront.net:443?&s
 vless://2647a7d7-a909-44b4-a670-684620df1c3a@d3o03cukaajh88.cloudfront.net:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=d3o03cukaajh88.cloudfront.net&type=ws&headerType=none&host=d3o03cukaajh88.cloudfront.net&path=%2F#🇨🇦 Canada
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
-# source:igareck updated:2026-12-15T23:02:47Z count:2
-vless://e4cadc49-d18e-4fb7-847f-700d79faf27e@ec51edt.de12.velloran.shop:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ec51edt.de12.velloran.shop&fp=firefox&pbk=_T0JshWKPS3ZunlofKC64Vi_QkdN5tvq00q_rFhxAXM&sid=ffc29a8801083c28#🇩🇪 Germany
-vless://86b61e5b-fc55-45cc-841f-3fc63797e0e7@r2bs.waterof.shop:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=it.waterof.shop&pbk=HWrccq4xfZNnkdwL3C1aIh_zBxa2gT7IrfcNaqZZBRo&sid=aa87508adcd5eff5&fp=safari&spx=/#UNKNOWN
+# source:igareck updated:2026-12-16T03:21:02Z count:1
+vless://2603fb6b-228a-4a8d-8c0b-3d53cdc5e4e3@steppe.gaznw.my:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=steppe.gaznw.my&pbk=oKG1EhkfIvBM6xLEk7ck51ZbjvUKDR22RNjTJR_7sTU&sid=46da9a2868751b85&fp=qq#🇰🇿 Kazakhstan
 # source:aviamastersgh updated:2026-12-15T01:01:54Z count:1
 vless://eb49d7c0-b97f-470a-86eb-323587467980@se2.h1cloud.net:25197?security=reality&encryption=none&pbk=-QaVWObsnxBPIZ1FGPjg1dytH4SX1mmN9u3zfNTvcAI&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn-se.floweb.club&sid=0e42f92eaceaebd1#🇸🇪 Sweden
 # source:AetrisVPN_white updated:2026-12-15T23:06:29Z count:1
