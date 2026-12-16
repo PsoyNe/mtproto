@@ -33,10 +33,10 @@ vless://82184549-5d03-4c86-bdac-e55a6c74bd12@185.86.147.241:443?encryption=none&
 vless://cf2bc205-93c8-4243-bbdb-a6509e9ff9a1@e3lobcdp.edgecdn.pro:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=1e1147c9036e4cbd9894dd6f08fd9574.l7.invalid&pbk=D5O4nlmn8d3r2okzJyMjbxeXzsKTrVSuaCEs-Q8e3j0&sid=4d3068f7578dd33d&fp=chrome&spx=/#🇳🇱 Netherlands
 # source:aviamastersgh updated:2026-12-16T12:04:39Z count:1
 vless://b341c4f6-d1e1-498c-a814-92d739c80bd2@50.7.176.65:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&security=reality&sni=smart2.khinikadze.com&type=tcp#🇳🇱 Netherlands
-# source:AetrisVPN_white updated:2026-12-16T16:26:55Z count:3
-vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?security=tls&flow=xtls-rprx-vision&fp=chrome&sni=24c-48cf-8-de-d.vitaminp.ir&type=tcp&headerType=none&host=24c-48cf-8-de-d.vitaminp.ir&path=%2F#🇩🇪 Germany
+# source:AetrisVPN_white updated:2026-12-16T20:50:29Z count:3
 vless://cd4d6821-8096-4f63-b853-9e587d72dadc@05e8cdt.us17.tidalnest.shop:443?type=tcp&security=reality&sni=05e8cdt.us17.tidalnest.shop&fp=firefox&pbk=tuLBt4v2Pt7rkiijfn6gDpOuAdtahtG6RaF3zqYtZzk&sid=3dcc6404ece5a71c&spx=%2F&encryption=none#🇺🇸 United States
 vless://cd4d6821-8096-4f63-b853-9e587d72dadc@79.182.72.72:443?security=reality&sni=05e8cdt.us17.tidalnest.shop&fp=firefox&pbk=tuLBt4v2Pt7rkiijfn6gDpOuAdtahtG6RaF3zqYtZzk&sid=3dcc6404ece5a71c#🇺🇸 United States
+vless://804a5943-d73a-4961-aebc-aa73c8d6515c@cli3072.de2-vk6.wcloud.su:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cli3072.de2-vk6.wcloud.su&pbk=RXn2mvWcf_6_y5GxIzNR0_GEijmoSMrTpRnRc0wQEgM&sid=734d92a030bf91f9&fp=firefox#UNKNOWN
 # source:AetrisVPN_global updated:2026-12-16T16:29:37Z count:2
 vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@3642abt.pl4.fernpath.top:443?type=raw&security=reality&fp=firefox&pbk=oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo&sid=1fd40b10222db7e5&sni=3642abt.pl4.fernpath.top#🇵🇱 Poland
 vless://05295050-c3de-46a0-a563-96314ac6f5e8@f96eb7fd66d4.salzivo.ir:5531?pbk=2OuZJuGEcFH3briNXZhKUPmvyDbq86JHdGRi5s-vEwg&sid=67d105061597d8aa&fp=chrome&security=reality&sni=www.hetzner.com#🇳🇱 Netherlands
