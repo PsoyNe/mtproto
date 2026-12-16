@@ -1,9 +1,9 @@
-# source:SoliSpirit updated:2026-12-15T23:26:25Z count:5
+# source:SoliSpirit updated:2026-12-16T03:43:45Z count:5
 vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@smart2.khinikadze.com:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&security=reality&sni=smart2.khinikadze.com&type=tcp#🇳🇱 Netherlands
-vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@71b840t.de40.hopnode.icu:443?type=raw&security=reality&fp=chrome&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de40.hopnode.icu#🇩🇪 Germany
+vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@50.7.176.65:443?security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&sni=smart2.khinikadze.com&encryption=none&type=tcp#🇳🇱 Netherlands
+vless://b341c4f6-d1e1-498c-a814-92d739c80bd2@50.7.176.65:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&security=reality&sni=smart2.khinikadze.com&type=tcp#🇳🇱 Netherlands
 vless://b341c4f6-d1e1-498c-a814-92d739c80bd2@smart2.khinikadze.com:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=qq&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&sni=smart2.khinikadze.com#🇳🇱 Netherlands
 vless://b341c4f6-d1e1-498c-a814-92d739c80bd2@smart2.khinikadze.com:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&sni=smart2.khinikadze.com#🇳🇱 Netherlands
-vless://b341c4f6-d1e1-498c-a814-92d739c80bd2@50.7.176.65:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&security=reality&sni=smart2.khinikadze.com&type=tcp#🇳🇱 Netherlands
 # source:wiki updated:2026-12-16T02:48:30Z count:21
 vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@187.55.160.194:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=vxztvdgem3.cdn.cachefleet.com&pbk=L4Yq2eN8ligV4Kmfr5VuSXyrhQREYQ7MeVJ0dHzOr2s&sid=90115e113971bac0&fp=firefox&type=tcp#🇳🇱 Netherlands
 vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@smart2.khinikadze.com:443?security=reality&type=tcp&packetEncoding=xudp&sni=smart2.khinikadze.com&fp=qq&flow=xtls-rprx-vision&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8#🇳🇱 Netherlands
