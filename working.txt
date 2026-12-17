@@ -41,8 +41,8 @@ vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=realit
 # source:igareck updated:2026-12-17T09:48:10Z count:2
 vless://224c8060-a8ad-47f2-8769-ac77cb2e47cc@189.74.106.201:443?flow=xtls-rprx-vision&security=reality&sni=api.kieselgarten.top&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#🇩🇪 Germany
 vless://878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed@83.171.241.219:37390?encryption=none&type=tcp&security=reality&sni=cb24b5t.tr1.corvelin.icu&pbk=6JMUTOtmI1vVX2sIwgV69XD0VEmThpq4dwLIV8hiIwc&sid=30a905363df2de33&fp=firefox&spx=/#🇹🇷 Turkey
-# source:aviamastersgh updated:2026-12-17T05:29:45Z count:1
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@202.50.253.106:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#🇮🇹 Italy
+# source:aviamastersgh updated:2026-12-17T14:20:05Z count:1
+vless://1cb82b51-4949-4f59-93b7-d51052454c9a@4263735de24626gem.garluma.ir:3391?fp=chrome&headerType=none&security=reality&alpn=h2&type=tcp&sid=9791feaccc1ca4d8&encryption=none&pbk=UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&spx=/&sni=www.hetzner.com#🇩🇪 Germany
 # source:AetrisVPN_white updated:2026-12-17T09:51:13Z count:3
 vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@185.151.243.231:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=nemicro786.digritallol.com&pbk=VyBPZmHteHIi7ri9nV1BwnoHuk0c30iF3H9vFwWQZWc&fp=edge#🇳🇱 Netherlands
 vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@188.68.216.169:443?type=raw&security=reality&flow=xtls-rprx-vision&sni=neplay785.digritallol.com&fp=edge&pbk=DbATRB_HP-kmsn3wpi_L8hpwhFA0fW8Ukn2utIwY0w8#🇳🇱 Netherlands
