@@ -24,8 +24,10 @@ vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=realit
 vless://42d73cb9-aba1-480c-b2e0-240d99f30915@90.156.218.248:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=prints.saimaaframes.org&pbk=D967HV2b-oug_wu-wsa86AWRGjHKYsoFIUADwdNqQkk&sid=06ed416aa320c622&fp=edge#UNKNOWN
 vless://42d73cb9-aba1-480c-b2e0-240d99f30915@185.86.144.239:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=media.saimaaframes.org&pbk=D967HV2b-oug_wu-wsa86AWRGjHKYsoFIUADwdNqQkk&sid=06ed416aa320c622&fp=edge#🇫🇮 Finland
 vless://42d73cb9-aba1-480c-b2e0-240d99f30915@90.156.218.248:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=prints.saimaaframes.org&pbk=D967HV2b-oug_wu-wsa86AWRGjHKYsoFIUADwdNqQkk&sid=06ed416aa320c622&fp=firefox#🇫🇮 Finland
-# source:aviamastersgh updated:2026-12-17T18:49:21Z count:1
-vless://1cb82b51-4949-4f59-93b7-d51052454c9a@4263735de24626gem.garluma.ir:3391?fp=chrome&headerType=none&security=reality&alpn=h2&type=tcp&sid=9791feaccc1ca4d8&encryption=none&pbk=UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&spx=/&sni=www.hetzner.com#🇩🇪 Germany
+# source:aviamastersgh updated:2026-12-17T23:19:23Z count:3
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.208.178.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#🇩🇪 Germany
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.208.178.7:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇩🇪 Germany
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.25:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🇺🇸 United States
 # source:AetrisVPN_white updated:2026-12-17T14:20:42Z count:2
 vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@188.68.216.169:443?type=raw&security=reality&flow=xtls-rprx-vision&sni=neplay785.digritallol.com&fp=edge&pbk=DbATRB_HP-kmsn3wpi_L8hpwhFA0fW8Ukn2utIwY0w8#🇳🇱 Netherlands
 vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@185.151.243.231:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=nemicro786.digritallol.com&pbk=VyBPZmHteHIi7ri9nV1BwnoHuk0c30iF3H9vFwWQZWc&fp=edge#🇳🇱 Netherlands
