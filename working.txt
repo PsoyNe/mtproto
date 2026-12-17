@@ -28,9 +28,8 @@ vless://42d73cb9-aba1-480c-b2e0-240d99f30915@90.156.218.248:443?type=tcp&securit
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.208.178.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#🇩🇪 Germany
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.208.178.7:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇩🇪 Germany
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.25:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🇺🇸 United States
-# source:AetrisVPN_white updated:2026-12-17T14:20:42Z count:2
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@188.68.216.169:443?type=raw&security=reality&flow=xtls-rprx-vision&sni=neplay785.digritallol.com&fp=edge&pbk=DbATRB_HP-kmsn3wpi_L8hpwhFA0fW8Ukn2utIwY0w8#🇳🇱 Netherlands
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@185.151.243.231:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=nemicro786.digritallol.com&pbk=VyBPZmHteHIi7ri9nV1BwnoHuk0c30iF3H9vFwWQZWc&fp=edge#🇳🇱 Netherlands
+# source:AetrisVPN_white updated:2026-12-17T23:20:08Z count:1
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.208.178.7:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇩🇪 Germany
 # source:AetrisVPN_global updated:2026-12-17T18:52:38Z count:3
 vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?security=tls&alpn=h2%2Chttp%2F1.1&fp=ios&type=raw&flow=xtls-rprx-vision&sni=24c-48cf-8-de-d.vitaminp.ir#🇩🇪 Germany
 vless://cd4d6821-8096-4f63-b853-9e587d72dadc@c13106t.de1.safetunn.shop:443?type=raw&security=reality&fp=firefox&pbk=x38D4D6Zy5NGwrhVbv-awbv5-axt_AXcR02vnrFbvgc&sid=211d577f57ace234&sni=c13106t.de1.safetunn.shop#UNKNOWN
