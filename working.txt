@@ -44,8 +44,8 @@ vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=realit
 # source:igareck updated:2026-12-16T12:02:04Z count:2
 vless://82184549-5d03-4c86-bdac-e55a6c74bd12@185.86.147.241:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cindercore.dev&pbk=1V__35VyFTXeyxkk0_IyLXJxDPv7KeRs44Nr1_SLZ18&sid=59eee550a1014198&fp=firefox&spx=/#🇳🇱 Netherlands
 vless://cf2bc205-93c8-4243-bbdb-a6509e9ff9a1@e3lobcdp.edgecdn.pro:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=1e1147c9036e4cbd9894dd6f08fd9574.l7.invalid&pbk=D5O4nlmn8d3r2okzJyMjbxeXzsKTrVSuaCEs-Q8e3j0&sid=4d3068f7578dd33d&fp=chrome&spx=/#🇳🇱 Netherlands
-# source:aviamastersgh updated:2026-12-16T12:04:39Z count:1
-vless://b341c4f6-d1e1-498c-a814-92d739c80bd2@50.7.176.65:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&security=reality&sni=smart2.khinikadze.com&type=tcp#🇳🇱 Netherlands
+# source:aviamastersgh updated:2026-12-17T01:09:14Z count:1
+vless://05295050-c3de-46a0-a563-96314ac6f5e8@f96eb7fd66d4.salzivo.ir:5531?security=reality&encryption=none&pbk=2OuZJuGEcFH3briNXZhKUPmvyDbq86JHdGRi5s-vEwg&headerType=&fp=chrome&type=tcp&sni=www.hetzner.com&sid=67d105061597d8aa#🇳🇱 Netherlands
 # source:AetrisVPN_white updated:2026-12-16T20:50:29Z count:3
 vless://cd4d6821-8096-4f63-b853-9e587d72dadc@05e8cdt.us17.tidalnest.shop:443?type=tcp&security=reality&sni=05e8cdt.us17.tidalnest.shop&fp=firefox&pbk=tuLBt4v2Pt7rkiijfn6gDpOuAdtahtG6RaF3zqYtZzk&sid=3dcc6404ece5a71c&spx=%2F&encryption=none#🇺🇸 United States
 vless://cd4d6821-8096-4f63-b853-9e587d72dadc@79.182.72.72:443?security=reality&sni=05e8cdt.us17.tidalnest.shop&fp=firefox&pbk=tuLBt4v2Pt7rkiijfn6gDpOuAdtahtG6RaF3zqYtZzk&sid=3dcc6404ece5a71c#🇺🇸 United States
