@@ -48,10 +48,10 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.208.178.7:52014/?type=tcp&encry
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.25:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🇺🇸 United States
 # source:AetrisVPN_white updated:2026-12-18T18:43:09Z count:1
 vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&headerType=none&fp=ios&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=24c-48cf-8-de-d.vitaminp.ir#🇩🇪 Germany
-# source:AetrisVPN_global updated:2026-12-18T18:45:14Z count:3
-vless://cd4d6821-8096-4f63-b853-9e587d72dadc@c13106t.de1.safetunn.shop:443?type=tcp&security=reality&fp=firefox&pbk=x38D4D6Zy5NGwrhVbv-awbv5-axt_AXcR02vnrFbvgc&sid=211d577f57ace234&sni=c13106t.de1.safetunn.shop#UNKNOWN
-vless://d8a478d7-f1a3-49eb-b1a4-9c9e35c55e2b@46hk9n71.easyiran.org:8443?security=tls&alpn=h2%2Chttp%2F1.1%2Ch3&host=46hk9n71.easyiran.org&fp=chrome&type=ws&sni=46hk9n71.easyiran.org#🇺🇸 United States
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@93.177.115.70:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=raw&host=cloudflare.com&path=%2F#🇪🇸 Spain
+# source:AetrisVPN_global updated:2026-12-18T23:43:56Z count:3
+vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=ios&sni=24c-48cf-8-de-d.vitaminp.ir#UNKNOWN
+vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@195.2.85.105:3746?type=raw&security=reality&flow=xtls-rprx-vision&fp=edge&pbk=tEU95hN5fvUkDEsKftRWPLfPzK7S-czcVCop4rXcEV8&sid=ac41111075a551c2&sni=e2.vertexcdn.top#🇳🇱 Netherlands
+vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@194.135.23.156:3746?type=raw&security=reality&flow=xtls-rprx-vision&fp=edge&pbk=B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig&sid=fc8ad4c8bcdf2be7&sni=e4.vertexcdn.top#🇳🇱 Netherlands
 # source:FLAT447_black updated:2026-12-18T13:47:21Z count:6
 vless://58e316f8-853b-4db7-9915-b774cc5c5e75@5.8.93.203:443?type=xhttp&security=reality&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=game.worldoftanks.com&host=game.worldoftanks.com&mode=auto#🇺🇸 United States
 vless://c1f13264-e96a-4e20-b134-daabb04c9481@5.8.93.203:443?type=xhttp&security=reality&fp=firefox&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=www.worldoftanks.eu&host=www.worldoftanks.eu&mode=auto#🇺🇸 United States
