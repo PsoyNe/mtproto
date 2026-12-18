@@ -43,8 +43,8 @@ vless://42d73cb9-aba1-480c-b2e0-240d99f30915@90.156.218.248:443?type=tcp&securit
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.208.178.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#🇩🇪 Germany
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.208.178.7:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇩🇪 Germany
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.25:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🇺🇸 United States
-# source:AetrisVPN_white updated:2026-12-18T03:48:06Z count:1
-vless://35b16659-6eea-4fd8-85ff-2a419ee275f4@finland-8193797213.banovano.space:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=finland-8193797213.banovano.space&pbk=bTGehPzQjr5iMGibD0tgKOCryrAGjzNeoSX0V4uKsFY&sid=f71b2e9cfcec00eb&fp=firefox&spx=/#🇫🇮 Finland
+# source:AetrisVPN_white updated:2026-12-18T08:45:41Z count:1
+vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.77:443?encryption=none&security=reality&sni=4d4f0et.ee5.tidalnest.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&type=tcp#🇪🇪 Estonia
 # source:AetrisVPN_global updated:2026-12-18T03:50:43Z count:16
 vless://b316d5e1-e72d-40a3-b76f-ed20ad6bdc1b@rusnano-edge.top:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.kieselgarten.top#🇩🇪 Germany
 vless://b0be9e0e-6222-4fc1-9f45-bd8ab7b5d8ce@107.181.155.182:2093?encryption=mlkem768x25519plus.native.0rtt.7fHjOZK828oIhL1LsX53GPGiDVV6aWkDsyBFLil6QhA&security=reality&sni=speed.cloudflare.com&fp=firefox&pbk=MReUy6En4SVITy59vCH7hi5YpnEptMVSCZrheBzeyCY&sid=cfc194e774eea858#🇹🇷 Turkey
