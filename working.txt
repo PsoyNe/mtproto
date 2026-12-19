@@ -22,8 +22,13 @@ vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@d2l5x8n8kpppv.cloudfront.net:443?&s
 vless://2647a7d7-a909-44b4-a670-684620df1c3a@d3o03cukaajh88.cloudfront.net:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=d3o03cukaajh88.cloudfront.net&type=ws&headerType=none&host=d3o03cukaajh88.cloudfront.net&path=%2F#🇨🇦 Canada
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
-# source:igareck updated:2026-12-19T14:29:00Z count:1
-vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.109.108.159:443?flow=xtls-rprx-vision&security=reality&sni=by2.nfnpx.online&pbk=1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8&sid=105c8ced5e3ffd65&fp=chrome#🇵🇱 Poland
+# source:igareck updated:2026-12-19T19:27:14Z count:6
+vless://6b5e3bd2-a92f-42db-a4dd-0a7c7c930cba@185.4.67.82:8445?flow=xtls-rprx-vision&security=reality&sni=www.samsung.com&pbk=-s2SHiKfXMJRYizNuu8URrx6MgyoQtBJ0QAj33qMog0&sid=f04c762307c0ba04&fp=ios#UNKNOWN
+vless://080df59d-ad6f-4379-b7c5-426ae88621a4@136.234.21.167:21430/?type=tcp&encryption=none&flow=&sni=6ff5f9t.fi7.lindqvist.icu&security=reality&pbk=22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ&sid=057e3af4c6596d4b&fp=safari#🇫🇮 Finland
+vless://6b5e3bd2-a92f-42db-a4dd-0a7c7c930cba@185.4.67.82:8445?flow=xtls-rprx-vision&security=reality&sni=www.samsung.com&pbk=-s2SHiKfXMJRYizNuu8URrx6MgyoQtBJ0QAj33qMog0&sid=f04c762307c0ba04&fp=firefox#UNKNOWN
+vless://080df59d-ad6f-4379-b7c5-426ae88621a4@136.234.21.167:21430/?type=tcp&encryption=none&flow=&sni=6ff5f9t.fi7.lindqvist.icu&security=reality&pbk=22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ&sid=057e3af4c6596d4b&fp=ios#🇫🇮 Finland
+vless://6b5e3bd2-a92f-42db-a4dd-0a7c7c930cba@185.4.67.82:8445?flow=xtls-rprx-vision&security=reality&sni=www.samsung.com&pbk=-s2SHiKfXMJRYizNuu8URrx6MgyoQtBJ0QAj33qMog0&sid=f04c762307c0ba04&fp=edge#🇵🇱 Poland
+vless://080df59d-ad6f-4379-b7c5-426ae88621a4@136.234.21.167:21430/?type=tcp&encryption=none&flow=&sni=6ff5f9t.fi7.lindqvist.icu&security=reality&pbk=22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ&sid=057e3af4c6596d4b&fp=firefox#UNKNOWN
 # source:aviamastersgh updated:2026-12-19T14:31:19Z count:1
 vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@ww.fervian.ir:443?security=reality&encryption=none&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=261c#🇩🇪 Germany
 # source:AetrisVPN_white updated:2026-12-18T18:43:09Z count:1
