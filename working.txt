@@ -48,12 +48,10 @@ vless://e75aa25b-774c-4631-80a1-7fa08a3ff95e@89.19.221.63:443?flow=xtls-rprx-vis
 vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@ww.fervian.ir:443?security=reality&encryption=none&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=261c#🇩🇪 Germany
 # source:AetrisVPN_white updated:2026-12-18T18:43:09Z count:1
 vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&headerType=none&fp=ios&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=24c-48cf-8-de-d.vitaminp.ir#🇩🇪 Germany
-# source:AetrisVPN_global updated:2026-12-19T04:40:11Z count:5
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@93.177.115.52:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=raw&host=cloudflare.com&path=%2F#🇪🇸 Spain
+# source:AetrisVPN_global updated:2026-12-19T09:37:10Z count:3
+vless://bc91db10-1fa1-4af2-8210-19f289214eb1@5.35.44.167:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&sid=76fcb5564b425e62&sni=nl6.nfnpx.online#UNKNOWN
 vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=ios&sni=24c-48cf-8-de-d.vitaminp.ir#UNKNOWN
-vless://e839e9ec-3c06-5c17-80da-778be5299867@2f32c9x.es17.hollins.pics:443?type=raw&security=reality&fp=firefox&pbk=m5xk3pC0vlxSZfdyYEVcDOcgefZEVXXOhygkRFiB1G8&sid=be038a1c29427792&sni=2f32c9x.es17.hollins.pics#🇪🇸 Spain
-vless://55bd4521-3f45-4749-9855-6f37d0140984@33999at.de22.hopnode.icu:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&sni=33999at.de22.hopnode.icu#🇩🇪 Germany
-vless://9c9465c1-8795-4635-b8cd-33a5fd9b60c8@176.65.151.208:8880?security=reality&sni=www.microsoft.com&fp=chrome&pbk=Uqs9W1_WorAPlf9CH7VjDVeL_4DMgPsG-92-sCBsRSg#🇳🇱 Netherlands
+vless://55bd4521-3f45-4749-9855-6f37d0140984@33999at.de22.hopnode.icu:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&sni=33999at.de22.hopnode.icu#UNKNOWN
 # source:FLAT447_black updated:2026-12-18T13:47:21Z count:6
 vless://58e316f8-853b-4db7-9915-b774cc5c5e75@5.8.93.203:443?type=xhttp&security=reality&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=game.worldoftanks.com&host=game.worldoftanks.com&mode=auto#🇺🇸 United States
 vless://c1f13264-e96a-4e20-b134-daabb04c9481@5.8.93.203:443?type=xhttp&security=reality&fp=firefox&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=www.worldoftanks.eu&host=www.worldoftanks.eu&mode=auto#🇺🇸 United States
