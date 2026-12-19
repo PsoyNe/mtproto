@@ -42,10 +42,8 @@ vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.109.108.159:443?flow=xtls-rprx-
 vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@ww.fervian.ir:443?security=reality&encryption=none&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=261c#🇩🇪 Germany
 # source:AetrisVPN_white updated:2026-12-18T18:43:09Z count:1
 vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&headerType=none&fp=ios&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=24c-48cf-8-de-d.vitaminp.ir#🇩🇪 Germany
-# source:AetrisVPN_global updated:2026-12-19T09:37:10Z count:3
-vless://bc91db10-1fa1-4af2-8210-19f289214eb1@5.35.44.167:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&sid=76fcb5564b425e62&sni=nl6.nfnpx.online#UNKNOWN
-vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=ios&sni=24c-48cf-8-de-d.vitaminp.ir#UNKNOWN
-vless://55bd4521-3f45-4749-9855-6f37d0140984@33999at.de22.hopnode.icu:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&sni=33999at.de22.hopnode.icu#UNKNOWN
+# source:AetrisVPN_global updated:2026-12-19T14:33:41Z count:1
+vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.63:443?flow=xtls-rprx-vision&security=reality&sni=33999at.de22.hopnode.icu&fp=firefox&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769#UNKNOWN
 # source:FLAT447_black updated:2026-12-18T13:47:21Z count:6
 vless://58e316f8-853b-4db7-9915-b774cc5c5e75@5.8.93.203:443?type=xhttp&security=reality&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=game.worldoftanks.com&host=game.worldoftanks.com&mode=auto#🇺🇸 United States
 vless://c1f13264-e96a-4e20-b134-daabb04c9481@5.8.93.203:443?type=xhttp&security=reality&fp=firefox&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=www.worldoftanks.eu&host=www.worldoftanks.eu&mode=auto#🇺🇸 United States
