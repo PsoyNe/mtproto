@@ -36,22 +36,8 @@ vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@d2l5x8n8kpppv.cloudfront.net:443?&s
 vless://2647a7d7-a909-44b4-a670-684620df1c3a@d3o03cukaajh88.cloudfront.net:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=d3o03cukaajh88.cloudfront.net&type=ws&headerType=none&host=d3o03cukaajh88.cloudfront.net&path=%2F#🇨🇦 Canada
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
-# source:igareck updated:2026-12-18T23:39:14Z count:15
-vless://dc571cee-1dc3-48ba-8290-6a726bbdd4e1@81.94.159.238:443?flow=xtls-rprx-vision&security=reality&sni=www.avtoservisvolga.ru&pbk=VOX_ZIkSU2ZJncFuhMEOn91lb8tvNCGqoTzG7gxaCmk&sid=5e231ee4878b904c&fp=edge#🇷🇺 Russia
-vless://dc571cee-1dc3-48ba-8290-6a726bbdd4e1@81.94.159.238:443?flow=xtls-rprx-vision&security=reality&sni=www.avtoservisvolga.ru&pbk=VOX_ZIkSU2ZJncFuhMEOn91lb8tvNCGqoTzG7gxaCmk&sid=5e231ee4878b904c&fp=safari#🇷🇺 Russia
-vless://dc571cee-1dc3-48ba-8290-6a726bbdd4e1@81.94.159.238:443?flow=xtls-rprx-vision&security=reality&sni=www.avtoservisvolga.ru&pbk=VOX_ZIkSU2ZJncFuhMEOn91lb8tvNCGqoTzG7gxaCmk&sid=5e231ee4878b904c&fp=firefox#🇷🇺 Russia
-vless://b369a98b-8456-0001-a580-e2665579b0ae@89.19.221.61:443?flow=xtls-rprx-vision&security=reality&sni=cdn.ru4.video-hub.cloud&pbk=wy2tr5fzhmzQ77x_mA7dF8OIm-jXSAZKyPaDC4TkdF0&sid=715f&fp=ios#🇳🇱 Netherlands
-vless://b369a98b-8456-0001-a580-e2665579b0ae@89.19.221.61:443?flow=xtls-rprx-vision&security=reality&sni=cdn.ru4.video-hub.cloud&pbk=wy2tr5fzhmzQ77x_mA7dF8OIm-jXSAZKyPaDC4TkdF0&sid=715f&fp=firefox#🇳🇱 Netherlands
-vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@195.2.85.105:3746?type=tcp&security=reality&sni=e2.vertexcdn.top&pbk=tEU95hN5fvUkDEsKftRWPLfPzK7S-czcVCop4rXcEV8&sid=ac41111075a551c2&flow=xtls-rprx-vision&fp=safari#🇳🇱 Netherlands
-vless://b369a98b-8456-0001-a580-e2665579b0ae@89.19.221.61:443?flow=xtls-rprx-vision&security=reality&sni=cdn.ru4.video-hub.cloud&pbk=wy2tr5fzhmzQ77x_mA7dF8OIm-jXSAZKyPaDC4TkdF0&sid=715f&fp=safari#🇳🇱 Netherlands
-vless://b369a98b-8456-0001-a580-e2665579b0ae@89.19.221.61:443?flow=xtls-rprx-vision&security=reality&sni=cdn.ru4.video-hub.cloud&pbk=wy2tr5fzhmzQ77x_mA7dF8OIm-jXSAZKyPaDC4TkdF0&sid=715f&fp=chrome#🇳🇱 Netherlands
-vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@195.2.85.105:3746?type=tcp&security=reality&sni=e2.vertexcdn.top&pbk=tEU95hN5fvUkDEsKftRWPLfPzK7S-czcVCop4rXcEV8&sid=ac41111075a551c2&flow=xtls-rprx-vision&fp=chrome#🇳🇱 Netherlands
-vless://e75aa25b-774c-4631-80a1-7fa08a3ff95e@89.19.221.63:443?flow=xtls-rprx-vision&security=reality&sni=kz.tsukicloud.com&pbk=JCRDQwPABZcAXkCVRKG1KmXR_RccMXu-uEHzMs2_fAA&sid=3546d6dbe98ad15d&fp=safari#🇰🇿 Kazakhstan
-vless://86e9dfe0-4518-4609-822f-c618e6aedb68@185.231.247.184:443?flow=xtls-rprx-vision&security=reality&sni=cloud.haizlab.ru&pbk=RSAoKf87wiOHUdbgSR84HfzpD1kmZyvOg5dVg0ozBzU&sid=d774703ebee04d5f&fp=safari#UNKNOWN
-vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@195.2.85.105:3746?type=tcp&security=reality&sni=e2.vertexcdn.top&pbk=tEU95hN5fvUkDEsKftRWPLfPzK7S-czcVCop4rXcEV8&sid=ac41111075a551c2&flow=xtls-rprx-vision&fp=firefox#🇳🇱 Netherlands
-vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@195.2.85.105:3746?type=tcp&security=reality&sni=e2.vertexcdn.top&pbk=tEU95hN5fvUkDEsKftRWPLfPzK7S-czcVCop4rXcEV8&sid=ac41111075a551c2&flow=xtls-rprx-vision&fp=edge#🇳🇱 Netherlands
-vless://e75aa25b-774c-4631-80a1-7fa08a3ff95e@89.19.221.63:443?flow=xtls-rprx-vision&security=reality&sni=kz.tsukicloud.com&pbk=JCRDQwPABZcAXkCVRKG1KmXR_RccMXu-uEHzMs2_fAA&sid=3546d6dbe98ad15d&fp=ios#🇰🇿 Kazakhstan
-vless://e75aa25b-774c-4631-80a1-7fa08a3ff95e@89.19.221.63:443?flow=xtls-rprx-vision&security=reality&sni=kz.tsukicloud.com&pbk=JCRDQwPABZcAXkCVRKG1KmXR_RccMXu-uEHzMs2_fAA&sid=3546d6dbe98ad15d&fp=chrome#🇰🇿 Kazakhstan
+# source:igareck updated:2026-12-19T14:29:00Z count:1
+vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.109.108.159:443?flow=xtls-rprx-vision&security=reality&sni=by2.nfnpx.online&pbk=1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8&sid=105c8ced5e3ffd65&fp=chrome#🇵🇱 Poland
 # source:aviamastersgh updated:2026-12-19T09:34:22Z count:1
 vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@ww.fervian.ir:443?security=reality&encryption=none&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=261c#🇩🇪 Germany
 # source:AetrisVPN_white updated:2026-12-18T18:43:09Z count:1
