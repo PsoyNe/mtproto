@@ -50,8 +50,8 @@ vless://2fd63417-41cd-49a4-837f-19b897ac218f@136.234.21.162:22981?type=tcp&secur
 # source:aviamastersgh updated:2026-12-20T00:24:47Z count:2
 vless://75689fde-9424-4005-aece-5718bb202b8a@lfk45ky1.zibayeman.com:8443?path=/&security=tls&encryption=none&insecure=0&host=lfk45ky1.zibayeman.com&fp=chrome&type=ws&allowInsecure=0&sni=lfk45ky1.zibayeman.com#🇨🇦 Canada
 vless://251512ff-864f-5f97-a812-cf5a90cdc6c5@694331t.pl9.pellwick.top:443?type=tcp&security=reality&fp=chrome&pbk=C90opmMUMenRE7ZCwZag-c8VqbW-hC7F1WToxWsBins&sid=4bda0c0b9e54b8ee&sni=694331t.pl9.pellwick.top#🇵🇱 Poland
-# source:AetrisVPN_white updated:2026-12-20T00:25:37Z count:1
-vless://547b0dfa-58f8-4e5a-b87a-bf41d5be4672@212.46.33.88:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo&sid=9c2378562188c3cb&sni=slowkd.sadiepinki.com#🇳🇱 Netherlands
+# source:AetrisVPN_white updated:2026-12-20T05:20:11Z count:1
+vless://e7d39bf9-f54a-4105-a5c1-739d67b63362@45.141.202.245:443?flow=xtls-rprx-vision&security=reality&sni=ap.appstop.link&fp=firefox&pbk=Xu2v9eYh-0BNBfI-BlcamRxbQEmu6jvFvX3uDfBVgkA&sid=c9781a9df572e036#🇳🇱 Netherlands
 # source:AetrisVPN_global updated:2026-12-20T00:27:11Z count:6
 vless://ec78e6c2-b8ad-472e-98eb-de60fb503978@155.212.130.148:443?flow=xtls-rprx-vision&security=reality&sni=astro.warsa.site&fp=firefox&pbk=Lpn6fjV3n3eAPw4hHHg4YQ3d01E0L2AyxYqs8KffTWw&sid=3011d33ca32fbe1b#🇫🇷 France
 vless://080df59d-ad6f-4379-b7c5-426ae88621a4@de874at.fi10.garnetvale.icu:443?type=raw&security=reality&fp=firefox&pbk=SrIFOiD89r2A54X1fu9gbA9aJOJ8Wtts9y9J-jdHJGA&sid=9951a8d90dff94b0&sni=de874at.fi10.garnetvale.icu#🇫🇮 Finland
