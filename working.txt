@@ -1,6 +1,6 @@
-# source:SoliSpirit updated:2026-12-21T06:26:35Z count:2
-vless://04bceda2-98aa-4de4-bdf5-868773e552bb@151.145.192.109:443?security=reality&encryption=none&pbk=W1F26bsbRDoMViVwcUoQ367J2B10WQbCMQgpgQaWeBo&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit70.eclipsecore.is&sid=d8f87a4176290377#🇭🇷 Croatia
-vless://04bceda2-98aa-4de4-bdf5-868773e552bb@151.145.192.109:443?security=reality&encryption=none&pbk=W1F26bsbRDoMViVwcUoQ367J2B10WQbCMQgpgQaWeBo&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit70.eclipsecore.is&sid=d8f87a4176290377#🇭🇷 Croatia
+# source:SoliSpirit updated:2026-12-21T11:25:23Z count:2
+vless://16eeb33f-625c-4ab5-9992-cfb8d741dda6@sub.darvaze-mamad.ir:30528?encryption=none&fp=chrome&pbk=A6zpF8TiAA88ctrWd8m3U00FQSVUbhIWrg9Wb_Fo3F8&security=reality&sid=50a6161aaac02ea1&sni=www.microsoft.com&spx=/95530132314a125&type=tcp#UNKNOWN
+vless://fa84ac51-da15-41d3-846f-7a89b92332e9@UNKNOWN.SUBNEXUS.TOP:443?security=reality&alpn=http/1.1&encryption=none&pbk=YmHjZINwVCcN7d_OmNrppS_zK3s_VF25XwcEml-z6Fs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.yahoo.com&sid=6a8b59d74c19a6bf#UNKNOWN
 # source:wiki updated:2026-12-21T10:27:43Z count:13
 vless://0a66dfee-7f0c-4a19-b2de-ba632facc32e@de.jichang.pp.ua:26261?flow=xtls-rprx-vision&fp=chrome&pbk=w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg&security=reality&sni=www.cloudflare.com&type=tcp#🇩🇪 Germany
 vless://fde98723-3d8f-49f7-a6da-2b78e6b968f2@13a9c6t.de3.brisbyne.shop:443?flow=xtls-rprx-vision&security=reality&sni=13a9c6t.de3.brisbyne.shop&pbk=3vKMynzZG8z1lMaqpL92hRDTRqY0nEmG6elLjZt4GFs&sid=9208a7485c010536&fp=firefox&type=raw&encryption=none#🇩🇪 Germany
