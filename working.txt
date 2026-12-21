@@ -31,16 +31,12 @@ vless://75689fde-9424-4005-aece-5718bb202b8a@lfk45ky1.zibayeman.com:8443?path=/&
 vless://251512ff-864f-5f97-a812-cf5a90cdc6c5@694331t.pl9.pellwick.top:443?type=tcp&security=reality&fp=chrome&pbk=C90opmMUMenRE7ZCwZag-c8VqbW-hC7F1WToxWsBins&sid=4bda0c0b9e54b8ee&sni=694331t.pl9.pellwick.top#🇵🇱 Poland
 # source:AetrisVPN_white updated:2026-12-21T01:10:04Z count:1
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@b555a3t.de17.dunmore.icu:443?type=tcp&security=reality&sni=b555a3t.de17.dunmore.icu&fp=firefox&pbk=IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA&sid=d27691e9594ce748&spx=/&encryption=none#🇩🇪 Germany
-# source:AetrisVPN_global updated:2026-12-21T06:08:47Z count:9
-vless://bc91db10-1fa1-4af2-8210-19f289214eb1@5.35.44.167:443?flow=xtls-rprx-vision&fp=firefox&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&security=reality&sid=76fcb5564b425e62&sni=nl6.nfnpx.online#🇳🇱 Netherlands
-vless://9c4a26fc-cacb-4beb-a13a-9d4df0916277@e28f6at.de7.corvelin.icu:443?type=raw&security=reality&sni=e28f6at.de7.corvelin.icu&fp=firefox&pbk=H4OsixfFtTqjDSt5JojAFStSpKGP01og1_dod2RUrHI&sid=8d7f360da61351f5&spx=%2F#🇩🇪 Germany
-vless://fde98723-3d8f-49f7-a6da-2b78e6b968f2@82.41.162.226:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Mc4_vLcI7iVeW9w64qZpcbuF0Deq8fl1paj-UwSgS1U&sid=39437118b75c6fdd&sni=5889fet.es18.fenwould.pics#🇪🇸 Spain
-vless://730684dd-f811-434f-ac1e-b007d9be7d6b@179.236.128.9:443?flow=xtls-rprx-vision&security=reality&sni=cli3264.de1-hk5.wcloud.su&fp=firefox&pbk=iVlWdJb_t59SlUmT5DMkpz6u38Ow9sjFdc_MWRB-TGo&sid=d7224dda0c5c56c6#🇳🇱 Netherlands
-vless://9e5ca0ff-2d8d-49cb-9e4f-c3a82231cfc2@38.180.207.237:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=kz2.nfnpx.online&fp=firefox&pbk=dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418&sid=c47eebaddf019503#UNKNOWN
-vless://9c4a26fc-cacb-4beb-a13a-9d4df0916277@3b4fabt.al1.safetunn.shop:443?type=raw&security=reality&sni=3b4fabt.al1.safetunn.shop&fp=firefox&pbk=q7ml3L9p9qjbO6j_iAne1kbGEwGUTBIjE-5PBo9gtHg&sid=72fdcea12cbe1349&spx=%2F#🇳🇱 Netherlands
-vless://fde98723-3d8f-49f7-a6da-2b78e6b968f2@13a9c6t.de3.brisbyne.shop:443?flow=xtls-rprx-vision&security=reality&sni=13a9c6t.de3.brisbyne.shop&pbk=3vKMynzZG8z1lMaqpL92hRDTRqY0nEmG6elLjZt4GFs&sid=9208a7485c010536&fp=firefox&type=raw#🇩🇪 Germany
-vless://2fd63417-41cd-49a4-837f-19b897ac218f@d3c3bdt.de38.lindqvist.icu:443?encryption=none&type=tcp&security=reality&sni=d3c3bdt.de38.lindqvist.icu&fp=firefox&pbk=OtP0U-z9Pa8Df-wv-ssTr_kL3w47DZmGvxJvM3EPgkg&sid=9c2e0554927f104f#🇩🇪 Germany
-vless://2fd63417-41cd-49a4-837f-19b897ac218f@79.182.72.97:443?encryption=none&type=tcp&security=reality&sni=d3c3bdt.de38.lindqvist.icu&fp=firefox&pbk=OtP0U-z9Pa8Df-wv-ssTr_kL3w47DZmGvxJvM3EPgkg&sid=9c2e0554927f104f#🇩🇪 Germany
+# source:AetrisVPN_global updated:2026-12-21T11:07:55Z count:5
+vless://9c4a26fc-cacb-4beb-a13a-9d4df0916277@82.24.145.139:443?security=reality&fp=firefox&pbk=H4OsixfFtTqjDSt5JojAFStSpKGP01og1_dod2RUrHI&sid=8d7f360da61351f5&sni=e28f6at.de7.corvelin.icu#🇩🇪 Germany
+vless://259a6906-fca9-11f1-88fa-a2b4a07782b1@163.5.165.4:443?flow=xtls-rprx-vision&security=reality&sni=us1.transitbp2systems.com&fp=firefox&pbk=2hpuvlX2_GG1vbkdyEfhebRe1iafuJxB9wengVIq3l4&sid=236306e7c1f68927#🇺🇸 United States
+vless://f7ade234-fca8-11f1-bac7-2a3e9f04c9c1@163.5.165.5:443?flow=xtls-rprx-vision&security=reality&sni=us1.transitbp2systems.com&fp=firefox&pbk=2hpuvlX2_GG1vbkdyEfhebRe1iafuJxB9wengVIq3l4&sid=236306e7c1f68927#🇺🇸 United States
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.245.115.16:52014?security=reality&type=raw&packetEncoding=xudp&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇧🇷 Brazil
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@b555a3t.de17.dunmore.icu:443?type=raw&security=reality&fp=firefox&pbk=IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA&sid=d27691e9594ce748&sni=b555a3t.de17.dunmore.icu#🇩🇪 Germany
 # source:FLAT447_black updated:2026-12-18T13:47:21Z count:6
 vless://58e316f8-853b-4db7-9915-b774cc5c5e75@5.8.93.203:443?type=xhttp&security=reality&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=game.worldoftanks.com&host=game.worldoftanks.com&mode=auto#🇺🇸 United States
 vless://c1f13264-e96a-4e20-b134-daabb04c9481@5.8.93.203:443?type=xhttp&security=reality&fp=firefox&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=www.worldoftanks.eu&host=www.worldoftanks.eu&mode=auto#🇺🇸 United States
