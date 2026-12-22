@@ -41,5 +41,9 @@ vless://c1f13264-e96a-4e20-b134-daabb04c9481@87.120.106.147:443?type=xhttp&secur
 vless://106a7dd1-8701-4016-82fb-eb75226390ff@45.84.1.215:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=img.iknoweverything.wiki&fp=firefox&pbk=2BAmwEAoASfrR1wKvUudCJk3HCIXzjb0Qpq__zWieAM&sid=f565c09921428117#🇫🇮 Finland
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
-# source:ebrasha updated:2026-12-22T16:56:50Z count:1
-vless://9c4a26fc-cacb-4beb-a13a-9d4df0916277@3b4fabt.al1.safetunn.shop:443?security=reality&pbk=q7ml3L9p9qjbO6j_iAne1kbGEwGUTBIjE-5PBo9gtHg&sid=72fdcea12cbe1349&fp=chrome&sni=3b4fabt.al1.safetunn.shop&type=tcp&headerType=none&host=3b4fabt.al1.safetunn.shop&path=/#UNKNOWN
+# source:ebrasha updated:2026-12-22T22:00:55Z count:5
+vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl9.hopnode.icu:443?encryption=none&security=reality&sni=55661dt.nl9.hopnode.icu&fp=safari&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&type=tcp&headerType=none#🇳🇱 Netherlands
+vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@3642abt.pl4.fernpath.top:443?encryption=none&security=reality&sni=3642abt.pl4.fernpath.top&fp=firefox&pbk=oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo&sid=1fd40b10222db7e5&type=tcp&headerType=none#🇵🇱 Poland
+vless://2fd63417-41cd-49a4-837f-19b897ac218f@d3c3bdt.de38.lindqvist.icu:443?encryption=none&security=reality&sni=d3c3bdt.de38.lindqvist.icu&fp=firefox&pbk=OtP0U-z9Pa8Df-wv-ssTr_kL3w47DZmGvxJvM3EPgkg&sid=9c2e0554927f104f&type=tcp&headerType=none#🇩🇪 Germany
+vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@3642abt.pl4.fernpath.top:443?type=tcp&security=reality&fp=firefox&pbk=oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo&sid=1fd40b10222db7e5&sni=3642abt.pl4.fernpath.top&encryption=none#🇵🇱 Poland
+vless://2c6a3a26-6971-4011-8f09-3caa3338d775@app-twr-3.worlds-aii-agents.com:443?encryption=none&type=tcp&security=reality&headerType=none&sni=assets-twr-3.worlds-aii-agents.com&fp=firefox&insecure=1&allowInsecure=1&pbk=HdjNyCnXrZ0Pq5NcYV8x0cQ_U8HnsqwKQpEffTCvQ1E&sid=84b8d62df36ecf7a&flow=xtls-rprx-vision#🇳🇱 Netherlands
