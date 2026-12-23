@@ -20,8 +20,8 @@ vless://f6728fe7-096b-40a4-8c05-8c1ad11fd01b@189.74.115.11:443?flow=xtls-rprx-vi
 vless://f6728fe7-096b-40a4-8c05-8c1ad11fd01b@189.74.116.84:443?flow=xtls-rprx-vision&security=reality&sni=vistulacdn.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=edge#🇵🇱 Poland
 vless://f6728fe7-096b-40a4-8c05-8c1ad11fd01b@189.74.116.84:443?flow=xtls-rprx-vision&security=reality&sni=vistulacdn.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox#🇵🇱 Poland
 vless://f6728fe7-096b-40a4-8c05-8c1ad11fd01b@189.74.115.11:443?flow=xtls-rprx-vision&security=reality&sni=donaugrid.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=safari#🇦🇹 Austria
-# source:aviamastersgh updated:2026-12-23T13:09:14Z count:1
-vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=24c-48cf-8-de-d.vitaminp.ir#UNKNOWN
+# source:aviamastersgh updated:2026-12-23T18:12:44Z count:1
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@b555a3t.de17.dunmore.icu:443?type=tcp&security=reality&sni=b555a3t.de17.dunmore.icu&pbk=IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA&sid=d27691e9594ce748&spx=%2F&encryption=none&fp=safari#UNKNOWN
 # source:AetrisVPN_white updated:2026-12-22T22:04:53Z count:1
 vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.145.43:7443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&spx=%2F&type=raw#🇩🇪 Germany
 # source:AetrisVPN_global updated:2026-12-23T08:09:06Z count:7
