@@ -29,10 +29,8 @@ vless://b0dee0ec-b88d-4355-95cd-a7a799062209@5.35.95.39:443?encryption=none&flow
 vless://b0dee0ec-b88d-4355-95cd-a7a799062209@5.35.95.39:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=buy.nimbara.space&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0&fp=edge#🇫🇮 Finland
 vless://b0dee0ec-b88d-4355-95cd-a7a799062209@5.35.95.39:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=buy.nimbara.space&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0&fp=chrome#🇫🇮 Finland
 vless://b0dee0ec-b88d-4355-95cd-a7a799062209@5.35.95.39:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=buy.nimbara.space&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0&fp=firefox#UNKNOWN
-# source:aviamastersgh updated:2026-12-23T03:06:22Z count:3
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@cdn-usa.peregrine-sub.net:25323?flow=xtls-rprx-vision&fp=chrome&host=%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&security=reality&sid=9b4f3c3936a17085&sni=cdn-usa.peregrine-sub.net&type=tcp#🇺🇸 United States
-vless://e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e@2.56.178.236:443?&security=reality&pbk=mlguasfrierTwG3SeIz6Jnn9FR78FxFEJI_3GGlxQQ4&sid=c14c927f&fp=firefox&sni=coveo.com&type=tcp&headerType=none&host=coveo.com&path=%2F#UNKNOWN
-vless://7914b0c4-dbef-437c-8034-13f45ea204ea@cdn34244.whitenw.net:7443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=passport.yandex.ru&alpn=networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-&fp=chrome&security=reality&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&sid=190c27ae5f2e4d2c#🇩🇪 Germany
+# source:aviamastersgh updated:2026-12-23T08:06:58Z count:1
+vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=24c-48cf-8-de-d.vitaminp.ir#UNKNOWN
 # source:AetrisVPN_white updated:2026-12-22T22:04:53Z count:1
 vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.145.43:7443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&spx=%2F&type=raw#🇩🇪 Germany
 # source:AetrisVPN_global updated:2026-12-23T03:08:24Z count:9
