@@ -1,7 +1,7 @@
-# source:SoliSpirit updated:2026-12-24T09:15:15Z count:3
-vless://5e4ed168-fa1e-4751-9cdc-e32218ac627e@206.1.100.188:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=RHft3k9A1v9U-vt4m5NxZ7CR1tEZDx-IAXdpybHa4gE&security=reality&sid=4640a2f00a8b7e07&sni=tr-cdn.xhttp.dev&type=tcp#UNKNOWN
-vless://7914b0c4-dbef-437c-8034-13f45ea204ea@cdn76.whitenetwork.cloud:7452?security=reality&encryption=none&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=190c27ae5f2e4d2c#🇩🇪 Germany
+# source:SoliSpirit updated:2026-12-24T14:16:04Z count:3
 vless://7914b0c4-dbef-437c-8034-13f45ea204ea@cdn76.whitenetwork.cloud:7452?security=reality&encryption=none&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=190c27ae5f2e4d2c#UNKNOWN
+vless://7914b0c4-dbef-437c-8034-13f45ea204ea@cdn76.whitenetwork.cloud:7452?security=reality&encryption=none&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=190c27ae5f2e4d2c#🇩🇪 Germany
+vless://7914b0c4-dbef-437c-8034-13f45ea204ea@cdn34244.whitenw.net:7443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=passport.yandex.ru&alpn=networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-&fp=chrome&security=reality&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&sid=190c27ae5f2e4d2c#UNKNOWN
 # source:wiki updated:2026-12-24T13:15:41Z count:19
 vless://88f585f6-3005-4438-a867-3890d3e500c7@ger2.fghy27.top:443?security=reality&encryption=none&sni=ger2.fghy27.top&fp=firefox&pbk=Uj--lu_WVQ5fSRfJ3LjE-7nhnbdC3B2mgsnhTepXt3w&sid=7ed9232f&flow=xtls-rprx-vision#🇩🇪 Germany
 vless://525253ff-1c7d-4303-a11a-5de41ad00ae1@213.176.19.53:443?type=raw&flow=xtls-rprx-vision&sni=redis.shlyapcord.space&fp=firefox&security=reality&pbk=rfehgktZ-XuOYnHhfpPonWMrw9JoQCZawFI-WZ-2KBw&sid=ae97223a8f799871#🇵🇱 Poland
