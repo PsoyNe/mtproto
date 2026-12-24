@@ -1,8 +1,7 @@
-# source:SoliSpirit updated:2026-12-24T04:21:24Z count:4
-vless://d2e1a891-a9ee-48da-92ed-4b0155e2561a@fdn8.gmax12.ir:8080?security=reality&encryption=none&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=eb11f7630faaaf60#🇩🇪 Germany
-vless://d2e1a891-a9ee-48da-92ed-4b0155e2561a@fdn5.code-academy.ir:8080?security=reality&encryption=none&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=eb11f7630faaaf60#🇩🇪 Germany
-vless://7914b0c4-dbef-437c-8034-13f45ea204ea@cdn76.whitenetwork.cloud:7452?security=reality&encryption=none&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=190c27ae5f2e4d2c#🇩🇪 Germany
-vless://7914b0c4-dbef-437c-8034-13f45ea204ea@cdn76.whitenetwork.cloud:7452?security=reality&encryption=none&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=190c27ae5f2e4d2c#UNKNOWN
+# source:SoliSpirit updated:2026-12-24T09:15:15Z count:3
+vless://5e4ed168-fa1e-4751-9cdc-e32218ac627e@206.1.100.188:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=RHft3k9A1v9U-vt4m5NxZ7CR1tEZDx-IAXdpybHa4gE&security=reality&sid=4640a2f00a8b7e07&sni=tr-cdn.xhttp.dev&type=tcp#UNKNOWN
+vless://7914b0c4-dbef-437c-8034-13f45ea204ea@cdn76.whitenetwork.cloud:7452?security=reality&encryption=none&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=190c27ae5f2e4d2c#🇩🇪 Germany
+vless://7914b0c4-dbef-437c-8034-13f45ea204ea@cdn76.whitenetwork.cloud:7452?security=reality&encryption=none&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=190c27ae5f2e4d2c#UNKNOWN
 # source:wiki updated:2026-12-24T08:20:02Z count:19
 vless://085c77f2-6e31-4f6f-9226-c809525690f4@194.87.148.98:8443?encryption=none&security=reality&pbk=1KY_jqa2yPLBEBa-3TG77zs4ak2zQLGul4eexxCueyI&sni=github.com&fp=firefox&type=tcp&flow=xtls-rprx-vision#🇩🇪 Germany
 vless://231feefb-a936-42f1-8d30-1fe424a7fb2c@48.103.126.9:443?flow=xtls-rprx-vision&security=reality&sni=wavecove.net&fp=qq&pbk=-mWKv2PBJJo4L-QD9QSykM1go12m1sUInqsQn1TARB8&sid=d9b3397494a1eece&encryption=none&type=tcp#🇫🇮 Finland
