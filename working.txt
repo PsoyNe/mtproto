@@ -1,5 +1,7 @@
-# source:SoliSpirit updated:2026-12-26T11:10:07Z count:1
-vless://a152c293-96cd-403a-af32-ff9a2d6d0340@bugfreenet.outlineishere.cv:8080?security=reality&encryption=mlkem768x25519plus.native.0rtt.Swectew2S69NRStW9jFzZtiZUIogbr8FpmAVLFkKa1Q&pbk=H0mrmON6GtWiv5v8ar3r10qn08UYQVx11m9ov7JWW08&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&spx=/3d2922d4f259695&type=tcp&sni=www.sony.sk&sid=933ce0#🇩🇪 Germany
+# source:SoliSpirit updated:2026-12-26T20:57:02Z count:3
+vless://a08a6704-b6c0-4893-bdf2-da13f935e58f@185.253.118.245:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw&security=reality&sid=cd62f7ddf72a2dcc&sni=www.ubuntu.com&type=tcp#🇫🇷 France
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@157.254.25.25:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🇺🇸 United States
+vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.195:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=33999at.de22.hopnode.icu&fp=chrome&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769#🇩🇪 Germany
 # source:wiki updated:2026-12-26T19:58:27Z count:48
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.62.97:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🇩🇪 Germany
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@157.254.25.25:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🇺🇸 United States
