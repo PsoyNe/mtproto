@@ -1,7 +1,8 @@
-# source:SoliSpirit updated:2026-12-26T20:57:02Z count:3
-vless://a08a6704-b6c0-4893-bdf2-da13f935e58f@185.253.118.245:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw&security=reality&sid=cd62f7ddf72a2dcc&sni=www.ubuntu.com&type=tcp#🇫🇷 France
+# source:SoliSpirit updated:2026-12-27T02:00:31Z count:4
+vless://8045f409-8bee-4719-9ca0-724d851628a3@187.54.13.77:443?security=reality&encryption=none&pbk=Ah92GPz7DePQhzVy1wMpB2i7I-ONOHmFI8tmgs9Bvzw&headerType=&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=se02.static-s3.org&sid=4ed692757445e6ab#🇸🇪 Sweden
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@157.254.25.25:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🇺🇸 United States
-vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.195:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=33999at.de22.hopnode.icu&fp=chrome&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769#🇩🇪 Germany
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@157.254.25.25:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇺🇸 United States
+vless://a08a6704-b6c0-4893-bdf2-da13f935e58f@185.253.118.245:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw&security=reality&sid=cd62f7ddf72a2dcc&sni=www.ubuntu.com&type=tcp#🇫🇷 France
 # source:wiki updated:2026-12-27T01:00:22Z count:65
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.62.97:52014?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇩🇪 Germany
 vless://8045f409-8bee-4719-9ca0-724d851628a3@187.54.13.77:443?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=Ah92GPz7DePQhzVy1wMpB2i7I-ONOHmFI8tmgs9Bvzw&fp=firefox&type=tcp&sni=se02.static-s3.org&sid=4ed692757445e6ab#🇸🇪 Sweden
