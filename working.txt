@@ -72,13 +72,11 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@188.208.48.7:52014?flow=xtls-rprx-v
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@188.208.49.7:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#🇺🇸 United States
 # source:DukeMehdi updated:2026-11-08T09:09:08Z count:1
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@snow.betust.net:443?security=reality&encryption=none&pbk=92lzqaBZnD5IP_subNDLotGMBs4u7STDMhqoBz1OADE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=b7a5c406#🇳🇱 Netherlands
-# source:igareck updated:2026-12-26T06:31:10Z count:6
-vless://0587055f-356a-42fb-b78b-b872f5bedcae@nevadock.top:443?type=tcp&security=reality&sni=nevadock.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=firefox#🇦🇹 Austria
-vless://0587055f-356a-42fb-b78b-b872f5bedcae@nevadock.top:443?type=tcp&security=reality&sni=nevadock.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=edge#🇦🇹 Austria
-vless://0587055f-356a-42fb-b78b-b872f5bedcae@nevadock.top:443?type=tcp&security=reality&sni=nevadock.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=qq#🇦🇹 Austria
-vless://0587055f-356a-42fb-b78b-b872f5bedcae@nevadock.top:443?type=tcp&security=reality&sni=nevadock.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=ios#🇦🇹 Austria
-vless://0587055f-356a-42fb-b78b-b872f5bedcae@loirepoint.top:443?type=tcp&security=reality&sni=loirepoint.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=safari#UNKNOWN
-vless://0587055f-356a-42fb-b78b-b872f5bedcae@nevadock.top:443?type=tcp&security=reality&sni=nevadock.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=chrome#🇦🇹 Austria
+# source:igareck updated:2026-12-27T01:40:41Z count:4
+vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@83.166.234.26:443?flow=xtls-rprx-vision&security=reality&sni=jijka.belka.tv&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=firefox#🇷🇴 Romania
+vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@83.166.234.26:443?flow=xtls-rprx-vision&security=reality&sni=jijka.belka.tv&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=ios#🇷🇴 Romania
+vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@83.166.234.26:443?flow=xtls-rprx-vision&security=reality&sni=jijka.belka.tv&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=chrome#🇷🇴 Romania
+vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@83.166.234.26:443?flow=xtls-rprx-vision&security=reality&sni=jijka.belka.tv&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=safari#🇷🇴 Romania
 # source:aviamastersgh updated:2026-12-26T10:52:11Z count:1
 vless://a152c293-96cd-403a-af32-ff9a2d6d0340@bugfreenet.outlineishere.cv:8080?security=reality&encryption=mlkem768x25519plus.native.0rtt.Swectew2S69NRStW9jFzZtiZUIogbr8FpmAVLFkKa1Q&pbk=H0mrmON6GtWiv5v8ar3r10qn08UYQVx11m9ov7JWW08&headerType=none&fp=chrome&spx=/3d2922d4f259695&type=tcp&sni=www.sony.sk&sid=933ce0#🇩🇪 Germany
 # source:AetrisVPN_white updated:2026-12-23T23:09:41Z count:2
