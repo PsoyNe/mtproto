@@ -36,8 +36,8 @@ vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt4.h1clayd.click:443?type=
 vless://106a7dd1-8701-4016-82fb-eb75226390ff@45.84.1.215:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=img.iknoweverything.wiki&fp=firefox&pbk=2BAmwEAoASfrR1wKvUudCJk3HCIXzjb0Qpq__zWieAM&sid=f565c09921428117#🇫🇮 Finland
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
-# source:ebrasha updated:2026-12-29T10:34:24Z count:4
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@31.57.98.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇳🇬 Nigeria
+# source:ebrasha updated:2026-12-29T15:42:05Z count:4
+vless://480d23c1-1b3e-4682-a089-795fe54735c5@185.230.137.214:2083?security=reality&encryption=mlkem768x25519plus.native.0rtt.F0VW2GWzPOSqexaz4epCnIcc1q41EDnzC7lBCHmwUkU&pbk=Kyu80GD8O-ufXwnyOARz9TO2Xv6wIQXTOMUz3pHy4F8&host=MTMVPN---MTMVPN---MTMVPN---MTMVPN---MTMVPN&headerType=none&fp=chrome&spx=/cc089e0003069b3&type=tcp&sni=ai.android&sid=a11be574aa#🇳🇱 Netherlands
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.7:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#🇧🇷 Brazil
-vless://46887939-0fc7-4353-b9b9-f1f97ab0630f@185.86.147.77:10091?security=reality&encryption=none&sni=185.86.147.77&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&sid=abcd&flow=xtls-rprx-vision&spx=%2F#UNKNOWN
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.43:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#🇧🇷 Brazil
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.43:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#🇧🇷 Brazil
+vless://7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa@se-video.lalibobi.online:443?flow=xtls-rprx-vision&fp=firefox&pbk=W8IUMiPdyrKVUcz4GPA6FHCOpZvYKcosQEC43nOXAic&security=reality&sid=6cd06c49787c4a35&sni=se-video.lalibobi.online#🇸🇪 Sweden
