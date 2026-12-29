@@ -45,10 +45,8 @@ vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt4.h1clayd.click:443?type=
 vless://106a7dd1-8701-4016-82fb-eb75226390ff@45.84.1.215:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=img.iknoweverything.wiki&fp=firefox&pbk=2BAmwEAoASfrR1wKvUudCJk3HCIXzjb0Qpq__zWieAM&sid=f565c09921428117#🇫🇮 Finland
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
-# source:ebrasha updated:2026-12-29T05:53:42Z count:6
+# source:ebrasha updated:2026-12-29T10:34:24Z count:4
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@31.57.98.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇳🇬 Nigeria
-vless://593e6509-248a-4d3f-920d-a6bdd4392578@41.73.0.100:30002?security=reality&pbk=Ytkb0JZAlJT4zYZIuxxvrw2dRNxFZlCXMsJtDaIHAzk&sid=aa54ec35c3f0edd3&fp=chrome&sni=www.microsoft.com&flow=xtls-rprx-vision#🇳🇬 Nigeria
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.7:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#🇧🇷 Brazil
+vless://46887939-0fc7-4353-b9b9-f1f97ab0630f@185.86.147.77:10091?security=reality&encryption=none&sni=185.86.147.77&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&sid=abcd&flow=xtls-rprx-vision&spx=%2F#UNKNOWN
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.43:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#🇧🇷 Brazil
-vless://add05ce6-327b-49b5-82bd-afb237489d8d@d1a133t.de29.mirabelt.icu:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=d1a133t.de29.mirabelt.icu&fp=firefox&pbk=Hk7LVhZn5fGr-fJPJWbUXo-RH3vEY4Xnrl0yHCpCABQ&sid=7ec50d7e89f829a9#🇩🇪 Germany
-vless://47e5a966-f2a3-4dd2-a335-77e581bb3bfe@103.41.7.33:2298?type=tcp&security=reality&sni=www.apple.com&flow=xtls-rprx-vision&pbk=vg3cqgYLLla-tIFMqeLoGn5p4b5POmS4x5sPSBToHE8&sid=ded48887dd6ed070&fp=chrome#🇭🇰 Hong Kong
