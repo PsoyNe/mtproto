@@ -1,7 +1,6 @@
-# source:SoliSpirit updated:2026-12-28T14:38:41Z count:3
-vless://b674832d-7d03-4758-ae33-7af083a1e40e@fdn6.code-academy.ir:8080?encryption=none&type=tcp&security=reality&headerType=none&sni=tgju.org&fp=firefox&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60&flow=xtls-rprx-vision#🇩🇪 Germany
-vless://b674832d-7d03-4758-ae33-7af083a1e40e@fdn6.code-academy.ir:8080?encryption=none&type=tcp&security=reality&headerType=none&sni=tgju.org&fp=chrome&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60&flow=xtls-rprx-vision#🇩🇪 Germany
-vless://b674832d-7d03-4758-ae33-7af083a1e40e@esg.cryo-networks.com:443?encryption=none&type=tcp&security=reality&headerType=none&sni=tgju.org&fp=chrome&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60&flow=xtls-rprx-vision#🇫🇮 Finland
+# source:SoliSpirit updated:2026-12-29T01:06:53Z count:2
+vless://a8fe3137-9c6a-494d-b26f-30bbfbd6ebe3@static1.berluno.ir:1155?security=reality&type=tcp&headerType=&path=&host=www.yahoo.com&sni=tgju.org&fp=edge&pbk=Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE&sid=6ab3373ea7da156f&spx=%2Fexample#🇩🇪 Germany
+vless://de1a5304-526f-4707-a9bc-c17b0f0df2a3@80.173.74.191:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=1SCVqx_7s9OAUBQwBXNpLkHsUuCz88hbdYdXdVIp5GE&security=reality&sid=12705a539b7549cf&sni=www.google.com&type=tcp#🇳🇱 Netherlands
 # source:wiki updated:2026-12-29T00:04:26Z count:17
 vless://46887939-0fc7-4353-b9b9-f1f97ab0630f@185.86.147.77:10091?security=reality&encryption=none&sni=185.86.147.77&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&sid=abcd&flow=xtls-rprx-vision&spx=%2F#🇫🇷 France
 vless://6baac4bf-cf1f-4c94-970b-de08bbf0fa8f@fiosite.linvora.ir:8080?encryption=none&security=reality&pbk=0A7sOYCZMqgAtqXXIj4WBn2QwwJG_buhw3QHlq_yK1I&sid=3c0a0faa0e1eb0ee&sni=graphs.4cdn.de&fp=chrome&type=tcp&flow=xtls-rprx-vision#🇩🇪 Germany
