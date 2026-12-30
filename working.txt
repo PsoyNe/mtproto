@@ -31,10 +31,8 @@ vless://22f49446-e983-4e3d-b1b9-684dd4b2907c@72.56.245.229:443?flow=xtls-rprx-vi
 vless://22f49446-e983-4e3d-b1b9-684dd4b2907c@72.56.245.229:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=shot.beryzaryad.ru&pbk=PDuq6NlDigkL4FRDNK8S3fd_BUkbDR1uC434F6zGGRk&sid=ae749a470dff38fe&fp=ios#🇩🇪 Germany
 vless://22f49446-e983-4e3d-b1b9-684dd4b2907c@72.56.245.229:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=shot.beryzaryad.ru&pbk=PDuq6NlDigkL4FRDNK8S3fd_BUkbDR1uC434F6zGGRk&sid=ae749a470dff38fe&fp=chrome#🇩🇪 Germany
 vless://22f49446-e983-4e3d-b1b9-684dd4b2907c@138.16.249.50:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=clip.buzz-client.ru&pbk=3J4Ahv49OwSDK4ptEc4MstzykfunO_XCCzqSXD7PaiI&sid=e1fb85587e099d6b&fp=chrome#UNKNOWN
-# source:aviamastersgh updated:2026-12-28T09:03:16Z count:3
-vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@191.44.114.193:443?flow=xtls-rprx-vision&security=reality&sni=darneth.embercascade.org&fp=chrome&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&encryption=none&type=tcp#🇫🇮 Finland
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.43:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#🇧🇷 Brazil
-vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@31.76.240.239:443?security=reality&encryption=none&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ivelora.embercascade.org#UNKNOWN
+# source:aviamastersgh updated:2026-12-30T07:10:01Z count:1
+vless://f7fb58cc-dd38-437f-8186-c87f9d91c243@723670t.de25.rushfield.top:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=723670t.de25.rushfield.top&pbk=E9XXA3EYDVdvzOuTLrJQivJvF5Dt9PH_uIXwTZhbI1E&sid=a99415785d56e056&fp=firefox&spx=/#🇩🇪 Germany
 # source:AetrisVPN_white updated:2026-12-27T22:29:17Z count:1
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.7:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#🇧🇷 Brazil
 # source:AetrisVPN_global updated:2026-12-30T02:06:13Z count:33
