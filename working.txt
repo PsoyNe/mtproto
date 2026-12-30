@@ -1,10 +1,6 @@
-# source:SoliSpirit updated:2026-12-30T02:21:11Z count:6
-vless://47ca4852-2813-41f8-bc08-64e768d353a5@89.19.222.242:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=QQZQVGy8uV4JSgPJ6a8jA56bptsSifntKDJjhSvOl2I&security=reality&sid=197e9c7abe&sni=musicboss.eu&type=tcp#🇩🇪 Germany
-vless://47ca4852-2813-41f8-bc08-64e768d353a5@89.19.222.242:443?security=reality&encryption=none&pbk=QQZQVGy8uV4JSgPJ6a8jA56bptsSifntKDJjhSvOl2I&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=musicboss.eu&sid=197e9c7abe#🇩🇪 Germany
-vless://d1bf64e9-672c-4eae-9921-5e72aa8a2fed@176.108.244.221:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=thumbs.stream-book.com&pbk=txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs&sid=0d44312db16a14db&fp=chrome#🇨🇿 Czechia
-vless://47ca4852-2813-41f8-bc08-64e768d353a5@89.19.222.242:443?security=reality&encryption=none&pbk=QQZQVGy8uV4JSgPJ6a8jA56bptsSifntKDJjhSvOl2I&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=musicboss.eu&sid=197e9c7abe#🇩🇪 Germany
-vless://d1bf64e9-672c-4eae-9921-5e72aa8a2fed@176.108.241.210:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=staging.stream-book.com&pbk=txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs&sid=0d44312db16a14db&fp=chrome#🇪🇸 Spain
-vless://b72c2346-3495-4c82-9ffc-a84e613992fb@185.178.33.39:57527?security=reality&encryption=none&pbk=haI4SFMODIRWFTLCUmJi30h8EFhzDM53JsBD1-vAtXE&headerType=&fp=chrome&spx=/f86326d1883c219&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=13#🇫🇮 Finland
+# source:SoliSpirit updated:2026-12-30T12:35:00Z count:2
+vless://5b422ca3-79c1-489e-bf54-f9cfa937749d@de3.seliora.ru:8443?security=reality&encryption=none&pbk=M-kIw4aEl_zjF7V3NhkPceshBP6gdU8S5MRsx7O7Hhs&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=de3.seliora.ru&sid=692d332656c3a86f#UNKNOWN
+vless://5b422ca3-79c1-489e-bf54-f9cfa937749d@de3.seliora.ru:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=de3.seliora.ru&pbk=M-kIw4aEl_zjF7V3NhkPceshBP6gdU8S5MRsx7O7Hhs&sid=692d332656c3a86f&fp=chrome#🇩🇪 Germany
 # source:wiki updated:2026-12-30T11:31:47Z count:8
 vless://ad1b77bf-b9d2-4d2b-9f50-e3a1670d1744@168.113.142.114:9443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=avoro104.maxleshax.icu&pbk=vZ22ThhkpXUd5-tY-v5TTrouLHjgYYmeQgqeLt7HRz0&fp=firefox#🇩🇪 Germany
 vless://109bf263-84ae-4383-a535-9aa3afc41fea@rsk1.betust.net:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=rsk1.betust.net&pbk=bJo9TFjJf_hexjP9SQnNpgeNz3mpxyqpwWy4Sif_v2I&sid=ef5d4ad5&fp=firefox&spx=/#🇳🇱 Netherlands
