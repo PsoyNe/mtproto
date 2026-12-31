@@ -1,5 +1,5 @@
-# source:SoliSpirit updated:2026-12-31T03:43:40Z count:1
-vless://f91feaa2-03a8-423f-8f94-e3c3d76e84b7@50.7.177.236:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=mods.archive-d.org&fp=chrome&pbk=f1abp5mvSQEky1TRPAdT4qUBingMHaCjpN6ORyN_tXs&sid=cbdc60f7dbab1d0e#🇳🇱 Netherlands
+# source:SoliSpirit updated:2026-12-31T18:43:49Z count:1
+vless://06285b43-b428-4512-9e49-715154406d4a@escdn-a1.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=6Rsny92BIrTdJ5B-ulcFeBkVpMkRvhygYUKgqjyowGc&security=reality&sid=3934f1af744c49b9&sni=cache2-mad1.steamcontent.com&type=tcp#UNKNOWN
 # source:wiki updated:2026-12-31T17:41:51Z count:9
 vless://514b67bf-190a-463e-a467-2640dbd74d30@193.232.178.136:443?encryption=none&security=reality&pbk=eWZTT3b4Xa0dYUdW52WtF1n8w3-AS4EHcaettRRa_0Q&sid=5f96c103e5734528&sni=in-se.wgcsrv.stream&fp=firefox&type=tcp&flow=xtls-rprx-vision#🇫🇮 Finland
 vless://3736a333-65ab-4d59-a7c8-6f2023b4c930@cli3096.ch1-6k9.wcloud.su:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=cli3096.ch1-6k9.wcloud.su&fp=firefox&pbk=qyfrnz8KTXoYWS1_83AZikWHjACpMTU-m4L2eF60pVw&sid=d7928518fe762c92#🇳🇱 Netherlands
