@@ -45,9 +45,7 @@ vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt4.h1clayd.click:443?type=
 vless://106a7dd1-8701-4016-82fb-eb75226390ff@45.84.1.215:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=img.iknoweverything.wiki&fp=firefox&pbk=2BAmwEAoASfrR1wKvUudCJk3HCIXzjb0Qpq__zWieAM&sid=f565c09921428117#🇫🇮 Finland
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
-# source:ebrasha updated:2026-12-31T03:24:00Z count:5
-vless://f91feaa2-03a8-423f-8f94-e3c3d76e84b7@50.7.177.236:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=mods.archive-d.org&fp=chrome&pbk=f1abp5mvSQEky1TRPAdT4qUBingMHaCjpN6ORyN_tXs&sid=cbdc60f7dbab1d0e#🇳🇱 Netherlands
-vless://a4256f93-bffe-43e0-81ee-58139264e67f@185.174.138.61:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=eh.vk.ru&pbk=sanagGEVT-e7oLhQX2ELNbciLWnHlbF5Hf4a1zebOzA&fp=firefox#🇬🇧 United Kingdom
+# source:ebrasha updated:2026-12-31T08:26:13Z count:3
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.7:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#🇧🇷 Brazil
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.43:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#🇧🇷 Brazil
-vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@194.135.24.145:8446?encryption=none&flow=xtls-rprx-vision&fp=firefox&headerType=none&pbk=GqsTslB2ay1iUS_FprIQ2lwelI5z96x_wExnU74dEgA&security=reality&sid=cd3ade0b0177207c&sni=www.proserve.nl&type=tcp#🇳🇱 Netherlands
+vless://094fc5a0-dfbd-4327-917e-3d0b50efb662@japan.447503467.xyz:20000?security=reality&type=raw&sni=www.intel.com&fp=chrome&sid=37a9409c&pbk=IzT_axTKdLtbaqO-iOImSqw2y0TWb_fC-WaDCyzSVG8#🇯🇵 Japan
