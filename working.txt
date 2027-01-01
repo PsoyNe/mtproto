@@ -125,11 +125,10 @@ vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?type=tc
 vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=safari#🇵🇱 Poland
 vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=ios#🇵🇱 Poland
 vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&spx=%2F&fp=ios#🇵🇱 Poland
-# source:aviamastersgh updated:2027-01-01T04:33:44Z count:4
+# source:aviamastersgh updated:2027-01-01T08:12:16Z count:3
+vless://050c401e-3814-4a74-8685-63593439a342@c67s2.portablesubmarines.com:443?security=reality&pbk=BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE&sid=051f20c2344a2dfd&fp=chrome&sni=portal.citygrainla.com&flow=xtls-rprx-vision#🇺🇸 United States
 vless://f1dbff03-6b63-47aa-b7e9-9722beb5d9c6@gdd-uk.ok-habits.xyz:443?security=reality&encryption=none&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&headerType=none&fp=hellofirefox_120&type=tcp&sni=1.1.1.1&sid=db04ce8bdb8900f1#🇬🇧 United Kingdom
-vless://f1dbff03-6b63-47aa-b7e9-9722beb5d9c6@195.80.51.219:443/?type=tcp&encryption=none&flow=&sni=195.80.51.219&security=reality&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&fp=edge#🇳🇱 Netherlands
-vless://994d73ed-b176-4b91-b9f1-576e6dd0576d@158.101.28.101:443?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=firefox&pbk=BLT_Es0zAAnPwjQhFJPvAKB0hkM9UTqRZ_VEAJ0cEis&sid=22d20fc56aa40064#🇺🇸 United States
-vless://80ee2132-34eb-4dde-a428-ffc77277bf74@198.84.90.186:443?flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=firefox&pbk=aZvi3-uL1HORCpAF1Pt1ff-aVOlPg-i7jLgv51fyLDc&sid=341e3ede#🇺🇸 United States
+vless://f1dbff03-6b63-47aa-b7e9-9722beb5d9c6@gdd-uk.ok-habits.xyz:443?security=reality&encryption=none&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&headerType=none&type=tcp&sni=1.1.1.1&sid=db04ce8bdb8900f1#🇬🇧 United Kingdom
 # source:AetrisVPN_white updated:2026-12-27T22:29:17Z count:1
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.7:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#🇧🇷 Brazil
 # source:AetrisVPN_global updated:2027-01-01T04:36:17Z count:64
