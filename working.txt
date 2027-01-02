@@ -52,10 +52,8 @@ vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt4.h1clayd.click:443?type=
 vless://106a7dd1-8701-4016-82fb-eb75226390ff@45.84.1.215:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=img.iknoweverything.wiki&fp=firefox&pbk=2BAmwEAoASfrR1wKvUudCJk3HCIXzjb0Qpq__zWieAM&sid=f565c09921428117#🇫🇮 Finland
 # source:JeBance updated:2026-11-27T15:58:36Z count:1
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@84.201.130.151:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE&security=reality&sid=9dcf31a09fe98e19&sni=ruforeign3.richhoodfoc.com&type=raw#🇷🇺 Russia
-# source:ebrasha updated:2027-01-02T09:18:09Z count:6
-vless://06285b43-b428-4512-9e49-715154406d4a@anycast-download.msemse.ru:9443?security=reality&flow=xtls-rprx-vision&pbk=HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY&sid=089727d3&sni=anycast-download.msemse.ru&type=tcp&headerType=none&host=anycast-download.msemse.ru&path=%2F&fp=safari#UNKNOWN
-vless://ddf5c7b1-5730-4f9c-996b-e63fcf0a6276@binder.kedrnet-02.ru:443?security=reality&encryption=none&pbk=mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc&headerType=none&fp=firefox&type=tcp&sni=binder.kedrnet-02.ru&sid=d472c32579e666bd#🇫🇷 France
-vless://ddf5c7b1-5730-4f9c-996b-e63fcf0a6276@194.113.106.214:443?security=reality&sni=binder.kedrnet-02.ru&fp=firefox&pbk=mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc&sid=d472c32579e666bd#🇫🇷 France
-vless://9982bbea-5cc8-42d2-ac8f-1815426ef3df@13.214.104.187:65473?security=reality&sni=aws.amazon.com&fp=chrome&flow=xtls-rprx-vision&pbk=fWVC_NR850JIr4nrCfYfvX3ctG4XvKy6ngJ2MPe8Hn0&type=tcp#🇸🇬 Singapore
+# source:ebrasha updated:2027-01-02T14:18:55Z count:4
+vless://bcb0dae5-c1b5-4b81-b703-71ea3566ba9e@54.150.156.5:443?&security=reality&flow=xtls-rprx-vision&pbk=QMcP5Hzu_two9Hs4gfozn0uB-JugKQnEyrJ_iQD1GFU&sid=e66de2a1721ef7a5&fp=chrome&sni=www.microsoft.com&type=tcp&headerType=none&host=www.microsoft.com&path=%2F#🇯🇵 Japan
+vless://a680d952-9401-455b-a1c6-a07ff5946b89@34.104.131.103:443?&security=reality&flow=xtls-rprx-vision&pbk=p8IZlEkguVR3nbhMaRapdPJG9iDVMAJEWjBiwgczu00&sid=52e306c2&fp=chrome&sni=www.microsoft.com&type=tcp&headerType=none&host=www.microsoft.com&path=%2F#🇯🇵 Japan
+vless://aad760a3-568c-4a1a-87c0-d2391d6a98fe@54.79.198.219:443?&security=reality&flow=xtls-rprx-vision&pbk=fm7qI7Drv4UzQBzFatMEeQ2Rtd_a_Ew209x_SC7pfkc&fp=firefox&sni=www.stengg.com&type=tcp&headerType=none&host=www.stengg.com&path=%2F#🇦🇺 Australia
 vless://c1ab3442-af28-41f9-833c-d1ff68b0fc43@103.143.81.88:8443?security=reality&sni=www.microsoft.com&fp=chrome&flow=xtls-rprx-vision&pbk=0ndMUNRbnevBKJkFTXZJKKaUmtOhYLIRFu453oMOaWE&sid=6ba85179e30d4fc2&type=tcp#🇭🇰 Hong Kong
-vless://ddf5c7b1-5730-4f9c-996b-e63fcf0a6276@binder.kedrnet-02.ru:443?security=reality&encryption=none&pbk=mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc&headerType=none&fp=chrome&type=tcp&sni=binder.kedrnet-02.ru&sid=d472c32579e666bd#🇫🇷 France
