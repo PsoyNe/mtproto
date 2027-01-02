@@ -1,4 +1,5 @@
-# source:SoliSpirit updated:2027-01-01T23:34:03Z count:1
+# source:SoliSpirit updated:2027-01-02T04:34:20Z count:2
+vless://ddf5c7b1-5730-4f9c-996b-e63fcf0a6276@binder.kedrnet-02.ru:443?security=reality&encryption=none&pbk=mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc&headerType=none&fp=chrome&type=tcp&sni=binder.kedrnet-02.ru&sid=d472c32579e666bd#🇫🇷 France
 vless://ddf5c7b1-5730-4f9c-996b-e63fcf0a6276@binder.kedrnet-02.ru:443?security=reality&encryption=none&pbk=mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc&headerType=none&fp=firefox&type=tcp&sni=binder.kedrnet-02.ru&sid=d472c32579e666bd#🇫🇷 France
 # source:wiki updated:2027-01-02T03:35:57Z count:24
 vless://44d5a68b-3d8c-4a64-9429-aea3a66adc22@ru4.fghy27.top:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&headerType=none&pbk=RsQUf6qNqpqXxRC_7UQOv-asm6YNbdTmeeXV0jedahE&security=reality&sid=bda91e052efe830f&sni=ru4.fghy27.top&spx=%2F&type=tcp#🇷🇺 Russia
