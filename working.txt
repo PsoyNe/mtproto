@@ -32,18 +32,12 @@ vless://b219ab9a-60c9-4a9f-8797-d062f4a5ef45@5.178.85.134:443?flow=xtls-rprx-vis
 vless://bcb0dae5-c1b5-4b81-b703-71ea3566ba9e@54.150.156.5:443?&security=reality&flow=xtls-rprx-vision&pbk=QMcP5Hzu_two9Hs4gfozn0uB-JugKQnEyrJ_iQD1GFU&sid=e66de2a1721ef7a5&fp=chrome&sni=www.microsoft.com&type=tcp&headerType=none&host=www.microsoft.com&path=%2F#🇯🇵 Japan
 # source:AetrisVPN_white updated:2026-12-27T22:29:17Z count:1
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.7:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#🇧🇷 Brazil
-# source:AetrisVPN_global updated:2027-01-02T09:21:36Z count:11
-vless://90f65f51-2291-467e-a65d-d053ad85419e@31.76.39.13:443?flow=xtls-rprx-vision&security=reality&sni=uk.newvolna.net&fp=firefox&pbk=w1NY3-QD0NLXpzPzkuohjQMbvCSB1C9le_L8oZhOKhE&sid=b6ce545791b8b4e9#🇬🇧 United Kingdom
-vless://ea93064c-176c-11f0-885d-f23c91cfbbc9@3ae7b69c-toq2o0-tpolhi-1rgxu.hk2.hyhuawei.com:443?type=raw&security=reality&pbk=c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo&sni=download.windowsupdate.com&fp=chrome#🇭🇰 Hong Kong
-vless://25ccf835-ec63-4032-9426-4a97ad7904c6@168.138.194.15:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=XNpXOMmP2PwEY_Mw8ATpMg8MoLtMMzXUa33epDX_hVs&sid=58e39922&sni=www.microsoft.com#🇯🇵 Japan
-vless://9982bbea-5cc8-42d2-ac8f-1815426ef3df@13.214.104.187:65473?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=fWVC_NR850JIr4nrCfYfvX3ctG4XvKy6ngJ2MPe8Hn0&sni=aws.amazon.com#🇸🇬 Singapore
-vless://25ccf835-ec63-4032-9426-4a97ad7904c6@168.138.194.15:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.microsoft.com&fp=firefox&security=reality&pbk=XNpXOMmP2PwEY_Mw8ATpMg8MoLtMMzXUa33epDX_hVs&sid=58e39922#🇯🇵 Japan
-vless://ea93064c-176c-11f0-885d-f23c91cfbbc9@42.3.2.65:443?security=reality&sni=download.windowsupdate.com&fp=firefox&pbk=c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo#🇭🇰 Hong Kong
-vless://029811ae-b7bd-4184-beda-81da0cdb1f25@168.110.7.136:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=QAV-C5tzBFhLPUsexbK77xal8QFZiT918gS1WXcIbmw&sid=e6130a07&sni=www.microsoft.com#UNKNOWN
+# source:AetrisVPN_global updated:2027-01-02T14:22:16Z count:5
+vless://f1e1ac72-7611-4438-acd3-e33454773620@144.31.174.9:443?flow=xtls-rprx-vision&security=reality&sni=www.samsung.com&fp=firefox&pbk=Z4VYalGPjPEkGCGZw6t0DU22wkZkiIKHV1IKspSVpgg&sid=742ecbdec3b2ee43#🇳🇱 Netherlands
 vless://b219ab9a-60c9-4a9f-8797-d062f4a5ef45@5.178.85.134:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ&sid=5c12900f3fc5d9ee&sni=crank.kachow.ink#UNKNOWN
-vless://ddf5c7b1-5730-4f9c-996b-e63fcf0a6276@binder.kedrnet-02.ru:443?type=raw&security=reality&fp=firefox&pbk=mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc&sid=d472c32579e666bd&sni=binder.kedrnet-02.ru#🇫🇷 France
-vless://ddf5c7b1-5730-4f9c-996b-e63fcf0a6276@194.113.106.214:443?security=reality&fp=firefox&pbk=mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc&sid=d472c32579e666bd&sni=binder.kedrnet-02.ru#UNKNOWN
+vless://d852bf93-ae99-43bd-94bc-233b3bd3368b@167.234.214.197:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=tGX4jvlxWUO4IIpLJnwLj8FBVLysZU8eTig1aODWdkY&sid=5db392ec49659f5e&sni=addons.mozilla.org#UNKNOWN
 vless://c1ab3442-af28-41f9-833c-d1ff68b0fc43@103.143.81.88:8443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=0ndMUNRbnevBKJkFTXZJKKaUmtOhYLIRFu453oMOaWE&sid=6ba85179e30d4fc2&sni=www.microsoft.com#🇭🇰 Hong Kong
+vless://21e9774c-bb55-452a-9f4a-3fb9488aa998@8.211.131.8:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=-6EQEub8IzQx3KBatHnmbSOs2cmlOM9oLXLZFAwZnRw&sid=ffa37767&sni=www.apple.com#🇯🇵 Japan
 # source:FLAT447_black updated:2026-12-23T13:11:59Z count:1
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt4.h1clayd.click:443?type=tcp&security=reality&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&sni=bdc5a0t.lt4.h1clayd.click#UNKNOWN
 # source:FLAT447_white updated:2026-12-10T23:02:17Z count:1
