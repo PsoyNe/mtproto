@@ -1,6 +1,6 @@
-# source:SoliSpirit updated:2027-01-02T04:34:20Z count:2
-vless://ddf5c7b1-5730-4f9c-996b-e63fcf0a6276@binder.kedrnet-02.ru:443?security=reality&encryption=none&pbk=mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc&headerType=none&fp=chrome&type=tcp&sni=binder.kedrnet-02.ru&sid=d472c32579e666bd#🇫🇷 France
+# source:SoliSpirit updated:2027-01-02T09:34:03Z count:2
 vless://ddf5c7b1-5730-4f9c-996b-e63fcf0a6276@binder.kedrnet-02.ru:443?security=reality&encryption=none&pbk=mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc&headerType=none&fp=firefox&type=tcp&sni=binder.kedrnet-02.ru&sid=d472c32579e666bd#🇫🇷 France
+vless://ddf5c7b1-5730-4f9c-996b-e63fcf0a6276@binder.kedrnet-02.ru:443?security=reality&encryption=none&pbk=mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc&headerType=none&fp=chrome&type=tcp&sni=binder.kedrnet-02.ru&sid=d472c32579e666bd#UNKNOWN
 # source:wiki updated:2027-01-02T08:36:59Z count:18
 vless://9b077695-3ec4-49a7-ab64-9c4aa00f988e@150.251.142.120:443?sni=git.wetkiss.ru&flow=xtls-rprx-vision&fp=firefox&security=reality&pbk=FHB8dGdHD8xolF7tV2rd51lwbWxB_8SJ8dro66aNuRQ&sid=debab14347acfaac#🇳🇱 Netherlands
 vless://c98750d8-2536-4c77-9e8f-a8ec84a2171b@179.253.95.232:8443?encryption=none&security=reality&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&sni=ligastavok.ru&fp=chrome&type=tcp&flow=xtls-rprx-vision#🇵🇱 Poland
